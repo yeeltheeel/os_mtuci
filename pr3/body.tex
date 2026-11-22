@@ -1,0 +1,99 @@
+\ssr{Введение}
+
+Цель данной практической работы:
+\begin{enumerate}
+	\item получить навыки настройки веб-инфраструктуры с балансировкой нагрузки, контейнеризации, мониторинга и централизованного сбора логов в рамках единого проекта.
+\end{enumerate}
+
+Задача:
+\begin{enumerate}
+	\item развернуть и настроить отказоустойчивый веб-сервис со следующим стеком
+	технологий:
+	\begin{itemize}
+		\item веб-сервер с балансировкой нагрузки: frontend -- Nginx, backend -- Apache;
+		\item контейнеризация -- Docker;
+		\item мониторинг инфраструктуры -- Prometheus, Grafana;
+		\item централизованный сбор логов -- ELK-стек (Elasticsearch, Logstash, Kibana).
+	\end{itemize}
+\end{enumerate}
+
+\ssr{Выполнение}
+
+Технические требования ВМ1~(веб-сервер + экспортеры):
+\begin{itemize}
+	\item ОС Ubuntu 26.04 LTS;
+	\item ОЗУ 2ГБ;
+	\item 2 ядра процессора;
+	\item ПЗУ 15 ГБ.
+\end{itemize}
+
+Технические требования ВМ2~(Prometheus + Grafana + ELK):
+\begin{itemize}
+	\item ОС Ubuntu 26.04 LTS;
+	\item ОЗУ 4ГБ;
+	\item 2 ядра процессора;
+	\item ПЗУ 25 ГБ.
+\end{itemize}
+
+\ssection{Задание 1. Конфигурирование web-сервера (Apache, Nginx, балансировка Nginx)}
+
+\begin{figure}[!htbp]
+	\centering
+	%\includegraphics[width=0.6\linewidth]{""}
+	\caption{Проверка работы}
+\end{figure}
+\FloatBarrier
+
+\ssection{Дополнительное задание 1}
+
+%\lstinputlisting[
+%	style=docker-compose, 
+%	caption={docker-compose.yml для web-сервера}
+%]{}
+
+\begin{figure}[!htbp]
+	\centering
+	%\includegraphics[width=0.6\linewidth]{""}
+	\caption{Запуск контейнера}
+\end{figure}
+\FloatBarrier
+
+\ssection{Задание 2. Мониторинг: настройка сервера Prometheus и сбор метрик веб-сервера}
+
+\begin{figure}[!htbp]
+	\centering
+	%\includegraphics[width=0.6\linewidth]{""}
+	\caption{Проверка работы}
+\end{figure}
+\FloatBarrier
+
+\ssection{Дополнительное задание 2}
+
+\begin{figure}[!htbp]
+	\centering
+	%\includegraphics[width=0.6\linewidth]{""}
+	\caption{Дашборд с ключевыми метриками инфраструктуры}
+\end{figure}
+\FloatBarrier
+
+\ssection{Задание 3. Логирование: настройка централизованный сбора логов в ELK}
+
+\begin{figure}[!htbp]
+	\centering
+	%\includegraphics[width=0.6\linewidth]{""}
+	\caption{Проверка работы}
+\end{figure}
+\FloatBarrier
+
+\ssr{Вывод}
+
+В ходе практической работы были получены:  
+\begin{itemize}
+	\item навыки настройки веб-инфраструктуры с балансировкой нагрузки, контейнеризации, мониторинга и централизованного сбора логов в рамках единого проекта.
+\end{itemize}
+
+%\ssr{Контрольные вопросы}
+%
+%\begin{enumerate}
+%	\item \textit{}\newline 
+%\end{enumerate}
