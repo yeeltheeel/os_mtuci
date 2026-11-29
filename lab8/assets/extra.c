@@ -59,8 +59,10 @@ static int init_paths(void){
 	strncpy(exe_dir, dirname(tmp), sizeof(exe_dir) - 1);
 	exe_dir[sizeof(exe_dir) - 1] = '\0';
 
-	snprintf(res_path, sizeof(res_path), "%s/%s", exe_dir, RES_FILE);
-	snprintf(key_path, sizeof(key_path), "%s/%s", exe_dir, KEY_NAME);
+	snprintf(res_path, sizeof(res_path), "%.*s/%s",
+		(int)(sizeof(res_path) - sizeof("/" RES_FILE)), exe_dir, RES_FILE);
+	snprintf(key_path, sizeof(key_path), "%.*s/%s",
+		(int)(sizeof(key_path) - sizeof("/" KEY_NAME)), exe_dir, KEY_NAME);
 	return 0;
 }
 
