@@ -1,0 +1,553 @@
+Discarding device blocks:      0/261888             done                            
+Creating filesystem with 261888 4k blocks and 65536 inodes
+Filesystem UUID: 827ab381-a3b5-4de2-844d-6ee287e27268
+Superblock backups stored on blocks: 
+	32768, 98304, 163840, 229376
+
+Allocating group tables: 0/8   done                            
+Writing inode tables: 0/8   done                            
+Creating journal (4096 blocks): done
+Writing superblocks and filesystem accounting information: 0/8   done
+
+meta-data=/dev/loop14p1          isize=512    agcount=4, agsize=131008 blks
+         =                       sectsz=512   attr=2, projid32bit=1
+         =                       crc=1        finobt=1, sparse=1, rmapbt=1
+         =                       reflink=1    bigtime=1 inobtcount=1 nrext64=1
+         =                       exchange=0   metadir=0
+data     =                       bsize=4096   blocks=524032, imaxpct=25
+         =                       sunit=0      swidth=0 blks
+naming   =version 2              bsize=4096   ascii-ci=0, ftype=1, parent=0
+log      =internal log           bsize=4096   blocks=16384, version=2
+         =                       sectsz=512   sunit=0 blks, lazy-count=1
+realtime =none                   extsz=4096   blocks=0, rtextents=0
+         =                       rgcount=0    rgsize=0 extents
+         =                       zoned=0      start=0 reserved=0
+Discarding blocks...Done.
+Filesystem     Type              Size  Used Avail Use% Mounted on
+tmpfs          tmpfs             1.5G  4.0M  1.5G   1% /run
+/dev/sda2      ext4               40G   24G   14G  64% /
+tmpfs          tmpfs             3.7G     0  3.7G   0% /dev/shm
+none           tmpfs             1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none           tmpfs             1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+vmhgfs-fuse    fuse.vmhgfs-fuse  476G  362G  115G  76% /mnt/hgfs
+tmpfs          tmpfs             3.7G  8.0K  3.7G   1% /tmp
+tmpfs          tmpfs             738M   88K  738M   1% /run/user/1000
+/dev/sr0       iso9660           110M  110M     0 100% /run/media/elanskaya/CDROM
+/dev/sr1       iso9660           6.1G  6.1G     0 100% /run/media/elanskaya/Ubuntu 26.04.1 LTS amd64
+/dev/loop8p1   ext4              989M  276K  921M   1% /mnt/disk1
+/dev/loop14p1  xfs               2.0G   71M  1.9G   4% /mnt/disk2
+meta-data=/dev/loop14p1          isize=512    agcount=4, agsize=131008 blks
+         =                       sectsz=512   attr=2, projid32bit=1
+         =                       crc=1        finobt=1, sparse=1, rmapbt=1
+         =                       reflink=1    bigtime=1 inobtcount=1 nrext64=1
+         =                       exchange=0   metadir=0
+data     =                       bsize=4096   blocks=524032, imaxpct=25
+         =                       sunit=0      swidth=0 blks
+naming   =version 2              bsize=4096   ascii-ci=0, ftype=1, parent=0
+log      =internal log           bsize=4096   blocks=16384, version=2
+         =                       sectsz=512   sunit=0 blks, lazy-count=1
+realtime =none                   extsz=4096   blocks=0, rtextents=0
+         =                       rgcount=0    rgsize=0 extents
+         =                       zoned=0      start=0 reserved=0
+data blocks changed from 524032 to 786176
+-rw-r--r-- 1 root root 0 Nov 30 13:11 /mnt/disk2/testfile
+Filesystem     Type              Size  Used Avail Use% Mounted on
+tmpfs          tmpfs             1.5G  4.0M  1.5G   1% /run
+/dev/sda2      ext4               40G   24G   14G  64% /
+tmpfs          tmpfs             3.7G     0  3.7G   0% /dev/shm
+none           tmpfs             1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none           tmpfs             1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+vmhgfs-fuse    fuse.vmhgfs-fuse  476G  362G  115G  76% /mnt/hgfs
+tmpfs          tmpfs             3.7G  8.0K  3.7G   1% /tmp
+tmpfs          tmpfs             738M   88K  738M   1% /run/user/1000
+/dev/sr0       iso9660           110M  110M     0 100% /run/media/elanskaya/CDROM
+/dev/sr1       iso9660           6.1G  6.1G     0 100% /run/media/elanskaya/Ubuntu 26.04.1 LTS amd64
+/dev/loop8p1   ext4              989M  276K  921M   1% /mnt/disk1
+/dev/loop14p1  xfs               3.0G   91M  2.9G   3% /mnt/disk2
+NAME       MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
+fd0          2:0    1   1.4M  0 disk 
+loop0        7:0    0     4K  1 loop /snap/bare/5
+loop1        7:1    0  66.8M  1 loop /snap/core24/2307
+loop2        7:2    0    20M  1 loop /snap/desktop-security-center/151
+loop3        7:3    0  66.8M  1 loop /snap/core24/2124
+loop4        7:4    0  60.7M  1 loop /snap/core26/750
+loop5        7:5    0  14.2M  1 loop /snap/desktop-security-center/206
+loop6        7:6    0 297.8M  1 loop /snap/firefox/9181
+loop7        7:7    0 297.9M  1 loop /snap/firefox/9229
+loop8        7:8    0     2G  0 loop 
+├─loop8p1  259:0    0  1023M  0 part /mnt/disk1
+├─loop8p2  259:1    0   205M  0 part 
+├─loop8p3  259:2    0   205M  0 part 
+├─loop8p4  259:3    0     1K  0 part 
+└─loop8p5  259:4    0   613M  0 part 
+loop9        7:9    0   616M  1 loop /snap/gnome-46-2404/184
+loop10       7:10   0   616M  1 loop /snap/gnome-46-2404/177
+loop11       7:11   0  12.7M  1 loop /snap/firmware-updater/262
+loop12       7:12   0 473.1M  1 loop /snap/gnome-core26/35
+loop13       7:13   0   475M  1 loop /snap/gnome-core26/33
+loop14       7:14   0     4G  0 loop 
+└─loop14p1 259:5    0     3G  0 part /mnt/disk2
+loop15       7:15   0  91.7M  1 loop /snap/gtk-common-themes/1535
+loop16       7:16   0   1.5M  1 loop /snap/hwctl/131
+loop17       7:17   0   402M  1 loop /snap/mesa-2404/1839
+loop18       7:18   0 205.2M  1 loop /snap/mesa-2604/123
+loop19       7:19   0  50.1M  1 loop /snap/snapd/27710
+loop20       7:20   0  11.7M  1 loop /snap/snap-store/1504
+loop21       7:21   0  11.8M  1 loop /snap/snap-store/1390
+loop22       7:22   0  32.5M  1 loop /snap/snapd/28332
+loop23       7:23   0  18.4M  1 loop /snap/prompting-client/228
+loop24       7:24   0  18.8M  1 loop /snap/prompting-client/222
+loop25       7:25   0 128.5M  1 loop /snap/sublime-text/255
+loop26       7:26   0 128.5M  1 loop /snap/sublime-text/270
+loop27       7:27   0 118.6M  1 loop /snap/telegram-desktop/7184
+loop28       7:28   0   828K  1 loop /snap/snapd-desktop-integration/391
+loop29       7:29   0 222.9M  1 loop /snap/thunderbird/1312
+loop30       7:30   0 118.8M  1 loop /snap/telegram-desktop/7190
+loop31       7:31   0   223M  1 loop /snap/thunderbird/1333
+loop32       7:32   0     1G  0 loop 
+loop33       7:33   0     1G  0 loop 
+loop34       7:34   0     1G  0 loop 
+loop35       7:35   0     1G  0 loop 
+loop36       7:36   0     0B  0 loop 
+loop37       7:37   0     0B  0 loop 
+loop38       7:38   0  12.7M  1 loop /snap/firmware-updater/289
+loop39       7:39   0   1.5M  1 loop /snap/hwctl/146
+sda          8:0    0    40G  0 disk 
+├─sda1       8:1    0     1M  0 part 
+└─sda2       8:2    0    40G  0 part /
+sr0         11:0    1 109.6M  0 rom  /run/media/elanskaya/CDROM
+sr1         11:1    1     6G  0 rom  /run/media/elanskaya/Ubuntu 26.04.1 LTS amd64
+Disk /dev/loop0: 4 KiB, 4096 bytes, 8 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop1: 66.84 MiB, 70086656 bytes, 136888 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop2: 19.96 MiB, 20930560 bytes, 40880 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop3: 66.79 MiB, 70033408 bytes, 136784 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop4: 60.69 MiB, 63639552 bytes, 124296 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop5: 14.24 MiB, 14929920 bytes, 29160 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop6: 297.82 MiB, 312287232 bytes, 609936 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop7: 297.88 MiB, 312348672 bytes, 610056 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/fd0: 1.41 MiB, 1474560 bytes, 2880 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: dos
+Disk identifier: 0x90909090
+
+Device     Boot      Start        End    Sectors  Size Id Type
+/dev/fd0p1      2425393296 4850786591 2425393296  1.1T 90 unknown
+/dev/fd0p2      2425393296 4850786591 2425393296  1.1T 90 unknown
+/dev/fd0p3      2425393296 4850786591 2425393296  1.1T 90 unknown
+/dev/fd0p4      2425393296 4850786591 2425393296  1.1T 90 unknown
+
+
+Disk /dev/sda: 40 GiB, 42949672960 bytes, 83886080 sectors
+Disk model: VMware Virtual S
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: F7FCC83F-5016-49A1-9196-1343DFE2D011
+
+Device     Start      End  Sectors Size Type
+/dev/sda1   2048     4095     2048   1M BIOS boot
+/dev/sda2   4096 83884031 83879936  40G Linux filesystem
+
+
+Disk /dev/loop8: 2 GiB, 2147483648 bytes, 4194304 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: dos
+Disk identifier: 0x469fff84
+
+Device       Boot   Start     End Sectors  Size Id Type
+/dev/loop8p1         2048 2097151 2095104 1023M 83 Linux
+/dev/loop8p2      2097152 2516991  419840  205M 83 Linux
+/dev/loop8p3      2516992 2936831  419840  205M 83 Linux
+/dev/loop8p4      2936832 4194303 1257472  614M  f W95 Ext'd (LBA)
+/dev/loop8p5      2938880 4194303 1255424  613M 83 Linux
+
+
+Disk /dev/loop9: 616.03 MiB, 645951488 bytes, 1261624 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop10: 616.03 MiB, 645951488 bytes, 1261624 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop12: 473.11 MiB, 496091136 bytes, 968928 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop13: 474.98 MiB, 498053120 bytes, 972760 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop14: 4 GiB, 4294967296 bytes, 8388608 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: gpt
+Disk identifier: 768DF7BF-20CA-4164-9EFF-EC4C62C35DC9
+
+Device        Start     End Sectors Size Type
+/dev/loop14p1  2048 6291455 6289408   3G Linux filesystem
+
+
+Disk /dev/loop15: 91.69 MiB, 96141312 bytes, 187776 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop11: 12.7 MiB, 13320192 bytes, 26016 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop16: 1.51 MiB, 1581056 bytes, 3088 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop17: 401.98 MiB, 421507072 bytes, 823256 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop18: 205.23 MiB, 215195648 bytes, 420304 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop19: 50.1 MiB, 52535296 bytes, 102608 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop21: 11.81 MiB, 12382208 bytes, 24184 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop20: 11.74 MiB, 12312576 bytes, 24048 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop22: 32.51 MiB, 34091008 bytes, 66584 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop23: 18.4 MiB, 19296256 bytes, 37688 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop24: 18.83 MiB, 19746816 bytes, 38568 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop25: 128.54 MiB, 134787072 bytes, 263256 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop26: 128.54 MiB, 134782976 bytes, 263248 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop27: 118.59 MiB, 124354560 bytes, 242880 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop28: 828 KiB, 847872 bytes, 1656 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop29: 222.87 MiB, 233693184 bytes, 456432 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop31: 223.04 MiB, 233877504 bytes, 456792 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop30: 118.81 MiB, 124579840 bytes, 243320 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop32: 1 GiB, 1073741824 bytes, 2097152 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop33: 1 GiB, 1073741824 bytes, 2097152 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop34: 1 GiB, 1073741824 bytes, 2097152 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop35: 1 GiB, 1073741824 bytes, 2097152 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop38: 12.74 MiB, 13357056 bytes, 26088 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+
+
+Disk /dev/loop39: 1.5 MiB, 1572864 bytes, 3072 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Reading package lists...
+Building dependency tree...
+Reading state information...
+mdadm is already the newest version (4.5-5ubuntu1.1).
+Solving dependencies...
+0 upgraded, 0 newly installed, 0 to remove and 5 not upgraded.
+mdadm: Defaulting to version 1.2 metadata
+mdadm: array /dev/md0 started.
+/dev/md0:
+           Version : 1.2
+     Creation Time : Mon Nov 30 13:11:27 2026
+        Raid Level : raid1
+        Array Size : 1046528 (1022.00 MiB 1071.64 MB)
+     Used Dev Size : 1046528 (1022.00 MiB 1071.64 MB)
+      Raid Devices : 2
+     Total Devices : 2
+       Persistence : Superblock is persistent
+
+     Intent Bitmap : Internal
+
+       Update Time : Mon Nov 30 13:11:27 2026
+             State : clean, resyncing 
+    Active Devices : 2
+   Working Devices : 2
+    Failed Devices : 0
+     Spare Devices : 0
+
+Consistency Policy : bitmap
+
+     Resync Status : 3% complete
+
+              Name : elanskaya:0  (local to host elanskaya)
+              UUID : 6b839b3e:36a417c8:414dac48:d1e2a373
+            Events : 0
+
+    Number   Major   Minor   RaidDevice State
+       0       7       32        0      active sync   /dev/loop32
+       1       7       33        1      active sync   /dev/loop33
+Personalities : [raid1] 
+md0 : active raid1 loop33[1] loop32[0]
+      1046528 blocks super 1.2 [2/2] [UU]
+      [>....................]  resync =  4.8% (51072/1046528) finish=0.3min speed=51072K/sec
+      bitmap: 1/1 pages [4KB], 65536KB chunk
+
+unused devices: <none>
+ARRAY /dev/md0 metadata=1.2 UUID=6b839b3e:36a417c8:414dac48:d1e2a373
+Filesystem     Type              Size  Used Avail Use% Mounted on
+tmpfs          tmpfs             1.5G  4.0M  1.5G   1% /run
+/dev/sda2      ext4               40G   24G   14G  64% /
+tmpfs          tmpfs             3.7G     0  3.7G   0% /dev/shm
+none           tmpfs             1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none           tmpfs             1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+vmhgfs-fuse    fuse.vmhgfs-fuse  476G  362G  115G  76% /mnt/hgfs
+tmpfs          tmpfs             3.7G  8.0K  3.7G   1% /tmp
+tmpfs          tmpfs             738M   88K  738M   1% /run/user/1000
+/dev/sr0       iso9660           110M  110M     0 100% /run/media/elanskaya/CDROM
+/dev/sr1       iso9660           6.1G  6.1G     0 100% /run/media/elanskaya/Ubuntu 26.04.1 LTS amd64
+/dev/loop8p1   ext4              989M  276K  921M   1% /mnt/disk1
+/dev/loop14p1  xfs               3.0G   91M  2.9G   3% /mnt/disk2
+Filesystem      Inodes  IUsed   IFree IUse% Mounted on
+tmpfs           819200   1746  817454    1% /run
+/dev/sda2      2621440 221534 2399906    9% /
+tmpfs           944195      1  944194    1% /dev/shm
+none              1024      1    1023    1% /run/credentials/systemd-journald.service
+none              1024      1    1023    1% /run/credentials/systemd-resolved.service
+vmhgfs-fuse          0      0       0     - /mnt/hgfs
+tmpfs          1048576     80 1048496    1% /tmp
+tmpfs           188839    164  188675    1% /run/user/1000
+/dev/sr0             0      0       0     - /run/media/elanskaya/CDROM
+/dev/sr1             0      0       0     - /run/media/elanskaya/Ubuntu 26.04.1 LTS amd64
+/dev/loop8p1     65536     12   65524    1% /mnt/disk1
+/dev/loop14p1  1572352      4 1572348    1% /mnt/disk2
+  Physical volume "/dev/loop34" successfully created.
+  Volume group "myvg" successfully created
+  Logical volume "lv1" created.
+  Logical volume "lv2" created.
+meta-data=/dev/myvg/lv1          isize=512    agcount=4, agsize=32512 blks
+         =                       sectsz=512   attr=2, projid32bit=1
+         =                       crc=1        finobt=1, sparse=1, rmapbt=1
+         =                       reflink=1    bigtime=1 inobtcount=1 nrext64=1
+         =                       exchange=0   metadir=0
+data     =                       bsize=4096   blocks=130048, imaxpct=25
+         =                       sunit=0      swidth=0 blks
+naming   =version 2              bsize=4096   ascii-ci=0, ftype=1, parent=0
+log      =internal log           bsize=4096   blocks=16384, version=2
+         =                       sectsz=512   sunit=0 blks, lazy-count=1
+realtime =none                   extsz=4096   blocks=0, rtextents=0
+         =                       rgcount=0    rgsize=0 extents
+         =                       zoned=0      start=0 reserved=0
+Discarding blocks...Done.
+meta-data=/dev/myvg/lv2          isize=512    agcount=4, agsize=32768 blks
+         =                       sectsz=512   attr=2, projid32bit=1
+         =                       crc=1        finobt=1, sparse=1, rmapbt=1
+         =                       reflink=1    bigtime=1 inobtcount=1 nrext64=1
+         =                       exchange=0   metadir=0
+data     =                       bsize=4096   blocks=131072, imaxpct=25
+         =                       sunit=0      swidth=0 blks
+naming   =version 2              bsize=4096   ascii-ci=0, ftype=1, parent=0
+log      =internal log           bsize=4096   blocks=16384, version=2
+         =                       sectsz=512   sunit=0 blks, lazy-count=1
+realtime =none                   extsz=4096   blocks=0, rtextents=0
+         =                       rgcount=0    rgsize=0 extents
+         =                       zoned=0      start=0 reserved=0
+Discarding blocks...Done.
+Filesystem            Size  Used Avail Use% Mounted on
+tmpfs                 1.5G  4.1M  1.5G   1% /run
+/dev/sda2              40G   23G   15G  62% /
+tmpfs                 3.7G     0  3.7G   0% /dev/shm
+none                  1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                  1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+vmhgfs-fuse           476G  362G  115G  76% /mnt/hgfs
+tmpfs                 3.7G  8.0K  3.7G   1% /tmp
+tmpfs                 738M   88K  738M   1% /run/user/1000
+/dev/sr0              110M  110M     0 100% /run/media/elanskaya/CDROM
+/dev/sr1              6.1G  6.1G     0 100% /run/media/elanskaya/Ubuntu 26.04.1 LTS amd64
+/dev/loop8p1          989M  276K  921M   1% /mnt/disk1
+/dev/loop14p1         3.0G   91M  2.9G   3% /mnt/disk2
+/dev/mapper/myvg-lv1  444M   35M  410M   8% /mnt/lv1
+/dev/mapper/myvg-lv2  448M   35M  414M   8% /mnt/lv2
+  PV          VG   Fmt  Attr PSize    PFree
+  /dev/loop34 myvg lvm2 a--  1020.00m    0 
+  LV   VG   Attr       LSize   Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  lv1  myvg -wi-ao---- 508.00m                                                    
+  lv2  myvg -wi-ao---- 512.00m                                                    
+  VG   #PV #LV #SN Attr   VSize    VFree
+  myvg   1   2   0 wz--n- 1020.00m    0 
+  Physical volume "/dev/loop35" successfully created.
+  Volume group "myvg" successfully extended
+  Size of logical volume myvg/lv1 changed from 508.00 MiB (127 extents) to 1.49 GiB (382 extents).
+  Logical volume myvg/lv1 successfully resized.
+meta-data=/dev/mapper/myvg-lv1   isize=512    agcount=4, agsize=32512 blks
+         =                       sectsz=512   attr=2, projid32bit=1
+         =                       crc=1        finobt=1, sparse=1, rmapbt=1
+         =                       reflink=1    bigtime=1 inobtcount=1 nrext64=1
+         =                       exchange=0   metadir=0
+data     =                       bsize=4096   blocks=130048, imaxpct=25
+         =                       sunit=0      swidth=0 blks
+naming   =version 2              bsize=4096   ascii-ci=0, ftype=1, parent=0
+log      =internal log           bsize=4096   blocks=16384, version=2
+         =                       sectsz=512   sunit=0 blks, lazy-count=1
+realtime =none                   extsz=4096   blocks=0, rtextents=0
+         =                       rgcount=0    rgsize=0 extents
+         =                       zoned=0      start=0 reserved=0
+data blocks changed from 130048 to 391168
+Filesystem            Size  Used Avail Use% Mounted on
+tmpfs                 1.5G  4.1M  1.5G   1% /run
+/dev/sda2              40G   23G   15G  62% /
+tmpfs                 3.7G     0  3.7G   0% /dev/shm
+none                  1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none                  1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+vmhgfs-fuse           476G  362G  115G  76% /mnt/hgfs
+tmpfs                 3.7G  8.0K  3.7G   1% /tmp
+tmpfs                 738M   88K  738M   1% /run/user/1000
+/dev/sr0              110M  110M     0 100% /run/media/elanskaya/CDROM
+/dev/sr1              6.1G  6.1G     0 100% /run/media/elanskaya/Ubuntu 26.04.1 LTS amd64
+/dev/loop8p1          989M  276K  921M   1% /mnt/disk1
+/dev/loop14p1         3.0G   91M  2.9G   3% /mnt/disk2
+/dev/mapper/myvg-lv1  1.5G   55M  1.4G   4% /mnt/lv1
+/dev/mapper/myvg-lv2  448M   35M  414M   8% /mnt/lv2
+  PV          VG   Fmt  Attr PSize    PFree
+  /dev/loop34 myvg lvm2 a--  1020.00m    0 
+  /dev/loop35 myvg lvm2 a--  1020.00m    0 
+  LV   VG   Attr       LSize   Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert
+  lv1  myvg -wi-ao----   1.49g                                                    
+  lv2  myvg -wi-ao---- 512.00m                                                    
+  VG   #PV #LV #SN Attr   VSize VFree
+  myvg   2   2   0 wz--n- 1.99g    0 

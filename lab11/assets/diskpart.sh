@@ -20,7 +20,7 @@ create_disks() {
 
     if [ ! -b /dev/sdb ]; then
         create_loop sdb 2048
-        create_loop sdc 3072
+        create_loop sdc 4096
         create_loop sdd 1024
         create_loop sde 1024
         create_loop sdf 1024
@@ -104,17 +104,20 @@ main_task() {
     sudo mkdir -p /mnt/lv1 /mnt/lv2
     sudo mount /dev/myvg/lv1 /mnt/lv1
     sudo mount /dev/myvg/lv2 /mnt/lv2
-    df -h; pvs; vgs; lvs
+    sudo df -h
+    sudo pvs
+    sudo lvs
+    sudo vgs
 
     sudo pvcreate "$SDG"
     sudo vgextend myvg "$SDG"
     sudo lvextend -l +100%FREE /dev/myvg/lv1
     sudo xfs_growfs /mnt/lv1
 
-    df -h
-    pvs
-    lvs
-    vgs
+    sudo df -h
+    sudo pvs
+    sudo lvs
+    sudo vgs
 }
 
 clean_all() {
