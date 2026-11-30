@@ -4,6 +4,11 @@ set -e
 LOOP_DIR=/opt/loopdisks
 sudo mkdir -p "$LOOP_DIR"
 
+install_deps() {
+    sudo apt update
+    sudo apt install -y mdadm lvm2 xfsprogs
+}
+
 get_loop() {
     losetup -j "$LOOP_DIR/$1.img" | cut -d: -f1
 }
