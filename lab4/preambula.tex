@@ -42,8 +42,8 @@
 
 % listings
 
-\lstdefinestyle{python}{
-	language=Python,
+\lstdefinestyle{bash}{
+	language=bash,
 	basicstyle=\ttfamily\footnotesize,
 	keywordstyle=\color{blue},
 	stringstyle=\color{red},
@@ -56,12 +56,13 @@
 	tabsize=4,
 	captionpos=b,
 	breaklines=true,
-	breakatwhitespace=true
+	breakatwhitespace=true,
+	literate = {\$\#}{{{\$\#}}}2 {\$\# }{{{\$\# }}}2,
 }
 
 \lstset{
-	style=python,
-	inputpath=dir/
+	style=bash,
+	inputpath=assets/
 }
 
 % graphics 
