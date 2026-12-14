@@ -21,14 +21,14 @@
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-14 13-44-31.png"}
 	\caption{Результат проверки ShellCheck}
 \end{figure}
 \FloatBarrier
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-14 13-36-07.png"}
 	\caption{Результат работы скрипта}
 \end{figure}
 \FloatBarrier
@@ -42,14 +42,14 @@
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-14 13-44-49.png"}
 	\caption{Результат проверки ShellCheck}
 \end{figure}
 \FloatBarrier
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-14 13-36-23.png"}
 	\caption{Результат работы скрипта}
 \end{figure}
 \FloatBarrier
@@ -63,14 +63,14 @@
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-14 13-45-18.png"}
 	\caption{Результат проверки ShellCheck}
 \end{figure}
 \FloatBarrier
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-14 13-37-10.png"}
 	\caption{Результат работы скрипта}
 \end{figure}
 \FloatBarrier
@@ -84,14 +84,14 @@
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-14 13-45-31.png"}
 	\caption{Результат проверки ShellCheck}
 \end{figure}
 \FloatBarrier
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-14 13-37-35.png"}
 	\caption{Результат работы скрипта}
 \end{figure}
 \FloatBarrier
@@ -105,14 +105,14 @@
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-14 13-45-43.png"}
 	\caption{Результат проверки ShellCheck}
 \end{figure}
 \FloatBarrier
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-14 13-38-01.png"}
 	\caption{Результат работы скрипта}
 \end{figure}
 \FloatBarrier
@@ -126,14 +126,14 @@
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-14 13-46-04.png"}
 	\caption{Результат проверки ShellCheck}
 \end{figure}
 \FloatBarrier
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-14 13-38-37.png"}
 	\caption{Результат работы скрипта}
 \end{figure}
 \FloatBarrier
@@ -153,25 +153,42 @@
 \begin{enumerate}
 	\item \textit{В чем разница между запуском скрипта следующими командами:}\newline 
 	\texttt{\$ bash my\_script.sh}\newline \texttt{\$ sh my\_script.sh}\newline 
-
-
+	Первая команда запускает скрипт явно через интерпретатор Bash.
+	Вторая запускает через sh, который в разных системах может быть dash, bash в POSIX-режиме и т.п.
+	%При явном указании интерпретатора shebang игнорируется. Bash-специфичный синтаксис может не работать под sh.
 	\item \textit{Как можно использовать зарезервированные переменные в Bash? Приведите 2-3 примера.}\newline 
-	
+	\texttt{\$0} -- имя скрипта.
+	\texttt{\$\#} -- количество переданных аргументов.
+	\texttt{\$?} -- код завершения последней команды.
+	\texttt{\$@} -- все аргументы как отдельные строки.
+	\texttt{\$\$} -- PID текущего процесса.
 	\item \textit{Приведите пример, когда лучше передавать параметры в скрипт при запуске, а когда – в интерактивном режиме.}\newline 
-	
+	При запуске -- для автоматизации, cron, повторяемых задач:
+	\texttt{./backup.sh /data /backup}
+	Интерактивно -- когда значение заранее неизвестно, нужно подтверждение, выбор из меню или ввод данных пользователем:
+	\texttt{read -p "input filename: " filename}.
 	\item \textit{Как запустить скрипт на выполнение? Приведите примеры.}\newline 
-	
+	Сделать исполняемым и запустить: 
+	\texttt{\\ chmod +x script.sh \\./script.sh\\}	;
+	через интерпретатор:
+	\texttt{\\ bash script.sh \\sh script.sh\\};
+	выполнить в текущей оболочке:
+	\texttt{\\ source script.sh} или \texttt{. script.sh}.
 	\item \textit{Что такое shebang?}\newline 
-	
+	Это первая строка скрипта вида \texttt{\#!/usr/bin/env bash} или \texttt{\#!/bin/bash}, которая указывает ядру, какой интерпретатор использовать при непосредственном запуске файла.
 	\item \textit{Как проверить код завершения последней команды?}\newline 
-	
+	Сразу после команды посмотреть \texttt{\$?}.
 	\item \textit{Какой результат работы команды будет в терминале:} \newline 
 	\texttt{\$ echo 'Текущее \$str \$(date +\%T)'}\newline 
-
+	Ровно такое же (так как строка в кавычках).
 	\item \textit{Как можно проверить количество переданных в скрипт аргументов?}\newline 
-	
+	Использовать \texttt{\$\#}.
 	\item \textit{Как можно вывести значение переданного одиннадцатым аргумента?}\newline 
-	
+	\texttt{echo "\${11}"}.
 	\item \textit{Приведите 2-3 примера зарезервированных переменных, не указанных в методических указаниях к работе.}\newline 
-	
+	\texttt{\$HOME} -- домашний каталог пользователя.
+	\texttt{\$PWD} -- текущий рабочий каталог.
+	\texttt{\$USER} -- имя текущего пользователя.
+	\texttt{\$PATH} -- список каталогов для поиска исполняемых файлов.
+	\texttt{\$RANDOM} -- случайное число.
 \end{enumerate}
