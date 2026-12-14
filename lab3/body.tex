@@ -13,23 +13,63 @@
 \begin{figure}[!htbp]
 	\centering
 	%\includegraphics[width=0.6\linewidth]{""}
-	\caption{}
+	\caption{Содержимое файлов /etc/passwd, /etc/shadow, /etc/group}
 \end{figure}
 \FloatBarrier
 
 \ssection{Задание 2. Создание пользователей и работа с терминалами}
 
+\begin{figure}[!htbp]
+	\centering
+	%\includegraphics[width=0.6\linewidth]{""}
+	\caption{Создание пользователей и проверка прав}
+\end{figure}
+\FloatBarrier
+
 \ssection{Задание 3. Установка прав на каталоги и файлы}
+
+\begin{figure}[!htbp]
+	\centering
+	%\includegraphics[width=0.6\linewidth]{""}
+	\caption{Создание каталогов}
+\end{figure}
+\FloatBarrier
 
 \ssection{Задание 4. Дополнительные атрибуты файлов}
 
-%\lstinputlisting[style=python, caption={}]{}
+\begin{figure}[!htbp]
+	\centering
+	%\includegraphics[width=0.6\linewidth]{""}
+	\caption{Установка запрета на редактирование}
+\end{figure}
+\FloatBarrier
 
 \ssection{Дополнительное задание 1. SGID (Set Group ID) для каталогов}
 
+\begin{figure}[!htbp]
+	\centering
+	%\includegraphics[width=0.6\linewidth]{""}
+	\caption{Создание home/shared\_dir}
+\end{figure}
+\FloatBarrier
+
 \ssection{Дополнительное задание 2. Sticky Bit}
 
+\begin{figure}[!htbp]
+	\centering
+	%\includegraphics[width=0.6\linewidth]{""}
+	\caption{Установка sticky bit на /home/temp1}
+\end{figure}
+\FloatBarrier
+
 \ssection{Дополнительное задание 3. Файлы в системе с SUID/SGID}
+
+\begin{figure}[!htbp]
+	\centering
+	%\includegraphics[width=0.6\linewidth]{""}
+	\caption{Файл /usr/bin/passwd}
+\end{figure}
+\FloatBarrier
 
 \ssr{Вывод}
 
@@ -43,23 +83,27 @@
 
 \begin{enumerate}
 	\item \textit{В каком файле хранятся пароли учетных записей пользователей? В каком виде хранятся пароли?}\newline 
-	
+	Пароли учетных записей хранятся в файле /etc/shadow (доступен только root). 
+	В поле пароля хранится не открытый пароль, а его криптографический хэш с солью.
 	\item \textit{Какая команда позволяет добавить пользователя с именем user\_1 и установить в интерактивном режиме пароль?}\newline 
-	
+	sudo adduser user\_1 
 	\item \textit{Как можно изменить пароль учетной записи?}\newline 
-	
+	passwd <username>
 	\item \textit{Как можно удалить пароль учетной записи? Приведите примеры}\newline 
-	
+	sudo passwd -d <username>
 	\item \textit{Как записываются права доступа к файлу в числовом формате? Приведите пример записи для файла с правом на чтение и исполнение для владельца.}\newline 
-	
+	r = 4, w = 2, x = 1:\\
+	r-x------ = 500 (chmod 500 file).
 	\item \textit{Какая команда используется для изменения прав на выполнение скрипта script.sh для владельца файла?}\newline 
-	
+	chmod u+x script.sh
 	\item \textit{Какие права нужны для входа в каталог?}\newline 
-	
+	Необходимо право x (execute/search) на каталог.
+	Для просмотра списка файлов нужно также r, для создания/удаления файлов -- w и x.
 	\item \textit{Какой пользователь может удалить файл file с правами 750, размещеннный в каталоге /home/user\_1?}\newline 
-	
+	Удаление файла определяется правами на каталог, а не на сам файл.
+	При стандартных правах /home/user\_1 (755 или 700) удалить файл могут владелец каталога user\_1 и root.
 	\item \textit{Как изменить владельца файла?}\newline 
-	
+	chown <username> file
 	\item \textit{Приведите пример команды, создающей каталог dir\_1 с правами на чтение и запись только для владельца и установленным Sticky bit, задав эти параметры в числовом формате}\newline 
-	
+	mkdir -m 1600 dir\_1 (Sticky-bit —--старшая цифра 1, владелец rw- = 6, группа --- = 0, остальные --- = 0).
 \end{enumerate}
