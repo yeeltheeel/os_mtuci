@@ -1,4 +1,6 @@
-# !/bin/bash
+# !/bin/bash +x
+
+trap 'printf "\e[32m%s@%s\e[0m:~$ %s\n" "$USER" "$HOSTNAME" "$BASH_COMMAND"' DEBUG
 
 # task 1
 pwd

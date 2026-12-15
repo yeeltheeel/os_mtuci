@@ -1,0 +1,3855 @@
+elanskaya@elanskaya:~$ pwd
+/home/elanskaya/Documents/lab2
+elanskaya@elanskaya:~$ cd /
+elanskaya@elanskaya:~$ ls -l
+total 4194380
+lrwxrwxrwx   1 root root          7 Apr 20  2026 bin -> usr/bin
+drwxr-xr-x   3 root root       4096 Nov 30 13:03 boot
+dr-xr-xr-x   2 root root       4096 Aug 26 09:31 cdrom
+drwxr-xr-x  19 root root       4580 Dec 15 13:12 dev
+drwxr-xr-x 145 root root      12288 Dec 15 13:15 etc
+drwxr-xr-x   8 root root       4096 Dec 15 13:15 home
+lrwxrwxrwx   1 root root          7 Apr 20  2026 lib -> usr/lib
+lrwxrwxrwx   1 root root          9 Apr 20  2026 lib64 -> usr/lib64
+drwx------   2 root root      16384 Nov  7 16:18 lost+found
+drwxr-xr-x   2 root root       4096 Aug 26 08:27 media
+drwxr-xr-x   7 root root       4096 Nov 30 13:03 mnt
+drwxr-xr-x   3 root root       4096 Nov 19 12:08 opt
+dr-xr-xr-x 369 root root          0 Dec 15 13:12 proc
+drwx------   7 root root       4096 Nov 17 12:08 root
+drwxr-xr-x  48 root root       1200 Dec 15 13:56 run
+lrwxrwxrwx   1 root root          8 Apr 20  2026 sbin -> usr/sbin
+drwxr-xr-x  22 root root       4096 Nov 15 20:33 snap
+drwxr-xr-x   2 root root       4096 Aug 26 08:27 srv
+-rw-------   1 root root 4294967296 Nov  7 16:22 swap.img
+dr-xr-xr-x  13 root root          0 Dec 15 13:15 sys
+drwxrwxrwt  18 root root        400 Dec 15 14:07 tmp
+drwxr-xr-x  12 root root       4096 Aug 26 08:27 usr
+drwxr-xr-x  14 root root       4096 Nov  7 16:29 var
+elanskaya@elanskaya:~$ ls -l /bin
+lrwxrwxrwx 1 root root 7 Apr 20  2026 /bin -> usr/bin
+elanskaya@elanskaya:~$ ls -l /sbin
+lrwxrwxrwx 1 root root 8 Apr 20  2026 /sbin -> usr/sbin
+elanskaya@elanskaya:~$ ls -l /etc
+total 1204
+drwxr-xr-x  5 root                 root                  4096 Aug 26 08:30 ModemManager
+drwxr-xr-x  8 root                 root                  4096 Nov  7 16:27 NetworkManager
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:33 PackageKit
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:31 UPower
+drwxr-xr-x 11 root                 root                  4096 Aug 26 08:33 X11
+-rw-r--r--  1 root                 root                  4027 Nov  4  2025 adduser.conf
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:29 alsa
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:40 alternatives
+-rw-r--r--  1 root                 root                   394 Oct 31  2025 anacrontab
+drwxr-xr-x  5 root                 root                  4096 Aug 26 08:29 apm
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:29 apparmor
+drwxr-xr-x  9 root                 root                  4096 Nov 20 14:44 apparmor.d
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:31 apport
+drwxr-xr-x  9 root                 root                  4096 Nov  7 16:23 apt
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:31 avahi
+-rw-r--r--  1 root                 root                  2553 Feb 13  2026 bash.bashrc
+-rw-r--r--  1 root                 root                    45 Sep 29  2025 bash_completion
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:30 bash_completion.d
+-rw-r--r--  1 root                 root                   367 Mar 10  2026 bindresvport.blacklist
+drwxr-xr-x  2 root                 root                  4096 Apr 15  2026 binfmt.d
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:27 bluetooth
+-rw-r-----  1 root                 root                    33 Aug 26 08:33 brlapi.key
+drwxr-xr-x  7 root                 root                  4096 Aug 26 08:30 brltty
+-rw-r--r--  1 root                 root                 30761 Mar 20  2026 brltty.conf
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:27 ca-certificates
+-rw-r--r--  1 root                 root                  6430 Nov  7 16:27 ca-certificates.conf
+-rw-r--r--  1 root                 root                  6274 Aug 26 08:28 ca-certificates.conf.dpkg-old
+drwxr-s---  2 root                 dip                   4096 Aug 26 08:31 chatscripts
+drwxr-xr-x  4 root                 root                  4096 Aug 26 08:27 chrony
+drwxr-xr-x  5 root                 root                  4096 Nov 20 14:32 cloud
+drwxr-xr-x  2 colord               colord                4096 Nov  7 16:29 colord
+drwxr-xr-x  2 root                 root                  4096 Nov 15 20:26 console-setup
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:31 cracklib
+drwx------  2 root                 root                  4096 Apr 15  2026 credstore
+drwx------  2 root                 root                  4096 Apr 15  2026 credstore.encrypted
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:40 cron.d
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:26 cron.daily
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:27 cron.hourly
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:30 cron.monthly
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:31 cron.weekly
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:30 cron.yearly
+-rw-r--r--  1 root                 root                  1136 Nov  5  2025 crontab
+drwxr-xr-x  5 root                 lp                    4096 Dec 15 13:17 cups
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:31 cupshelpers
+drwxr-xr-x  4 root                 root                  4096 Aug 26 08:27 dbus-1
+drwxr-xr-x  4 root                 root                  4096 Aug 26 08:30 dconf
+-rw-r--r--  1 root                 root                  2967 Feb 16  2026 debconf.conf
+-rw-r--r--  1 root                 root                    10 Apr 20  2026 debian_version
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:30 debuginfod
+drwxr-xr-x  4 root                 root                  4096 Nov 30 13:00 default
+-rw-r--r--  1 root                 root                  1706 Nov  4  2025 deluser.conf
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:27 depmod.d
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:27 dhcp
+-rw-r--r--  1 root                 root                  1289 Jan  7  2026 dhcpcd.conf
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:22 dictionaries-common
+drwxr-xr-x  4 root                 root                  4096 Aug 26 08:27 dpkg
+-rw-r--r--  1 root                 root                   117 Apr 13  2026 dracut.conf
+drwxr-xr-x  2 root                 root                  4096 Apr 13  2026 dracut.conf.d
+-rw-r--r--  1 root                 root                   685 Feb 13  2026 e2scrub.conf
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:29 emacs
+-rw-r--r--  1 root                 root                   106 Aug 26 08:27 environment
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:33 environment.d
+-rw-r--r--  1 root                 root                  1936 Mar 16  2025 ethertypes
+drwxr-xr-x  5 root                 root                  4096 Aug 26 08:30 fonts
+-rw-r--r--  1 root                 root                    20 Feb 20  2025 fprintd.conf
+-rw-r--r--  1 root                 root                   556 Nov 17 12:08 fstab
+-rw-r--r--  1 root                 root                   725 Mar 21  2026 fuse.conf
+drwxr-xr-x  4 root                 root                  4096 Nov 18 13:47 fwupd
+-rw-r--r--  1 root                 root                  2584 Jan 23  2026 gai.conf
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:31 gdb
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:27 gdm3
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:33 geoclue
+drwxr-xr-x  4 root                 root                  4096 Aug 26 08:29 ghostscript
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:29 glvnd
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:30 gnome
+drwxr-xr-x  2 gnome-remote-desktop gnome-remote-desktop  4096 Aug 26 08:33 gnome-remote-desktop
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:28 gnutls
+-rw-r--r--  1 root                 root                  3986 Mar 15  2026 gprofng.rc
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:31 groff
+-rw-r--r--  1 root                 root                  1221 Dec 15 13:15 group
+-rw-r--r--  1 root                 root                  1210 Dec 15 13:14 group-
+drwxr-xr-x  2 root                 root                  4096 Nov 18 13:47 grub.d
+-rw-r-----  1 root                 shadow                1045 Dec 15 13:15 gshadow
+-rw-r-----  1 root                 shadow                1034 Dec 15 13:14 gshadow-
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:27 gss
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:33 gtk-3.0
+-rw-r--r--  1 root                 root                  4448 Apr 16  2024 hdparm.conf
+-rw-r--r--  1 root                 root                    92 Apr 20  2026 host.conf
+-rw-r--r--  1 root                 root                    10 Nov  7 16:23 hostname
+-rw-r--r--  1 root                 root                   224 Nov  7 16:23 hosts
+-rw-r--r--  1 root                 root                   411 Aug 26 08:30 hosts.allow
+-rw-r--r--  1 root                 root                   711 Aug 26 08:30 hosts.deny
+drwxr-xr-x  2 root                 root                  4096 Nov 20 14:32 hp
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:30 ifplugd
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:31 init
+drwxr-xr-x  2 root                 root                  4096 Nov 20 14:44 init.d
+drwxr-xr-x  5 root                 root                  4096 Aug 26 08:31 initramfs-tools
+-rw-r--r--  1 root                 root                  1875 Feb 13  2026 inputrc
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:33 insserv.conf.d
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:31 ipp-usb
+-rw-r--r--  1 root                 root                    26 Aug 24 13:33 issue
+-rw-r--r--  1 root                 root                    19 Aug 24 13:33 issue.net
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:31 kdump
+drwxr-xr-x  6 root                 root                  4096 Aug 26 08:30 kernel
+drwxr-xr-x  2 root                 root                  4096 Nov 20 14:44 krb5.conf.d
+-rw-r--r--  1 root                 root                 69787 Nov 30 13:03 ld.so.cache
+-rw-r--r--  1 root                 root                    34 Mar 10  2026 ld.so.conf
+drwxr-xr-x  2 root                 root                  4096 Nov 15 20:23 ld.so.conf.d
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:30 ldap
+-rw-r--r--  1 root                 root                   267 Apr 20  2026 legal
+-rw-r--r--  1 root                 root                    27 Jun 12  2024 libao.conf
+-rw-r--r--  1 root                 root                   191 Mar 20  2026 libaudit.conf
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:29 libblockdev
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:31 libibverbs.d
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:30 libnl-3
+-rw-r--r--  1 root                 root                    17 Nov  7 16:29 locale.conf
+-rw-r--r--  1 root                 root                  9634 Nov 15 20:23 locale.gen
+lrwxrwxrwx  1 root                 root                    33 Nov  7 16:29 localtime -> /usr/share/zoneinfo/Europe/Moscow
+drwxr-xr-x  5 root                 root                  4096 Nov 30 13:00 logcheck
+-rw-r--r--  1 root                 root                  5939 Feb  2  2026 login.defs
+-rw-r--r--  1 root                 root                   586 Dec  6  2025 logrotate.conf
+drwxr-xr-x  2 root                 root                  4096 Nov 20 14:44 logrotate.d
+-rw-r--r--  1 root                 root                   107 Aug 24 13:33 lsb-release
+drwxr-xr-x  5 root                 root                  4096 Nov 30 13:03 lvm
+-r--r--r--  1 root                 root                    33 Nov  7 16:21 machine-id
+-rw-r--r--  1 root                 root                   111 Feb  2  2026 magic
+-rw-r--r--  1 root                 root                   111 Feb  2  2026 magic.mime
+-rw-r--r--  1 root                 root                 14531 Nov 20 14:33 mailcap
+-rw-r--r--  1 root                 root                   449 Jul  2 21:56 mailcap.order
+-rw-r--r--  1 root                 root                  5230 Feb  2  2026 manpath.config
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:40 mc
+drwxr-xr-x  2 root                 root                  4096 Nov 30 13:00 mdadm
+-rw-r--r--  1 root                 root                   345 Nov 30 13:11 mdadm.conf
+-rw-r--r--  1 root                 root                 78419 Oct 14  2025 mime.types
+-rw-r--r--  1 root                 root                   775 Feb 13  2026 mke2fs.conf
+drwxr-xr-x  2 root                 root                  4096 Nov 30 13:00 modprobe.d
+-rw-r--r--  1 root                 root                   212 Aug 26 08:27 modules
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:34 modules-load.d
+lrwxrwxrwx  1 root                 root                    19 Aug 26 08:27 mtab -> ../proc/self/mounts
+-rw-r--r--  1 root                 root                 12026 Nov 21  2025 nanorc
+-rw-r--r--  1 root                 root                   767 Mar 28  2026 netconfig
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:21 netplan
+drwxr-xr-x  6 root                 root                  4096 Aug 26 08:30 network
+drwxr-xr-x  8 root                 root                  4096 Aug 26 08:27 networkd-dispatcher
+-rw-r--r--  1 root                 root                    91 Apr 20  2026 networks
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:27 newt
+-rwxr-xr-x  1 root                 root                   243 Jun 10  2025 nftables.conf
+-rw-r--r--  1 root                 root                   594 Aug 26 08:30 nsswitch.conf
+drwxr-xr-x  4 root                 root                  4096 Nov  7 16:26 openvpn
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:27 opt
+lrwxrwxrwx  1 root                 root                    21 Oct 16 11:37 os-release -> ../usr/lib/os-release
+-rw-r--r--  1 root                 root                   552 Jul  3  2025 pam.conf
+drwxr-xr-x  2 root                 root                  4096 Nov 20 14:44 pam.d
+-rw-r--r--  1 root                 root                  1309 Mar 31  2026 paperspecs
+-rw-r--r--  1 root                 root                  2896 Dec 15 13:15 passwd
+-rw-r--r--  1 root                 root                  2893 Dec 15 13:14 passwd-
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:30 pcmcia
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:29 perl
+drwxr-xr-x  4 root                 root                  4096 Aug 26 08:29 pki
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:31 plymouth
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:30 pm
+-rw-r--r--  1 root                 root                  7649 Aug 26 08:31 pnm2ppa.conf
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:29 polkit-1
+drwxr-xr-x  8 root                 root                  4096 Aug 26 08:31 ppp
+-rw-r--r--  1 root                 root                   641 Apr 20  2026 profile
+drwxr-xr-x  2 root                 root                  4096 Nov 20 14:32 profile.d
+-rw-r--r--  1 root                 root                  3144 Oct 18  2022 protocols
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:31 pulse
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:27 python3
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:26 python3.14
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:40 rc0.d
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:40 rc1.d
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:40 rc2.d
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:40 rc3.d
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:40 rc4.d
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:40 rc5.d
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:40 rc6.d
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:31 rcS.d
+lrwxrwxrwx  1 root                 root                    39 Aug 26 08:27 resolv.conf -> ../run/systemd/resolve/stub-resolv.conf
+lrwxrwxrwx  1 root                 root                    13 Jul 20 16:45 rmt -> /usr/sbin/rmt
+-rw-r--r--  1 root                 root                   911 Oct 18  2022 rpc
+-rw-r--r--  1 root                 root                  1213 Aug 21  2025 rsyslog.conf
+drwxr-xr-x  2 root                 root                  4096 Nov 20 14:32 rsyslog.d
+-rw-r--r--  1 root                 root                  5513 Sep 13  2025 rygel.conf
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:33 sane.d
+-rw-r--r--  1 root                 root                  3663 Sep 19  2025 screenrc
+drwxr-xr-x  4 root                 root                  4096 Nov  7 16:26 security
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:27 selinux
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:30 sensors.d
+-rw-r--r--  1 root                 root                 10749 Feb  2  2026 sensors3.conf
+-rw-r--r--  1 root                 root                 12990 Mar 16  2025 services
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:33 sgml
+-rw-r-----  1 root                 shadow                1523 Dec 15 13:15 shadow
+-rw-r-----  1 root                 shadow                1419 Dec 15 13:14 shadow-
+-rw-r--r--  1 root                 root                   134 Aug 26 08:33 shells
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:27 skel
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:26 snmp
+drwxr-xr-x  4 root                 root                  4096 Aug 26 08:31 speech-dispatcher
+drwxr-xr-x  3 root                 root                  4096 Nov  7 16:29 ssh
+drwxr-xr-x  4 root                 root                  4096 Nov  7 16:27 ssl
+drwxr-xr-x  3 root                 sssd                  4096 Aug 26 08:30 sssd
+-rw-r--r--  1 root                 root                    71 Dec 15 13:14 subgid
+-rw-r--r--  1 root                 root                    47 Dec 15 13:14 subgid-
+-rw-r--r--  1 root                 root                    71 Dec 15 13:14 subuid
+-rw-r--r--  1 root                 root                    47 Dec 15 13:14 subuid-
+-rw-r--r--  1 root                 root                  4354 Mar 13  2026 sudo.conf
+-rw-r--r--  1 root                 root                  9804 Mar 13  2026 sudo_logsrvd.conf
+-r--r-----  1 root                 root                  1800 Jan 21  2026 sudoers
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:27 sudoers.d
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:27 supercat
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:27 sysctl.d
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:30 sysstat
+drwxr-xr-x  6 root                 root                  4096 Nov  7 16:34 systemd
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:27 terminfo
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:34 thermald
+-rw-r--r--  1 root                 root                    14 Nov  7 16:29 timezone
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:30 tmpfiles.d
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:30 tpm2-tss
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:34 ubuntu-advantage
+-rw-r--r--  1 root                 root                  1259 Feb 26  2026 ucf.conf
+drwxr-xr-x  4 root                 root                  4096 Nov  7 16:34 udev
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:27 udisks2
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:31 ufw
+drwxr-xr-x  3 root                 root                  4096 Nov  7 16:34 update-manager
+drwxr-xr-x  2 root                 root                  4096 Nov 18 13:47 update-motd.d
+drwxr-xr-x  2 root                 root                  4096 Jul 23 15:34 update-notifier
+-rw-r--r--  1 root                 root                  1523 Dec  1  2025 usb_modeswitch.conf
+drwxr-xr-x  2 root                 root                  4096 Dec  6  2025 usb_modeswitch.d
+lrwxrwxrwx  1 root                 root                    16 Aug 26 08:27 vconsole.conf -> default/keyboard
+-rw-r--r--  1 root                 root                    51 Mar  7  2022 vdpau_wrapper.cfg
+drwxr-xr-x  2 root                 root                  4096 Nov 15 20:24 vim
+drwxr-xr-x  4 root                 root                  4096 Nov  7 16:23 vmware-tools
+lrwxrwxrwx  1 root                 root                    23 Mar  2  2026 vtrgb -> /etc/alternatives/vtrgb
+drwxr-xr-x  5 root                 root                  4096 Aug 26 08:29 vulkan
+-rw-r--r--  1 root                 root                  4942 Aug 20 02:59 wgetrc
+-rw-r--r--  1 root                 root                    30 Nov  7 16:29 whoopsie
+drwxr-xr-x  2 root                 root                  4096 Aug 26 08:31 wpa_supplicant
+-rw-r--r--  1 root                 root                   681 Feb 15  2026 xattr.conf
+drwxr-xr-x  6 root                 root                  4096 Aug 26 08:29 xdg
+drwxr-xr-x  3 root                 root                  4096 Aug 26 08:29 xemacs21
+drwxr-xr-x  2 root                 root                  4096 Nov  7 16:27 xml
+-rw-r--r--  1 root                 root                   460 Jan 20  2023 zsh_command_not_found
+elanskaya@elanskaya:~$ ls -l /dev
+total 0
+crw-r--r--   1 root      root     10, 235 Dec 15 13:12 autofs
+drwxr-xr-x   2 root      root        820 Dec 15 13:56 block
+drwxr-xr-x   2 root      root        100 Dec 15 13:12 bsg
+crw-------   1 root      root     10, 234 Dec 15 13:12 btrfs-control
+drwxr-xr-x   3 root      root         60 Dec 15 13:12 bus
+lrwxrwxrwx+  1 root      root          3 Dec 15 13:12 cdrom -> sr0
+drwxr-xr-x   2 root      root       3680 Dec 15 13:12 char
+crw-------   1 root      tty       5,   1 Dec 15 13:12 console
+lrwxrwxrwx   1 root      root         11 Dec 15 13:12 core -> /proc/kcore
+drwxr-xr-x   4 root      root         80 Dec 15 13:12 cpu
+crw-------   1 root      root     10, 260 Dec 15 13:12 cpu_dma_latency
+crw-------   1 root      root     10, 261 Dec 15 13:12 cpu_wakeup_latency
+crw-------   1 root      root     10, 203 Dec 15 13:12 cuse
+drwxr-xr-x  10 root      root        200 Dec 15 13:12 disk
+drwxr-xr-x   2 root      root         60 Dec 15 13:12 dma_heap
+drwxr-xr-x   3 root      root        100 Dec 15 13:12 dri
+crw-------   1 root      root     10, 258 Dec 15 13:12 ecryptfs
+crw-rw----   1 root      video    29,   0 Dec 15 13:12 fb0
+lrwxrwxrwx   1 root      root         13 Dec 15 13:12 fd -> /proc/self/fd
+brw-rw----   1 root      disk      2,   0 Dec 15 13:12 fd0
+crw-rw-rw-   1 root      root      1,   7 Dec 15 13:12 full
+crw-rw-rw-   1 root      root     10, 229 Dec 15 13:12 fuse
+crw-------   1 root      root    240,   0 Dec 15 13:12 hidraw0
+crw-------   1 root      root     10, 228 Dec 15 13:12 hpet
+drwxr-xr-x   2 root      root          0 Dec 15 13:12 hugepages
+crw-------   1 root      root     10, 183 Dec 15 13:12 hwrng
+drwxr-xr-x   4 root      root        320 Dec 15 13:12 input
+crw-r--r--   1 root      root      1,  11 Dec 15 13:12 kmsg
+lrwxrwxrwx   1 root      root         28 Dec 15 13:12 log -> /run/systemd/journal/dev-log
+crw-rw----   1 root      disk     10, 237 Dec 15 13:12 loop-control
+brw-rw----   1 root      disk      7,   0 Dec 15 13:12 loop0
+brw-rw----   1 root      disk      7,   1 Dec 15 13:12 loop1
+brw-rw----   1 root      disk      7,  10 Dec 15 13:12 loop10
+brw-rw----   1 root      disk      7,  11 Dec 15 13:12 loop11
+brw-rw----   1 root      disk      7,  12 Dec 15 13:12 loop12
+brw-rw----   1 root      disk      7,  13 Dec 15 13:12 loop13
+brw-rw----   1 root      disk      7,  14 Dec 15 13:12 loop14
+brw-rw----   1 root      disk      7,  15 Dec 15 13:12 loop15
+brw-rw----   1 root      disk      7,  16 Dec 15 13:12 loop16
+brw-rw----   1 root      disk      7,  17 Dec 15 13:12 loop17
+brw-rw----   1 root      disk      7,  18 Dec 15 13:12 loop18
+brw-rw----   1 root      disk      7,  19 Dec 15 13:12 loop19
+brw-rw----   1 root      disk      7,   2 Dec 15 13:12 loop2
+brw-rw----   1 root      disk      7,  20 Dec 15 13:12 loop20
+brw-rw----   1 root      disk      7,  21 Dec 15 13:12 loop21
+brw-rw----   1 root      disk      7,  22 Dec 15 13:12 loop22
+brw-rw----   1 root      disk      7,  23 Dec 15 13:12 loop23
+brw-rw----   1 root      disk      7,  24 Dec 15 13:22 loop24
+brw-rw----   1 root      disk      7,  25 Dec 15 13:12 loop25
+brw-rw----   1 root      disk      7,  26 Dec 15 13:12 loop26
+brw-rw----   1 root      disk      7,  27 Dec 15 13:12 loop27
+brw-rw----   1 root      disk      7,  28 Dec 15 13:12 loop28
+brw-rw----   1 root      disk      7,  29 Dec 15 13:12 loop29
+brw-rw----   1 root      disk      7,   3 Dec 15 13:12 loop3
+brw-rw----   1 root      disk      7,  30 Dec 15 13:12 loop30
+brw-rw----   1 root      disk      7,  31 Dec 15 13:12 loop31
+brw-rw----   1 root      disk      7,  32 Dec 15 13:17 loop32
+brw-rw----   1 root      disk      7,   4 Dec 15 13:12 loop4
+brw-rw----   1 root      disk      7,   5 Dec 15 13:12 loop5
+brw-rw----   1 root      disk      7,   6 Dec 15 13:12 loop6
+brw-rw----   1 root      disk      7,   7 Dec 15 13:12 loop7
+brw-rw----   1 root      disk      7,   8 Dec 15 13:12 loop8
+brw-rw----   1 root      disk      7,   9 Dec 15 13:12 loop9
+drwxr-xr-x   2 root      root         60 Dec 15 13:12 mapper
+crw-------   1 root      root     10, 227 Dec 15 13:12 mcelog
+crw-r-----   1 root      kmem      1,   1 Dec 15 13:12 mem
+drwxrwxrwt   2 root      root         40 Dec 15 13:12 mqueue
+drwxr-xr-x   2 root      root         60 Dec 15 13:12 net
+crw-rw-rw-   1 root      root      1,   3 Dec 15 13:12 null
+crw-------   1 root      root     10, 144 Dec 15 13:12 nvram
+crw-r-----   1 root      kmem      1,   4 Dec 15 13:12 port
+crw-------   1 root      root    108,   0 Dec 15 13:12 ppp
+crw-------   1 root      root     10,   1 Dec 15 13:12 psaux
+crw-rw-rw-   1 root      tty       5,   2 Dec 15 14:07 ptmx
+drwxr-xr-x   2 root      root          0 Dec 15 13:12 pts
+crw-rw-rw-   1 root      root      1,   8 Dec 15 13:12 random
+crw-rw-r--+  1 root      root     10, 242 Dec 15 13:12 rfkill
+lrwxrwxrwx   1 root      root          4 Dec 15 13:12 rtc -> rtc0
+crw-rw----   1 root      clock   247,   0 Dec 15 13:12 rtc0
+brw-rw----   1 root      disk      8,   0 Dec 15 13:12 sda
+brw-rw----   1 root      disk      8,   1 Dec 15 13:56 sda1
+brw-rw----   1 root      disk      8,   2 Dec 15 13:56 sda2
+crw-rw----   1 root      disk     21,   0 Dec 15 13:12 sg0
+crw-rw----+  1 root      cdrom    21,   1 Dec 15 13:12 sg1
+crw-rw----+  1 root      cdrom    21,   2 Dec 15 13:12 sg2
+drwxrwxrwt   2 root      root         40 Dec 15 13:26 shm
+crw-------   1 root      root     10, 231 Dec 15 13:12 snapshot
+drwxr-xr-x   2 root      root         80 Dec 15 13:12 snd
+brw-rw----+  1 root      cdrom    11,   0 Dec 15 13:12 sr0
+brw-rw----+  1 root      cdrom    11,   1 Dec 15 13:12 sr1
+lrwxrwxrwx   1 root      root         15 Dec 15 13:12 stderr -> /proc/self/fd/2
+lrwxrwxrwx   1 root      root         15 Dec 15 13:12 stdin -> /proc/self/fd/0
+lrwxrwxrwx   1 root      root         15 Dec 15 13:12 stdout -> /proc/self/fd/1
+crw-rw-rw-   1 root      tty       5,   0 Dec 15 14:06 tty
+crw-------   1 root      tty       4,   0 Dec 15 13:12 tty0
+crw-------   1 root      tty       4,   1 Dec 15 13:12 tty1
+crw-------   1 root      tty       4,  10 Dec 15 13:12 tty10
+crw-------   1 root      tty       4,  11 Dec 15 13:12 tty11
+crw-------   1 root      tty       4,  12 Dec 15 13:12 tty12
+crw-------   1 root      tty       4,  13 Dec 15 13:12 tty13
+crw-------   1 root      tty       4,  14 Dec 15 13:12 tty14
+crw-------   1 root      tty       4,  15 Dec 15 13:12 tty15
+crw-------   1 root      tty       4,  16 Dec 15 13:12 tty16
+crw-------   1 root      tty       4,  17 Dec 15 13:12 tty17
+crw-------   1 root      tty       4,  18 Dec 15 13:12 tty18
+crw-------   1 root      tty       4,  19 Dec 15 13:12 tty19
+crw-------   1 elanskaya tty       4,   2 Dec 15 13:12 tty2
+crw-------   1 root      tty       4,  20 Dec 15 13:12 tty20
+crw-------   1 root      tty       4,  21 Dec 15 13:12 tty21
+crw-------   1 root      tty       4,  22 Dec 15 13:12 tty22
+crw-------   1 root      tty       4,  23 Dec 15 13:12 tty23
+crw-------   1 root      tty       4,  24 Dec 15 13:12 tty24
+crw-------   1 root      tty       4,  25 Dec 15 13:12 tty25
+crw-------   1 root      tty       4,  26 Dec 15 13:12 tty26
+crw-------   1 root      tty       4,  27 Dec 15 13:12 tty27
+crw-------   1 root      tty       4,  28 Dec 15 13:12 tty28
+crw-------   1 root      tty       4,  29 Dec 15 13:12 tty29
+crw-------   1 root      tty       4,   3 Dec 15 13:12 tty3
+crw-------   1 root      tty       4,  30 Dec 15 13:12 tty30
+crw-------   1 root      tty       4,  31 Dec 15 13:12 tty31
+crw-------   1 root      tty       4,  32 Dec 15 13:12 tty32
+crw-------   1 root      tty       4,  33 Dec 15 13:12 tty33
+crw-------   1 root      tty       4,  34 Dec 15 13:12 tty34
+crw-------   1 root      tty       4,  35 Dec 15 13:12 tty35
+crw-------   1 root      tty       4,  36 Dec 15 13:12 tty36
+crw-------   1 root      tty       4,  37 Dec 15 13:12 tty37
+crw-------   1 root      tty       4,  38 Dec 15 13:12 tty38
+crw-------   1 root      tty       4,  39 Dec 15 13:12 tty39
+crw-------   1 root      tty       4,   4 Dec 15 13:12 tty4
+crw-------   1 root      tty       4,  40 Dec 15 13:12 tty40
+crw-------   1 root      tty       4,  41 Dec 15 13:12 tty41
+crw-------   1 root      tty       4,  42 Dec 15 13:12 tty42
+crw-------   1 root      tty       4,  43 Dec 15 13:12 tty43
+crw-------   1 root      tty       4,  44 Dec 15 13:12 tty44
+crw-------   1 root      tty       4,  45 Dec 15 13:12 tty45
+crw-------   1 root      tty       4,  46 Dec 15 13:12 tty46
+crw-------   1 root      tty       4,  47 Dec 15 13:12 tty47
+crw-------   1 root      tty       4,  48 Dec 15 13:12 tty48
+crw-------   1 root      tty       4,  49 Dec 15 13:12 tty49
+crw-------   1 root      tty       4,   5 Dec 15 13:12 tty5
+crw-------   1 root      tty       4,  50 Dec 15 13:12 tty50
+crw-------   1 root      tty       4,  51 Dec 15 13:12 tty51
+crw-------   1 root      tty       4,  52 Dec 15 13:12 tty52
+crw-------   1 root      tty       4,  53 Dec 15 13:12 tty53
+crw-------   1 root      tty       4,  54 Dec 15 13:12 tty54
+crw-------   1 root      tty       4,  55 Dec 15 13:12 tty55
+crw-------   1 root      tty       4,  56 Dec 15 13:12 tty56
+crw-------   1 root      tty       4,  57 Dec 15 13:12 tty57
+crw-------   1 root      tty       4,  58 Dec 15 13:12 tty58
+crw-------   1 root      tty       4,  59 Dec 15 13:12 tty59
+crw-------   1 root      tty       4,   6 Dec 15 13:12 tty6
+crw-------   1 root      tty       4,  60 Dec 15 13:12 tty60
+crw-------   1 root      tty       4,  61 Dec 15 13:12 tty61
+crw-------   1 root      tty       4,  62 Dec 15 13:12 tty62
+crw-------   1 root      tty       4,  63 Dec 15 13:12 tty63
+crw-------   1 root      tty       4,   7 Dec 15 13:12 tty7
+crw-------   1 root      tty       4,   8 Dec 15 13:12 tty8
+crw-------   1 root      tty       4,   9 Dec 15 13:12 tty9
+crw-rw----   1 root      dialout   4,  64 Dec 15 13:12 ttyS0
+crw-rw----   1 root      dialout   4,  65 Dec 15 13:12 ttyS1
+crw-rw----   1 root      dialout   4,  74 Dec 15 13:12 ttyS10
+crw-rw----   1 root      dialout   4,  75 Dec 15 13:12 ttyS11
+crw-rw----   1 root      dialout   4,  76 Dec 15 13:12 ttyS12
+crw-rw----   1 root      dialout   4,  77 Dec 15 13:12 ttyS13
+crw-rw----   1 root      dialout   4,  78 Dec 15 13:12 ttyS14
+crw-rw----   1 root      dialout   4,  79 Dec 15 13:12 ttyS15
+crw-rw----   1 root      dialout   4,  80 Dec 15 13:12 ttyS16
+crw-rw----   1 root      dialout   4,  81 Dec 15 13:12 ttyS17
+crw-rw----   1 root      dialout   4,  82 Dec 15 13:12 ttyS18
+crw-rw----   1 root      dialout   4,  83 Dec 15 13:12 ttyS19
+crw-rw----   1 root      dialout   4,  66 Dec 15 13:12 ttyS2
+crw-rw----   1 root      dialout   4,  84 Dec 15 13:12 ttyS20
+crw-rw----   1 root      dialout   4,  85 Dec 15 13:12 ttyS21
+crw-rw----   1 root      dialout   4,  86 Dec 15 13:12 ttyS22
+crw-rw----   1 root      dialout   4,  87 Dec 15 13:12 ttyS23
+crw-rw----   1 root      dialout   4,  88 Dec 15 13:12 ttyS24
+crw-rw----   1 root      dialout   4,  89 Dec 15 13:12 ttyS25
+crw-rw----   1 root      dialout   4,  90 Dec 15 13:12 ttyS26
+crw-rw----   1 root      dialout   4,  91 Dec 15 13:12 ttyS27
+crw-rw----   1 root      dialout   4,  92 Dec 15 13:12 ttyS28
+crw-rw----   1 root      dialout   4,  93 Dec 15 13:12 ttyS29
+crw-rw----   1 root      dialout   4,  67 Dec 15 13:12 ttyS3
+crw-rw----   1 root      dialout   4,  94 Dec 15 13:12 ttyS30
+crw-rw----   1 root      dialout   4,  95 Dec 15 13:12 ttyS31
+crw-rw----   1 root      dialout   4,  68 Dec 15 13:12 ttyS4
+crw-rw----   1 root      dialout   4,  69 Dec 15 13:12 ttyS5
+crw-rw----   1 root      dialout   4,  70 Dec 15 13:12 ttyS6
+crw-rw----   1 root      dialout   4,  71 Dec 15 13:12 ttyS7
+crw-rw----   1 root      dialout   4,  72 Dec 15 13:12 ttyS8
+crw-rw----   1 root      dialout   4,  73 Dec 15 13:12 ttyS9
+crw-------   1 root      root      5,   3 Dec 15 13:12 ttyprintk
+crw-rw----+  1 root      kvm      10, 259 Dec 15 13:12 udmabuf
+crw-------   1 root      root     10, 239 Dec 15 13:12 uhid
+crw-------   1 root      root     10, 223 Dec 15 13:12 uinput
+crw-rw-rw-   1 root      root      1,   9 Dec 15 13:12 urandom
+crw-------   1 root      root     10, 257 Dec 15 13:12 userfaultfd
+crw-------   1 root      root     10, 240 Dec 15 13:12 userio
+crw-rw----   1 root      tty       7,   0 Dec 15 13:12 vcs
+crw-rw----   1 root      tty       7,   1 Dec 15 13:12 vcs1
+crw-rw----   1 root      tty       7,   2 Dec 15 13:12 vcs2
+crw-rw----   1 root      tty       7,   3 Dec 15 13:12 vcs3
+crw-rw----   1 root      tty       7,   4 Dec 15 13:12 vcs4
+crw-rw----   1 root      tty       7,   5 Dec 15 13:12 vcs5
+crw-rw----   1 root      tty       7,   6 Dec 15 13:12 vcs6
+crw-rw----   1 root      tty       7, 128 Dec 15 13:12 vcsa
+crw-rw----   1 root      tty       7, 129 Dec 15 13:12 vcsa1
+crw-rw----   1 root      tty       7, 130 Dec 15 13:12 vcsa2
+crw-rw----   1 root      tty       7, 131 Dec 15 13:12 vcsa3
+crw-rw----   1 root      tty       7, 132 Dec 15 13:12 vcsa4
+crw-rw----   1 root      tty       7, 133 Dec 15 13:12 vcsa5
+crw-rw----   1 root      tty       7, 134 Dec 15 13:12 vcsa6
+crw-rw----   1 root      tty       7,  64 Dec 15 13:12 vcsu
+crw-rw----   1 root      tty       7,  65 Dec 15 13:12 vcsu1
+crw-rw----   1 root      tty       7,  66 Dec 15 13:12 vcsu2
+crw-rw----   1 root      tty       7,  67 Dec 15 13:12 vcsu3
+crw-rw----   1 root      tty       7,  68 Dec 15 13:12 vcsu4
+crw-rw----   1 root      tty       7,  69 Dec 15 13:12 vcsu5
+crw-rw----   1 root      tty       7,  70 Dec 15 13:12 vcsu6
+drwxr-xr-x   2 root      root         60 Dec 15 13:12 vfio
+crw-------   1 root      root     10, 256 Dec 15 13:12 vga_arbiter
+crw-------   1 root      root     10, 137 Dec 15 13:12 vhci
+crw-rw----   1 root      kvm      10, 238 Dec 15 13:12 vhost-net
+crw-rw----   1 root      kvm      10, 241 Dec 15 13:12 vhost-vsock
+crw-------   1 root      root     10, 262 Dec 15 13:12 vmci
+crw-rw-rw-   1 root      root     10, 263 Dec 15 13:12 vsock
+crw-rw-rw-   1 root      root      1,   5 Dec 15 13:12 zero
+crw-------   1 root      root     10, 249 Dec 15 13:12 zfs
+elanskaya@elanskaya:~$ ls -l /proc
+total 0
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 1
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 10
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 103
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 104
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 105
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 106
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 108
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 12
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 122
+dr-xr-xr-x  9 avahi           avahi                         0 Dec 15 13:12 1236
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 1240
+dr-xr-xr-x  9 messagebus      messagebus                    0 Dec 15 13:12 1241
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 1257
+dr-xr-xr-x  9 polkitd         polkitd                       0 Dec 15 13:12 1259
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 1269
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 1270
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 1272
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 1274
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 1285
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 1289
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 13
+dr-xr-xr-x  9 avahi           avahi                         0 Dec 15 13:12 1300
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:42 13187
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:39 13312
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:39 13314
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:42 13315
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:42 13402
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 1353
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 1387
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 14
+dr-xr-xr-x  9 syslog          syslog                        0 Dec 15 13:12 1420
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 1427
+dr-xr-xr-x  9 root            netdev                        0 Dec 15 13:12 1429
+dr-xr-xr-x  9 _chrony         _chrony                       0 Dec 15 13:12 1434
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 1485
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 15
+dr-xr-xr-x  9 _chrony         _chrony                       0 Dec 15 13:12 1506
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:52 15472
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:52 15719
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:02 15833
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:02 15929
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 16
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 1615
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:02 16221
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:02 16226
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:56 16251
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:02 16330
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 1636
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 14:06 16415
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 14:06 16426
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 14:06 16449
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16464
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16465
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16466
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16467
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16468
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16469
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16470
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16471
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16472
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16473
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:06 16561
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16600
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16673
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16675
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16678
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16684
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16686
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16687
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16688
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16689
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16690
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16691
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16692
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16693
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16694
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16695
+dr-xr-xr-x  9 root            root                          0 Dec 15 14:07 16696
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 14:07 16701
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 14:07 16707
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 17
+dr-xr-xr-x  9 root            elanskaya                     0 Dec 15 13:12 1712
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 1719
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 175
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 1777
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 1784
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 18
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 184
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 185
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 1869
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 1871
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 1876
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 1893
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 1894
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 1898
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 1899
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 19
+dr-xr-xr-x  9 rtkit           rtkit                         0 Dec 15 13:12 1903
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 1907
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 1917
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 1975
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 1995
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 2
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 20
+dr-xr-xr-x  9 root            elanskaya                     0 Dec 15 13:12 2029
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 21
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2150
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2160
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2161
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2173
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2185
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 22
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2209
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2259
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 23
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 24
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2441
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2448
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2454
+dr-xr-xr-x  9 colord          colord                        0 Dec 15 13:12 2455
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2490
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 2498
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 25
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2501
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2504
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2516
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2517
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2519
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2520
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2522
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2526
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2527
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2528
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2530
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2531
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2532
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2533
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2534
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2536
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2537
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2539
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2556
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2558
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2576
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2577
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2675
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 27
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2740
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2783
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2785
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2800
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2801
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2803
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2827
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2836
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2839
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2840
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2861
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2878
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2884
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2901
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2910
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2915
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2920
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2929
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 2998
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 3
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 30
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 3016
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 3070
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 3071
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 309
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 31
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 310
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 3106
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 311
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 312
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 313
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 3139
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 314
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 315
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 3150
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 316
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 317
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 318
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 319
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 32
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 320
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 3209
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 321
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 322
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 323
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 324
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 325
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 3258
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 326
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 327
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 328
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 329
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 33
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 330
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 331
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:12 3311
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 332
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 333
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 334
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 335
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 336
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:13 3362
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 337
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:13 3370
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:13 3376
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 338
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:13 3382
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:13 3387
+dr-xr-xr-x  9 uuidd           uuidd                         0 Dec 15 13:13 3388
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 339
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 34
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 340
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 341
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 342
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 343
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 344
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 345
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 346
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 347
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 348
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 349
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 35
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 350
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 351
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 352
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 353
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 354
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 355
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 356
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 357
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 358
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 359
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 36
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 360
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 361
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 362
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 363
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 364
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 365
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 366
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 367
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 368
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 369
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 37
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 370
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 371
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 372
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 39
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 393
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 4
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 40
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 41
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 42
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 424
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 43
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 44
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 446
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 447
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 45
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 458
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:17 4589
+dr-xr-xr-x  9 cups-browsed    lpadmin                       0 Dec 15 13:17 4590
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 46
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 463
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 464
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 465
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 48
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:21 4898
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 49
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 5
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 50
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 507
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 51
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 52
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 53
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 54
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 55
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 552
+dr-xr-xr-x  9 systemd-oom     systemd-oom                   0 Dec 15 13:12 557
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 56
+dr-xr-xr-x  9 systemd-resolve systemd-resolve               0 Dec 15 13:12 562
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 566
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 569
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 58
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 59
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 6
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 60
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 61
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 62
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 63
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 64
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 65
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 66
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 67
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 68
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 680
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 69
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 7
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 70
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 71
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 72
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 73
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 74
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 75
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 76
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 77
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 78
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 79
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 8
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 80
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 81
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:26 8130
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:23 8138
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 82
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:23 8277
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 83
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:23 8334
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:23 8357
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 84
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:23 8428
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:23 8435
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:23 8494
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 85
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 86
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:23 8651
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 87
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 88
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 89
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:23 8976
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:23 8982
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 90
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:23 9012
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 91
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:23 9166
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 92
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:26 9210
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 93
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:24 9364
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 94
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:26 9473
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:26 9483
+dr-xr-xr-x  9 elanskaya       elanskaya                     0 Dec 15 13:26 9495
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 95
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 96
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 97
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 973
+dr-xr-xr-x  9 root            root                          0 Dec 15 13:12 976
+dr-xr-xr-x  2 root            root                          0 Dec 15 13:12 acpi
+dr-xr-xr-x  4 root            root                          0 Dec 15 13:12 asound
+-r--r--r--  1 root            root                          0 Dec 15 13:12 bootconfig
+-r--r--r--  1 root            root                          0 Dec 15 13:12 buddyinfo
+dr-xr-xr-x  4 root            root                          0 Dec 15 13:12 bus
+-r--r--r--  1 root            root                          0 Dec 15 13:12 cgroups
+-r--r--r--  1 root            root                        181 Dec 15 13:12 cmdline
+-r--r--r--  1 root            root                          0 Dec 15 13:12 consoles
+-r--r--r--  1 root            root                          0 Dec 15 13:12 cpuinfo
+-r--r--r--  1 root            root                          0 Dec 15 13:12 crypto
+-r--r--r--  1 root            root                          0 Dec 15 13:12 devices
+-r--r--r--  1 root            root                          0 Dec 15 13:12 diskstats
+-r--r--r--  1 root            root                          0 Dec 15 13:12 dma
+dr-xr-xr-x  2 root            root                          0 Dec 15 13:12 driver
+dr-xr-xr-x  2 root            root                          0 Dec 15 13:12 dynamic_debug
+-r--r--r--  1 root            root                          0 Dec 15 13:12 execdomains
+-r--r--r--  1 root            root                          0 Dec 15 13:12 fb
+-r--r--r--  1 root            root                          0 Dec 15 13:12 filesystems
+dr-xr-xr-x  5 root            root                          0 Dec 15 13:12 fs
+-r--r--r--  1 root            root                          0 Dec 15 13:12 interrupts
+-r--r--r--  1 root            root                          0 Dec 15 13:12 iomem
+-r--r--r--  1 root            root                          0 Dec 15 13:12 ioports
+dr-xr-xr-x 58 root            root                          0 Dec 15 13:12 irq
+-r--r--r--  1 root            root                          0 Dec 15 13:12 kallsyms
+-r--------  1 root            root            140737471594496 Dec 15 13:12 kcore
+-r--r--r--  1 root            root                          0 Dec 15 13:12 key-users
+-r--r--r--  1 root            root                          0 Dec 15 13:12 keys
+-r--------  1 root            root                          0 Dec 15 13:12 kmsg
+-r--------  1 root            root                          0 Dec 15 13:12 kpagecgroup
+-r--------  1 root            root                          0 Dec 15 13:12 kpagecount
+-r--------  1 root            root                          0 Dec 15 13:12 kpageflags
+-rw-r--r--  1 root            root                          0 Dec 15 13:12 latency_stats
+-r--r--r--  1 root            root                          0 Dec 15 13:12 loadavg
+-r--r--r--  1 root            root                          0 Dec 15 13:12 locks
+-r--r--r--  1 root            root                          0 Dec 15 13:12 mdstat
+-r--r--r--  1 root            root                          0 Dec 15 13:12 meminfo
+-r--r--r--  1 root            root                          0 Dec 15 13:12 misc
+-r--r--r--  1 root            root                          0 Dec 15 13:12 modules
+lrwxrwxrwx  1 root            root                         11 Dec 15 13:12 mounts -> self/mounts
+dr-xr-xr-x  3 root            root                          0 Dec 15 13:12 mpt
+-rw-r--r--  1 root            root                          0 Dec 15 13:12 mtrr
+lrwxrwxrwx  1 root            root                          8 Dec 15 13:12 net -> self/net
+-r--------  1 root            root                          0 Dec 15 13:12 pagetypeinfo
+-r--r--r--  1 root            root                          0 Dec 15 13:12 partitions
+dr-xr-xr-x  2 root            root                          0 Dec 15 13:12 pressure
+-r--r--r--  1 root            root                          0 Dec 15 13:12 schedstat
+dr-xr-xr-x  4 root            root                          0 Dec 15 13:12 scsi
+lrwxrwxrwx  1 root            root                          0 Dec 15 13:12 self -> 16707
+-r--------  1 root            root                          0 Dec 15 13:12 slabinfo
+-r--r--r--  1 root            root                          0 Dec 15 13:12 softirqs
+-r--r--r--  1 root            root                          0 Dec 15 13:12 stat
+-r--r--r--  1 root            root                          0 Dec 15 13:12 swaps
+dr-xr-xr-x  1 root            root                          0 Dec 15 13:12 sys
+--w-------  1 root            root                          0 Dec 15 13:12 sysrq-trigger
+dr-xr-xr-x  2 root            root                          0 Dec 15 13:12 sysvipc
+lrwxrwxrwx  1 root            root                          0 Dec 15 13:12 thread-self -> 16707/task/16707
+-r--------  1 root            root                          0 Dec 15 13:12 timer_list
+dr-xr-xr-x  4 root            root                          0 Dec 15 13:12 tty
+-r--r--r--  1 root            root                          0 Dec 15 13:12 uptime
+-r--r--r--  1 root            root                          0 Dec 15 13:12 version
+-r--r--r--  1 root            root                          0 Dec 15 13:12 version_signature
+-r--------  1 root            root                          0 Dec 15 13:12 vmallocinfo
+-r--r--r--  1 root            root                          0 Dec 15 13:12 vmstat
+-r--r--r--  1 root            root                          0 Dec 15 13:12 zoneinfo
+elanskaya@elanskaya:~$ ls -l /home
+total 24
+drwxr-x--- 15 elanskaya  elanskaya  4096 Dec 15 14:07 elanskaya
+drwxr-x---  5 elanskaya1 elanskaya1 4096 Dec 15 13:19 elanskaya1
+drwxr-x---  5 elanskaya2 elanskaya2 4096 Dec 15 13:20 elanskaya2
+drwxr-sr-x  2 root       root       4096 Dec 15 13:15 shared_dir
+drwxrwxrwt  2 root       root       4096 Dec 15 13:20 temp1
+drwxrwxrwt  2 root       root       4096 Dec 15 13:15 temp2
+elanskaya@elanskaya:~$ ls -l /var
+total 48
+drwxr-xr-x  2 root root     4096 Dec 15 13:12 backups
+drwxr-xr-x 21 root root     4096 Nov  7 17:02 cache
+drwxrwsrwt  2 root whoopsie 4096 Dec 15 13:17 crash
+drwxr-xr-x 73 root root     4096 Nov 30 12:46 lib
+drwxr-xr-x  2 root root     4096 Apr 20  2026 local
+lrwxrwxrwx  1 root root        9 Aug 26 08:27 lock -> /run/lock
+drwxrwxr-x 19 root syslog   4096 Dec 15 13:17 log
+drwxrwsr-x  2 root mail     4096 Aug 26 08:27 mail
+drwxrwsrwt  2 root whoopsie 4096 Aug 26 08:31 metrics
+drwxr-xr-x  2 root root     4096 Aug 26 08:27 opt
+lrwxrwxrwx  1 root root        4 Aug 26 08:27 run -> /run
+drwxr-xr-x 21 root root     4096 Nov 15 20:33 snap
+drwxr-xr-x  6 root root     4096 Aug 26 08:29 spool
+drwxrwxrwt 11 root root     4096 Dec 15 14:07 tmp
+elanskaya@elanskaya:~$ ls -l /usr
+total 140
+drwxr-xr-x   2 root root 57344 Dec 15 14:06 bin
+drwxr-xr-x   2 root root  4096 Aug 26 08:29 games
+drwxr-xr-x  40 root root 16384 Nov 30 12:46 include
+drwxr-xr-x  98 root root  4096 Nov 30 13:00 lib
+drwxr-xr-x   2 root root  4096 Nov 15 20:23 lib64
+drwxr-xr-x  30 root root 12288 Nov 30 13:02 libexec
+drwxr-xr-x  11 root root  4096 Aug 26 08:27 local
+drwxr-xr-x   2 root root 20480 Nov 30 13:02 sbin
+drwxr-xr-x 248 root root 12288 Nov 30 13:00 share
+drwxr-xr-x   6 root root  4096 Nov 20 14:32 src
+elanskaya@elanskaya:~$ ls -l /tmp
+total 0
+drwxrwxrwt 2 root root  60 Dec 15 13:13 VMwareDnD
+drwx------ 6 root root 120 Dec 15 13:23 snap-private-tmp
+drwx------ 3 root root  60 Dec 15 13:12 systemd-private-92b956d3379e42b5831a846a8cab1f4d-ModemManager.service-fofKze
+drwx------ 3 root root  60 Dec 15 13:12 systemd-private-92b956d3379e42b5831a846a8cab1f4d-chrony.service-mHhbmi
+drwx------ 3 root root  60 Dec 15 13:12 systemd-private-92b956d3379e42b5831a846a8cab1f4d-colord.service-jS4mWm
+drwx------ 3 root root  60 Dec 15 13:56 systemd-private-92b956d3379e42b5831a846a8cab1f4d-fwupd.service-LuQKum
+drwx------ 3 root root  60 Dec 15 13:12 systemd-private-92b956d3379e42b5831a846a8cab1f4d-polkit.service-Tmn92j
+drwx------ 3 root root  60 Dec 15 13:12 systemd-private-92b956d3379e42b5831a846a8cab1f4d-power-profiles-daemon.service-nUc8uX
+drwx------ 3 root root  60 Dec 15 13:12 systemd-private-92b956d3379e42b5831a846a8cab1f4d-switcheroo-control.service-8bs47K
+drwx------ 3 root root  60 Dec 15 13:12 systemd-private-92b956d3379e42b5831a846a8cab1f4d-systemd-logind.service-3jvlow
+drwx------ 3 root root  60 Dec 15 13:12 systemd-private-92b956d3379e42b5831a846a8cab1f4d-upower.service-UAJznf
+drwx------ 2 root root  40 Dec 15 13:12 vmware-root_976-2966103375
+elanskaya@elanskaya:~$ ls -l /lib
+lrwxrwxrwx 1 root root 7 Apr 20  2026 /lib -> usr/lib
+elanskaya@elanskaya:~$ file /bin/ls
+/bin/ls: symbolic link to ../lib/cargo/bin/coreutils/ls
+elanskaya@elanskaya:~$ man hier
+elanskaya@elanskaya:~$ echo $$
+16701
+elanskaya@elanskaya:~$ ls -l /proc/1234/
+ls: cannot access '/proc/1234/': No such file or directory
+elanskaya@elanskaya:~$ cat /proc/1234/status
+cat: /proc/1234/status: No such file or directory
+elanskaya@elanskaya:~$ cat /proc/1234/cmdline
+cat: /proc/1234/cmdline: No such file or directory
+elanskaya@elanskaya:~$ cd ~
+elanskaya@elanskaya:~$ mkdir elanskaya
+elanskaya@elanskaya:~$ cd elanskaya
+elanskaya@elanskaya:~$ mkdir practice_1
+elanskaya@elanskaya:~$ cd practice_1
+elanskaya@elanskaya:~$ mkdir catalog1 catalog2
+elanskaya@elanskaya:~$ echo "elanskaya $(date)" > file1
+elanskaya@elanskaya:~$ cd catalog2
+elanskaya@elanskaya:~$ touch file2 file3
+elanskaya@elanskaya:~$ mkdir catalog3
+elanskaya@elanskaya:~$ cd catalog3
+elanskaya@elanskaya:~$ man ls > file4
+elanskaya@elanskaya:~$ cd ../..
+elanskaya@elanskaya:~$ ln file1 hard_link_file1
+elanskaya@elanskaya:~$ ln -s catalog2 hard_link_catalog2
+elanskaya@elanskaya:~$ cd ~/elanskaya/practice_1
+elanskaya@elanskaya:~$ ln -s catalog2/catalog3/file4 s_link
+elanskaya@elanskaya:~$ cd ~/elanskaya/practice_1
+elanskaya@elanskaya:~$ tree -a
+.
+├── catalog1
+├── catalog2
+│   ├── catalog3
+│   │   └── file4
+│   ├── file2
+│   └── file3
+├── file1
+├── hard_link_catalog2 -> catalog2
+├── hard_link_file1
+└── s_link -> catalog2/catalog3/file4
+
+5 directories, 6 files
+elanskaya@elanskaya:~$ cat file1
+elanskaya Tue Dec 15 02:07:32 PM MSK 2026
+elanskaya@elanskaya:~$ cat catalog2/catalog3/file4
+LS(1)                                                               General Commands Manual                                                               LS(1)
+
+NAME
+       ls - List directory contents.  Ignore files and directories starting with a '.' by default
+
+SYNOPSIS
+       ls  [--help]  [--format]  [-C  ]  [-l|--long]  [-x  ]  [-T|--tabsize] [-m ] [--zero] [-D|--dired] [--hyperlink] [-1 ] [-o ] [-g ] [-n|--numeric-uid-gid]
+       [--quoting-style] [-N|--literal] [-b|--escape]  [-Q|--quote-name]  [-q|--hide-control-chars]  [--show-control-chars]  [--time]  [-c  ]  [-u  ]  [--hide]
+       [-I|--ignore] [-B|--ignore-backups] [--sort] [-S ] [-t ] [-v ] [-X ] [-U ] [-L|--dereference] [--dereference-command-line-symlink-to-dir] [-H|--derefer‐
+       ence-command-line]  [-G|--no-group]  [--author]  [-a|--all]  [-A|--almost-all]  [-f  ]  [-d|--directory]  [-h|--human-readable]  [-k|--kibibytes] [--si]
+       [--block-size] [-i|--inode] [-r|--reverse] [-R|--recursive] [-w|--width] [-s|--size] [--color] [--indicator-style] [-F|--classify] [--file-type]  [-p  ]
+       [--time-style] [--full-time] [-Z|--context] [--group-directories-first] [-V|--version] [paths]
+
+DESCRIPTION
+       List directory contents.  Ignore files and directories starting with a '.' by default
+
+OPTIONS
+       --help Print help information.
+
+       --format
+              Set the display format.
+
+       -C     Display the files in columns.
+
+       -l, --long
+              Display detailed information.
+
+       -x     List entries in rows instead of in columns.
+
+       -T, --tabsize <COLS>
+              Assume tab stops at each COLS instead of 8
+
+       -m     List entries separated by commas.
+
+       --zero List entries separated by ASCII NUL characters.
+
+       -D, --dired
+              generate output designed for Emacs' dired (Directory Editor) mode
+
+       --hyperlink[=<WHEN>] [default: never]
+              hyperlink file names WHEN
+
+              Possible values:
+
+                     • always
+
+                     • auto
+
+                     • never
+
+       -1     List one file per line.
+
+       -o     Long format without group information.  Identical to --format=long with --no-group.
+
+       -g     Long format without owner information.
+
+       -n, --numeric-uid-gid
+              -l with numeric UIDs and GIDs.
+
+       --quoting-style
+              Set quoting style.
+
+              Possible values:
+
+                     • literal
+
+                     • locale
+
+                     • shell
+
+                     • shell-escape
+
+                     • shell-always
+
+                     • shell-escape-always
+
+                     • clocale
+
+                     • c
+
+                     • escape
+
+       -N, --literal
+              Use literal quoting style. Equivalent to `--quoting-style=literal`
+
+       -b, --escape
+              Use escape quoting style. Equivalent to `--quoting-style=escape`
+
+       -Q, --quote-name
+              Use C quoting style. Equivalent to `--quoting-style=c`
+
+       -q, --hide-control-chars
+              Replace control characters with '?' if they are not escaped.
+
+       --show-control-chars
+              Show control characters 'as is' if they are not escaped.
+
+       --time <field>
+              Show  time  in  `<field>`: access time (-u): atime, access, use; change time (-t): ctime, status.  modification time: mtime, modification.  birth
+              time: birth, creation;
+
+       -c     If the long listing format (e.g., -l, -o) is being used, print the status change time (the 'ctime' in the  inode)  instead  of  the  modification
+              time. When explicitly sorting by time (--sort=time or -t) or when not using a long listing format, sort according to the status change time.
+
+       -u     If  the  long listing format (e.g., -l, -o) is being used, print the status access time instead of the modification time. When explicitly sorting
+              by time (--sort=time or -t) or when not using a long listing format, sort according to the access time.
+
+       --hide <PATTERN>
+              do not list implied entries matching shell PATTERN (overridden by -a or -A)
+
+       -I, --ignore <PATTERN>
+              do not list implied entries matching shell PATTERN
+
+       -B, --ignore-backups
+              Ignore entries which end with ~.
+
+       --sort <field>
+              Sort by `<field>`: name, none (-U), time (-t), size (-S), extension (-X) or width
+
+              Possible values:
+
+                     • name
+
+                     • none
+
+                     • time
+
+                     • size
+
+                     • version
+
+                     • extension
+
+                     • width
+
+       -S     Sort by file size, largest first.
+
+       -t     Sort by modification time (the 'mtime' in the inode), newest first.
+
+       -v     Natural sort of (version) numbers in the filenames.
+
+       -X     Sort alphabetically by entry extension.
+
+       -U     Do not sort; list the files in whatever order they are stored in the directory.  This is especially useful when listing very  large  directories,
+              since not doing any sorting can be noticeably faster.
+
+       -L, --dereference
+              When showing file information for a symbolic link, show information for the file the link references rather than the link itself.
+
+       --dereference-command-line-symlink-to-dir
+              Do not follow symlinks except when they link to directories and are given as command line arguments.
+
+       -H, --dereference-command-line
+              Do not follow symlinks except when given as command line arguments.
+
+       -G, --no-group
+              Do not show group in long format.
+
+       --author
+              Show author in long format. On the supported platforms, the author always matches the file owner.
+
+       -a, --all
+              Do not ignore hidden files (files with names that start with '.').
+
+       -A, --almost-all
+              In a directory, do not ignore all file names that start with '.', only ignore '.' and '..'.
+
+       -f     List all files in directory order, unsorted. Equivalent to -aU. Disables --color unless explicitly specified.
+
+       -d, --directory
+              Only  list  the  names  of  directories,  rather  than listing directory contents.  This will not follow symbolic links unless one of `--derefer‐
+              ence-command-line (-H)`, `--dereference (-L)`, or `--dereference-command-line-symlink-to-dir` is specified.
+
+       -h, --human-readable
+              Print human readable file sizes (e.g. 1K 234M 56G).
+
+       -k, --kibibytes
+              default to 1024-byte blocks for file system usage; used only with -s and per directory totals
+
+       --si   Print human readable file sizes using powers of 1000 instead of 1024.
+
+       --block-size <BLOCK_SIZE>
+              scale sizes by BLOCK_SIZE when printing them
+
+       -i, --inode
+              print the index number of each file
+
+       -r, --reverse
+              Reverse whatever the sorting method is e.g., list files in reverse alphabetical order, youngest first, smallest first, or whatever.
+
+       -R, --recursive
+              List the contents of all directories recursively.
+
+       -w, --width <COLS>
+              Assume that the terminal is COLS columns wide.
+
+       -s, --size
+              print the allocated size of each file, in blocks
+
+       --color
+              Color output based on file type.
+
+              Possible values:
+
+                     • always
+
+                     • auto
+
+                     • never
+
+       --indicator-style
+              Append indicator with style WORD to entry names: none (default),  slash (-p), file-type (--file-type), classify (-F)
+
+              Possible values:
+
+                     • none
+
+                     • slash
+
+                     • file-type
+
+                     • classify
+
+       -F, --classify[=<when>]
+              Append a character to each file name indicating the file type. Also, for regular files that are executable, append '*'. The file type  indicators
+              are  '/' for directories, '@' for symbolic links, '|' for FIFOs, '=' for sockets, '>' for doors, and nothing for regular files. when may be omit‐
+              ted, or one of:
+                  none - Do not classify. This is the default.
+                  auto - Only classify if standard output is a terminal.
+                  always - Always classify.  Specifying --classify and no when is equivalent to --classify=always. This will not follow symbolic  links  listed
+              on  the  command  line  unless  the --dereference-command-line (-H), --dereference (-L), or --dereference-command-line-symlink-to-dir options are
+              specified.
+
+              Possible values:
+
+                     • always
+
+                     • auto
+
+                     • never
+
+       --file-type
+              Same as --classify, but do not append '*'
+
+       -p     Append / indicator to directories.
+
+       --time-style <TIME_STYLE>
+              time/date format with -l; see TIME_STYLE below
+
+       --full-time
+              like -l --time-style=full-iso
+
+       -Z, --context
+              print any security context of each file
+
+       --group-directories-first
+              group directories before files; can be augmented with a --sort option, but any use of --sort=none (-U) disables grouping
+
+       -V, --version
+              Print version
+
+EXTRA
+       The TIME_STYLE argument can be full-iso, long-iso, iso, locale or +FORMAT. FORMAT is interpreted like in date. Also the TIME_STYLE environment  variable
+       sets the default style to use.
+
+VERSION
+       v(uutils coreutils) 0.10.0
+
+EXAMPLES
+       List files one per line:
+
+       ls -1
+
+       List all files, including hidden files:
+
+       ls [-a|--all]
+
+       List files with a trailing symbol to indicate file type (directory/, symbolic_link@, executable*, ...):
+
+       ls [-F|--classify]
+
+       List all files in [l]ong format (permissions, ownership, size, and modification date):
+
+       ls [-la|-l --all]
+
+       List files in [l]ong format with size displayed using human-readable units (KiB, MiB, GiB):
+
+       ls [-lh|-l --human-readable]
+
+       List files in [l]ong format, sorted by [S]ize (descending) recursively:
+
+       ls [-lSR|-lS --recursive]
+
+       List files in [l]ong format, sorted by [t]ime the file was modified and in reverse order (oldest first):
+
+       ls [-ltr|-lt --reverse]
+
+       Only list directories:
+
+       ls [-d|--directory] */
+
+       The  examples  are  provided by the tldr-pages project <https://tldr.sh> under the CC BY 4.0 License. Please note that, as uutils is a work in progress,
+       some examples might fail.
+
+                                                                           2026-09-03                                                                     LS(1)
+elanskaya@elanskaya:~$ ls -l s_link
+lrwxrwxrwx 1 elanskaya elanskaya 23 Dec 15 14:07 s_link -> catalog2/catalog3/file4
+elanskaya@elanskaya:~$ cat s_link
+LS(1)                                                               General Commands Manual                                                               LS(1)
+
+NAME
+       ls - List directory contents.  Ignore files and directories starting with a '.' by default
+
+SYNOPSIS
+       ls  [--help]  [--format]  [-C  ]  [-l|--long]  [-x  ]  [-T|--tabsize] [-m ] [--zero] [-D|--dired] [--hyperlink] [-1 ] [-o ] [-g ] [-n|--numeric-uid-gid]
+       [--quoting-style] [-N|--literal] [-b|--escape]  [-Q|--quote-name]  [-q|--hide-control-chars]  [--show-control-chars]  [--time]  [-c  ]  [-u  ]  [--hide]
+       [-I|--ignore] [-B|--ignore-backups] [--sort] [-S ] [-t ] [-v ] [-X ] [-U ] [-L|--dereference] [--dereference-command-line-symlink-to-dir] [-H|--derefer‐
+       ence-command-line]  [-G|--no-group]  [--author]  [-a|--all]  [-A|--almost-all]  [-f  ]  [-d|--directory]  [-h|--human-readable]  [-k|--kibibytes] [--si]
+       [--block-size] [-i|--inode] [-r|--reverse] [-R|--recursive] [-w|--width] [-s|--size] [--color] [--indicator-style] [-F|--classify] [--file-type]  [-p  ]
+       [--time-style] [--full-time] [-Z|--context] [--group-directories-first] [-V|--version] [paths]
+
+DESCRIPTION
+       List directory contents.  Ignore files and directories starting with a '.' by default
+
+OPTIONS
+       --help Print help information.
+
+       --format
+              Set the display format.
+
+       -C     Display the files in columns.
+
+       -l, --long
+              Display detailed information.
+
+       -x     List entries in rows instead of in columns.
+
+       -T, --tabsize <COLS>
+              Assume tab stops at each COLS instead of 8
+
+       -m     List entries separated by commas.
+
+       --zero List entries separated by ASCII NUL characters.
+
+       -D, --dired
+              generate output designed for Emacs' dired (Directory Editor) mode
+
+       --hyperlink[=<WHEN>] [default: never]
+              hyperlink file names WHEN
+
+              Possible values:
+
+                     • always
+
+                     • auto
+
+                     • never
+
+       -1     List one file per line.
+
+       -o     Long format without group information.  Identical to --format=long with --no-group.
+
+       -g     Long format without owner information.
+
+       -n, --numeric-uid-gid
+              -l with numeric UIDs and GIDs.
+
+       --quoting-style
+              Set quoting style.
+
+              Possible values:
+
+                     • literal
+
+                     • locale
+
+                     • shell
+
+                     • shell-escape
+
+                     • shell-always
+
+                     • shell-escape-always
+
+                     • clocale
+
+                     • c
+
+                     • escape
+
+       -N, --literal
+              Use literal quoting style. Equivalent to `--quoting-style=literal`
+
+       -b, --escape
+              Use escape quoting style. Equivalent to `--quoting-style=escape`
+
+       -Q, --quote-name
+              Use C quoting style. Equivalent to `--quoting-style=c`
+
+       -q, --hide-control-chars
+              Replace control characters with '?' if they are not escaped.
+
+       --show-control-chars
+              Show control characters 'as is' if they are not escaped.
+
+       --time <field>
+              Show  time  in  `<field>`: access time (-u): atime, access, use; change time (-t): ctime, status.  modification time: mtime, modification.  birth
+              time: birth, creation;
+
+       -c     If the long listing format (e.g., -l, -o) is being used, print the status change time (the 'ctime' in the  inode)  instead  of  the  modification
+              time. When explicitly sorting by time (--sort=time or -t) or when not using a long listing format, sort according to the status change time.
+
+       -u     If  the  long listing format (e.g., -l, -o) is being used, print the status access time instead of the modification time. When explicitly sorting
+              by time (--sort=time or -t) or when not using a long listing format, sort according to the access time.
+
+       --hide <PATTERN>
+              do not list implied entries matching shell PATTERN (overridden by -a or -A)
+
+       -I, --ignore <PATTERN>
+              do not list implied entries matching shell PATTERN
+
+       -B, --ignore-backups
+              Ignore entries which end with ~.
+
+       --sort <field>
+              Sort by `<field>`: name, none (-U), time (-t), size (-S), extension (-X) or width
+
+              Possible values:
+
+                     • name
+
+                     • none
+
+                     • time
+
+                     • size
+
+                     • version
+
+                     • extension
+
+                     • width
+
+       -S     Sort by file size, largest first.
+
+       -t     Sort by modification time (the 'mtime' in the inode), newest first.
+
+       -v     Natural sort of (version) numbers in the filenames.
+
+       -X     Sort alphabetically by entry extension.
+
+       -U     Do not sort; list the files in whatever order they are stored in the directory.  This is especially useful when listing very  large  directories,
+              since not doing any sorting can be noticeably faster.
+
+       -L, --dereference
+              When showing file information for a symbolic link, show information for the file the link references rather than the link itself.
+
+       --dereference-command-line-symlink-to-dir
+              Do not follow symlinks except when they link to directories and are given as command line arguments.
+
+       -H, --dereference-command-line
+              Do not follow symlinks except when given as command line arguments.
+
+       -G, --no-group
+              Do not show group in long format.
+
+       --author
+              Show author in long format. On the supported platforms, the author always matches the file owner.
+
+       -a, --all
+              Do not ignore hidden files (files with names that start with '.').
+
+       -A, --almost-all
+              In a directory, do not ignore all file names that start with '.', only ignore '.' and '..'.
+
+       -f     List all files in directory order, unsorted. Equivalent to -aU. Disables --color unless explicitly specified.
+
+       -d, --directory
+              Only  list  the  names  of  directories,  rather  than listing directory contents.  This will not follow symbolic links unless one of `--derefer‐
+              ence-command-line (-H)`, `--dereference (-L)`, or `--dereference-command-line-symlink-to-dir` is specified.
+
+       -h, --human-readable
+              Print human readable file sizes (e.g. 1K 234M 56G).
+
+       -k, --kibibytes
+              default to 1024-byte blocks for file system usage; used only with -s and per directory totals
+
+       --si   Print human readable file sizes using powers of 1000 instead of 1024.
+
+       --block-size <BLOCK_SIZE>
+              scale sizes by BLOCK_SIZE when printing them
+
+       -i, --inode
+              print the index number of each file
+
+       -r, --reverse
+              Reverse whatever the sorting method is e.g., list files in reverse alphabetical order, youngest first, smallest first, or whatever.
+
+       -R, --recursive
+              List the contents of all directories recursively.
+
+       -w, --width <COLS>
+              Assume that the terminal is COLS columns wide.
+
+       -s, --size
+              print the allocated size of each file, in blocks
+
+       --color
+              Color output based on file type.
+
+              Possible values:
+
+                     • always
+
+                     • auto
+
+                     • never
+
+       --indicator-style
+              Append indicator with style WORD to entry names: none (default),  slash (-p), file-type (--file-type), classify (-F)
+
+              Possible values:
+
+                     • none
+
+                     • slash
+
+                     • file-type
+
+                     • classify
+
+       -F, --classify[=<when>]
+              Append a character to each file name indicating the file type. Also, for regular files that are executable, append '*'. The file type  indicators
+              are  '/' for directories, '@' for symbolic links, '|' for FIFOs, '=' for sockets, '>' for doors, and nothing for regular files. when may be omit‐
+              ted, or one of:
+                  none - Do not classify. This is the default.
+                  auto - Only classify if standard output is a terminal.
+                  always - Always classify.  Specifying --classify and no when is equivalent to --classify=always. This will not follow symbolic  links  listed
+              on  the  command  line  unless  the --dereference-command-line (-H), --dereference (-L), or --dereference-command-line-symlink-to-dir options are
+              specified.
+
+              Possible values:
+
+                     • always
+
+                     • auto
+
+                     • never
+
+       --file-type
+              Same as --classify, but do not append '*'
+
+       -p     Append / indicator to directories.
+
+       --time-style <TIME_STYLE>
+              time/date format with -l; see TIME_STYLE below
+
+       --full-time
+              like -l --time-style=full-iso
+
+       -Z, --context
+              print any security context of each file
+
+       --group-directories-first
+              group directories before files; can be augmented with a --sort option, but any use of --sort=none (-U) disables grouping
+
+       -V, --version
+              Print version
+
+EXTRA
+       The TIME_STYLE argument can be full-iso, long-iso, iso, locale or +FORMAT. FORMAT is interpreted like in date. Also the TIME_STYLE environment  variable
+       sets the default style to use.
+
+VERSION
+       v(uutils coreutils) 0.10.0
+
+EXAMPLES
+       List files one per line:
+
+       ls -1
+
+       List all files, including hidden files:
+
+       ls [-a|--all]
+
+       List files with a trailing symbol to indicate file type (directory/, symbolic_link@, executable*, ...):
+
+       ls [-F|--classify]
+
+       List all files in [l]ong format (permissions, ownership, size, and modification date):
+
+       ls [-la|-l --all]
+
+       List files in [l]ong format with size displayed using human-readable units (KiB, MiB, GiB):
+
+       ls [-lh|-l --human-readable]
+
+       List files in [l]ong format, sorted by [S]ize (descending) recursively:
+
+       ls [-lSR|-lS --recursive]
+
+       List files in [l]ong format, sorted by [t]ime the file was modified and in reverse order (oldest first):
+
+       ls [-ltr|-lt --reverse]
+
+       Only list directories:
+
+       ls [-d|--directory] */
+
+       The  examples  are  provided by the tldr-pages project <https://tldr.sh> under the CC BY 4.0 License. Please note that, as uutils is a work in progress,
+       some examples might fail.
+
+                                                                           2026-09-03                                                                     LS(1)
+elanskaya@elanskaya:~$ ls -li file1 hard_link_file1
+787497 -rw-rw-r-- 2 elanskaya elanskaya 42 Dec 15 14:07 file1
+787497 -rw-rw-r-- 2 elanskaya elanskaya 42 Dec 15 14:07 hard_link_file1
+elanskaya@elanskaya:~$ sudo du -ah /var/log
+elanskaya@elanskaya:~$ sort -rh
+elanskaya@elanskaya:~$ head -n 5
+113M	/var/log
+101M	/var/log/journal/d39e7535628f4e79a33716e131b5d9fe
+101M	/var/log/journal
+17M	/var/log/journal/d39e7535628f4e79a33716e131b5d9fe/system@82a0582c33c0474eb14a919ad2c02b76-00000000000067d2-000660750ccb329f.journal
+12M	/var/log/journal/d39e7535628f4e79a33716e131b5d9fe/system@82a0582c33c0474eb14a919ad2c02b76-0000000000000001-00065fafb83e110a.journal
+elanskaya@elanskaya:~$ ls -lS /var/log
+elanskaya@elanskaya:~$ head -n 6
+total 6476
+-rw-r--r--  1 root              root            1250510 Nov 30 13:03 dpkg.log.1
+-rw-r-----  1 syslog            adm             1108712 Nov 30 12:45 syslog.2.gz
+-rw-r-----  1 syslog            adm              870053 Dec 14 13:42 syslog.1
+-rw-r-----  1 syslog            adm              512806 Dec 15 14:07 syslog
+-rw-r-----  1 syslog            adm              476486 Nov 30 12:45 kern.log.2.gz
+elanskaya@elanskaya:~$ find /var/log -type f -mtime -2 -ls
+   923439      4 -rw-r-----   1 root     adm          1303 Dec 15 13:17 /var/log/cups/access_log.1
+   930318      4 -rw-r-----   1 root     adm           275 Dec 14 13:42 /var/log/cups/access_log.2.gz
+   922414      4 -rw-r-----   1 root     adm           224 Dec 15 13:17 /var/log/cups/access_log
+find: ‘/var/log/private’: Permission denied
+find: ‘/var/log/sssd’: Permission denied
+   920707      4 -rw-------   1 root     root          195 Dec 14 13:29 /var/log/vmware-network.1.log
+   929299     72 -rw-------   1 root     root        72106 Dec 14 13:42 /var/log/boot.log.2
+   918092      4 -rw-------   1 root     root         2254 Dec 15 13:12 /var/log/vmware-vmsvc-root.log
+   949537    400 -rw-r-----   1 syslog   adm        405454 Dec 14 13:42 /var/log/kern.log.1
+   917613     60 -rw-r--r--   1 root     root        57752 Dec 15 14:06 /var/log/apt/eipp.log.xz
+   927064      4 -rw-r-----   1 root     adm          1769 Dec 15 14:06 /var/log/apt/term.log
+   918063      4 -rw-r--r--   1 root     root          325 Dec 15 14:06 /var/log/apt/history.log
+   929589     12 -rw-------   1 root     root        11605 Dec 15 13:12 /var/log/vmware-vmtoolsd-root.log
+   929444      0 -rw-rw----   1 root     utmp            0 Dec 14 13:42 /var/log/btmp
+   917944      0 -rw-r--r--   1 root     adm             0 Dec 14 13:42 /var/log/unattended-upgrades/unattended-upgrades-dpkg.log
+   930003      4 -rw-r--r--   1 root     root          465 Dec 15 13:49 /var/log/unattended-upgrades/unattended-upgrades.log
+   930011      4 -rw-r--r--   1 root     root         1807 Dec 14 13:40 /var/log/unattended-upgrades/unattended-upgrades.log.1.gz
+   917635    152 -rw-r-----   1 root     adm        151584 Dec 15 13:12 /var/log/dmesg
+   929853    200 -rw-r-----   1 syslog   adm        202718 Dec 15 14:07 /var/log/kern.log
+   930594    396 -rw-r--r--   1 root     root       403204 Dec 15 14:02 /var/log/atop/atop_20261215
+   919907    152 -rw-r--r--   1 root     root       153896 Dec 14 13:47 /var/log/atop/atop_20261214
+   923582      0 -rw-r--r--   1 root     root            0 Dec 14 13:42 /var/log/alternatives.log
+   929822      4 -rw-r--r--   1 root     root         1297 Dec 15 13:12 /var/log/gpu-manager.log
+   919108    856 -rw-r-----   1 syslog   adm        870053 Dec 14 13:42 /var/log/syslog.1
+   929851    504 -rw-r-----   1 syslog   adm        512806 Dec 15 14:07 /var/log/syslog
+   929996     24 -rw-r-----   1 syslog   adm         19534 Dec 15 14:07 /var/log/auth.log
+   930515      4 -rw-------   1 root     root          195 Dec 15 13:12 /var/log/vmware-network.log
+   930290     44 -rw-------   1 root     elanskaya    37848 Dec 15 13:12 /var/log/vmware-vmusr-elanskaya.log
+   925119   6320 -rw-r-----   1 root     systemd-journal  8388608 Dec 14 13:29 /var/log/journal/d39e7535628f4e79a33716e131b5d9fe/user-1000@82a0582c33c0474eb14a919ad2c02b76-000000000000e0f1-000660b37a293aca.journal
+   919675   8192 -rw-r-----   1 root     systemd-journal  8388608 Dec 15 13:22 /var/log/journal/d39e7535628f4e79a33716e131b5d9fe/user-1001.journal
+   919677   8196 -rw-r-----   1 root     systemd-journal  8388608 Dec 15 14:07 /var/log/journal/d39e7535628f4e79a33716e131b5d9fe/user-1000.journal
+   919294   8192 -rw-r-----   1 root     systemd-journal  8388608 Dec 15 13:22 /var/log/journal/d39e7535628f4e79a33716e131b5d9fe/user-1002.journal
+   925118  10720 -rw-r-----   1 root     systemd-journal 16777216 Dec 14 13:29 /var/log/journal/d39e7535628f4e79a33716e131b5d9fe/system@82a0582c33c0474eb14a919ad2c02b76-000000000000e0ed-000660b37a23e8e8.journal
+   918066   8196 -rw-r-----   1 root     systemd-journal  8388608 Dec 15 14:07 /var/log/journal/d39e7535628f4e79a33716e131b5d9fe/system.journal
+   929528      8 -rw-rw-r--   1 root     utmp                8064 Dec 15 13:12 /var/log/wtmp
+   917618      4 -rw-------   1 root     root                3183 Dec 14 13:47 /var/log/vmware-vmsvc-root.1.log
+   929727      4 -rw-r--r--   1 root     root                1573 Dec 15 14:06 /var/log/dpkg.log
+find: ‘/var/log/gdm3’: Permission denied
+   929893     28 -rw-r--r--   1 root     root               22284 Dec 15 14:00 /var/log/sysstat/sa15
+   920709     12 -rw-r--r--   1 root     root                9588 Dec 14 13:40 /var/log/sysstat/sa14
+   930444     12 -rw-------   1 root     elanskaya          11520 Dec 15 13:12 /var/log/vmware-vmtoolsd-elanskaya.log
+find: ‘/var/log/speech-dispatcher’: Permission denied
+   917637    148 -rw-r-----   1 root     adm               151504 Dec 14 13:29 /var/log/dmesg.0
+   917638      0 -rw-------   1 root     root                   0 Dec 15 13:17 /var/log/boot.log
+find: ‘/var/log/chrony’: Permission denied
+   930054     36 -rw-------   1 root     root               36044 Dec 15 13:17 /var/log/boot.log.1
+   949538    176 -rw-r-----   1 syslog   adm               172412 Dec 14 13:38 /var/log/auth.log.1
+elanskaya@elanskaya:~$ grep -Ei "error|fail" /var/log/syslog
+2026-12-14T13:47:13.355019+03:00 elanskaya systemd[1]: Stopped apport-autoreport.timer - Process error reports when automatic reporting is enabled (timer based).
+2026-12-14T13:47:13.378583+03:00 elanskaya systemd[1]: Stopped update-notifier-download.timer - Download data for packages that failed at package install time.
+2026-12-14T13:47:13.429844+03:00 elanskaya systemd[1748]: snap.snapd-desktop-integration.snapd-desktop-integration.service: Failed with result 'exit-code'.
+2026-12-14T13:47:13.499881+03:00 elanskaya fwupd[5336]: 10:47:13.497 FuPluginUpower       failed to query lid state
+2026-12-14T13:47:13.499985+03:00 elanskaya fwupd[5336]: 10:47:13.497 FuPluginUpower       failed to query lid state
+2026-12-14T13:47:13.508789+03:00 elanskaya gdm3: Gdm: Failed to list cached users: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name :1.8 was not provided by any .service files
+2026-12-14T13:47:13.545969+03:00 elanskaya systemd[1]: gdm.service: Main process exited, code=exited, status=1/FAILURE
+2026-12-14T13:47:13.546096+03:00 elanskaya systemd[1]: gdm.service: Failed with result 'exit-code'.
+2026-12-14T13:47:13.546206+03:00 elanskaya systemd[1]: gdm.service: Triggering OnFailure= dependencies.
+2026-12-14T13:47:13.546351+03:00 elanskaya systemd[1]: gdm.service: Failed to enqueue OnFailure=plymouth-quit.service job, ignoring: Transaction for plymouth-quit.service/start is destructive (swap.img.swap has 'stop' job queued, but 'start' is included in transaction).
+2026-12-15T13:12:39.277087+03:00 elanskaya kernel: pci 0000:00:15.3: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277088+03:00 elanskaya kernel: pci 0000:00:15.4: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277091+03:00 elanskaya kernel: pci 0000:00:15.5: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277093+03:00 elanskaya kernel: pci 0000:00:15.6: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277094+03:00 elanskaya kernel: pci 0000:00:15.7: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277097+03:00 elanskaya kernel: pci 0000:00:16.3: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277099+03:00 elanskaya kernel: pci 0000:00:16.4: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277126+03:00 elanskaya kernel: pci 0000:00:16.5: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277127+03:00 elanskaya kernel: pci 0000:00:16.6: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277131+03:00 elanskaya kernel: pci 0000:00:16.7: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277132+03:00 elanskaya kernel: pci 0000:00:17.3: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277133+03:00 elanskaya kernel: pci 0000:00:17.4: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277137+03:00 elanskaya kernel: pci 0000:00:17.5: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277138+03:00 elanskaya kernel: pci 0000:00:17.6: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277139+03:00 elanskaya kernel: pci 0000:00:17.7: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277143+03:00 elanskaya kernel: pci 0000:00:18.2: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277144+03:00 elanskaya kernel: pci 0000:00:18.3: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277145+03:00 elanskaya kernel: pci 0000:00:18.4: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277148+03:00 elanskaya kernel: pci 0000:00:18.5: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277150+03:00 elanskaya kernel: pci 0000:00:18.6: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277150+03:00 elanskaya kernel: pci 0000:00:18.7: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277154+03:00 elanskaya kernel: pci 0000:00:18.7: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277155+03:00 elanskaya kernel: pci 0000:00:18.6: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277156+03:00 elanskaya kernel: pci 0000:00:18.5: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277157+03:00 elanskaya kernel: pci 0000:00:18.4: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277161+03:00 elanskaya kernel: pci 0000:00:18.3: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277162+03:00 elanskaya kernel: pci 0000:00:18.2: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277163+03:00 elanskaya kernel: pci 0000:00:17.7: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277167+03:00 elanskaya kernel: pci 0000:00:17.6: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277168+03:00 elanskaya kernel: pci 0000:00:17.5: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277169+03:00 elanskaya kernel: pci 0000:00:17.4: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277173+03:00 elanskaya kernel: pci 0000:00:17.3: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277173+03:00 elanskaya kernel: pci 0000:00:16.7: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277174+03:00 elanskaya kernel: pci 0000:00:16.6: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277178+03:00 elanskaya kernel: pci 0000:00:16.5: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277179+03:00 elanskaya kernel: pci 0000:00:16.4: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277180+03:00 elanskaya kernel: pci 0000:00:16.3: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277184+03:00 elanskaya kernel: pci 0000:00:15.7: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277185+03:00 elanskaya kernel: pci 0000:00:15.6: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277186+03:00 elanskaya kernel: pci 0000:00:15.5: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277187+03:00 elanskaya kernel: pci 0000:00:15.4: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.277191+03:00 elanskaya kernel: pci 0000:00:15.3: bridge window [io  size 0x1000]: failed to assign
+2026-12-15T13:12:39.284426+03:00 elanskaya systemd[1]: Started apport-autoreport.path - Process error reports when automatic reporting is enabled (file watch).
+2026-12-15T13:12:39.286390+03:00 elanskaya systemd[1]: Started apport-autoreport.timer - Process error reports when automatic reporting is enabled (timer based).
+2026-12-15T13:12:39.298058+03:00 elanskaya systemd[1]: Dependency failed for sssd-nss.socket - SSSD NSS Service responder socket.
+2026-12-15T13:12:39.298061+03:00 elanskaya systemd[1]: sssd-nss.socket: Job sssd-nss.socket/start failed with result 'dependency'.
+2026-12-15T13:12:39.298068+03:00 elanskaya systemd[1]: Dependency failed for sssd-autofs.socket - SSSD AutoFS Service responder socket.
+2026-12-15T13:12:39.298072+03:00 elanskaya systemd[1]: sssd-autofs.socket: Job sssd-autofs.socket/start failed with result 'dependency'.
+2026-12-15T13:12:39.298080+03:00 elanskaya systemd[1]: Dependency failed for sssd-pac.socket - SSSD PAC Service responder socket.
+2026-12-15T13:12:39.298084+03:00 elanskaya systemd[1]: sssd-pac.socket: Job sssd-pac.socket/start failed with result 'dependency'.
+2026-12-15T13:12:39.298091+03:00 elanskaya systemd[1]: Dependency failed for sssd-pam.socket - SSSD PAM Service responder socket.
+2026-12-15T13:12:39.298096+03:00 elanskaya systemd[1]: sssd-pam.socket: Job sssd-pam.socket/start failed with result 'dependency'.
+2026-12-15T13:12:39.298104+03:00 elanskaya systemd[1]: Dependency failed for sssd-ssh.socket - SSSD SSH Service responder socket.
+2026-12-15T13:12:39.298108+03:00 elanskaya systemd[1]: sssd-ssh.socket: Job sssd-ssh.socket/start failed with result 'dependency'.
+2026-12-15T13:12:39.298115+03:00 elanskaya systemd[1]: Dependency failed for sssd-sudo.socket - SSSD Sudo Service responder socket.
+2026-12-15T13:12:39.298119+03:00 elanskaya systemd[1]: sssd-sudo.socket: Job sssd-sudo.socket/start failed with result 'dependency'.
+2026-12-15T13:12:39.298295+03:00 elanskaya systemd[1]: Starting grub-initrd-fallback.service - GRUB failed boot detection...
+2026-12-15T13:12:39.298383+03:00 elanskaya systemd[1]: Finished grub-initrd-fallback.service - GRUB failed boot detection.
+2026-12-15T13:12:39.316432+03:00 elanskaya kernel: RAS: Correctable Errors collector initialized.
+2026-12-15T13:12:39.829308+03:00 elanskaya NetworkManager[1427]: <info>  [1797329559.8274] failed to open /run/network/ifstate
+2026-12-15T13:12:39.939466+03:00 elanskaya systemd[1]: Started update-notifier-download.timer - Download data for packages that failed at package install time.
+2026-12-15T13:12:40.930413+03:00 elanskaya snapd[1269]: stateengine.go:171: state ensure error: Get "https://api.snapcraft.io/api/v1/snaps/sections": dial tcp: lookup api.snapcraft.io on 127.0.0.53:53: server misbehaving
+2026-12-15T13:12:41.616746+03:00 elanskaya systemd[1777]: /usr/lib/systemd/user/spice-vdagent.service:23: Unknown key 'StandardError' in section [Install], ignoring.
+2026-12-15T13:12:42.787606+03:00 elanskaya systemd[1]: Starting apport-autoreport.service - Process error reports when automatic reporting is enabled...
+2026-12-15T13:12:42.791837+03:00 elanskaya systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-15T13:12:42.925522+03:00 elanskaya systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-15T13:12:43.201306+03:00 elanskaya systemd[1]: Finished apport-autoreport.service - Process error reports when automatic reporting is enabled.
+2026-12-15T13:12:45.312093+03:00 elanskaya wireplumber[1894]: default: Failed to get percentage from UPower: org.freedesktop.DBus.Error.NameHasNoOwner
+2026-12-15T13:12:46.483998+03:00 elanskaya colord[2455]: failed to get edid data: EDID length is too small
+2026-12-15T13:12:47.547409+03:00 elanskaya gnome-session-service[2209]: Could not create transient scope for PID 2548: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-12-15T13:12:47.658406+03:00 elanskaya gnome-session-service[2209]: Could not create transient scope for PID 2562: GDBus.Error:org.freedesktop.DBus.Error.UnixProcessIdUnknown: Failed to set unit properties: No such process
+2026-12-15T13:12:48.119810+03:00 elanskaya gsd-sharing[2533]: Failed to stop gnome-user-share-webdav.service: GDBus.Error:org.freedesktop.systemd1.NoSuchUnit: Unit gnome-user-share-webdav.service not loaded.
+2026-12-15T13:12:48.763605+03:00 elanskaya gsd-usb-protection[2537]: Failed to fetch USBGuard parameters: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.usbguard1 was not provided by any .service files
+2026-12-15T13:12:48.859195+03:00 elanskaya gsd-media-keys[2527]: Failed to grab accelerator for keybinding settings:playback-repeat
+2026-12-15T13:12:48.859377+03:00 elanskaya gsd-media-keys[2527]: Failed to grab accelerator for keybinding settings:hibernate
+2026-12-15T13:12:48.867199+03:00 elanskaya gnome-shell[2259]: Error looking up permission: GDBus.Error:org.freedesktop.portal.Error.NotFound: No entry for geolocation
+2026-12-15T13:12:50.860300+03:00 elanskaya gsd-xsettings[3071]: Failed to get current UI scaling factor: GDBus.Error:org.freedesktop.DBus.Error.NameHasNoOwner: Name "org.gnome.Mutter.X11" does not exist
+2026-12-15T13:12:51.429095+03:00 elanskaya gnome-shell[3153]: Errors from xkbcomp are not fatal to the X server
+2026-12-15T13:12:54.133235+03:00 elanskaya snapd-desktop-integration[3233]: Failed to open display
+2026-12-15T13:12:54.146355+03:00 elanskaya systemd[1777]: snap.snapd-desktop-integration.snapd-desktop-integration.service: Failed with result 'exit-code'.
+2026-12-15T13:15:04.675098+03:00 elanskaya adduser[3602]: `/bin/passwd elanskaya2' failed with status 10. Continuing.
+2026-12-15T13:15:57.808065+03:00 elanskaya org.gnome.Nautilus[3337]: Failed to add emblem. “. GThemedIcon emblem-unwritable-symbolic unwritable-symbolic emblem-unwritable unwritable” not found in the icon theme
+2026-12-15T13:15:57.809691+03:00 elanskaya org.gnome.Nautilus[3337]: Failed to add emblem. “. GThemedIcon emblem-unwritable-symbolic unwritable-symbolic emblem-unwritable unwritable” not found in the icon theme
+2026-12-15T13:16:37.607529+03:00 elanskaya systemd[3766]: /usr/lib/systemd/user/spice-vdagent.service:23: Unknown key 'StandardError' in section [Install], ignoring.
+2026-12-15T13:17:30.793272+03:00 elanskaya ubuntu-insights[4613]: 2026/12/15 13:17:30 WARN failed to collect screen info error="failed to run xrandr: exit status 1"
+2026-12-15T13:17:30.842729+03:00 elanskaya ubuntu-insights[4611]: 2026/12/15 13:17:30 ERROR failed to collect insights: insights write failed: report already exists for this period
+2026-12-15T13:17:38.010523+03:00 elanskaya systemd[1]: Starting update-notifier-download.service - Download data for packages that failed at package install time...
+2026-12-15T13:17:38.027707+03:00 elanskaya systemd[1]: Starting apport-autoreport.service - Process error reports when automatic reporting is enabled...
+2026-12-15T13:17:38.035900+03:00 elanskaya systemd[1]: Started whoopsie.service - Service uploading crash reports to the Ubuntu Error Tracker.
+2026-12-15T13:17:38.162513+03:00 elanskaya systemd[1]: Finished update-notifier-download.service - Download data for packages that failed at package install time.
+2026-12-15T13:17:38.227954+03:00 elanskaya systemd[1]: Finished apport-autoreport.service - Process error reports when automatic reporting is enabled.
+2026-12-15T13:20:05.394489+03:00 elanskaya systemd[4919]: /usr/lib/systemd/user/spice-vdagent.service:23: Unknown key 'StandardError' in section [Install], ignoring.
+2026-12-15T13:20:05.641396+03:00 elanskaya kernel: audit: type=1400 audit(1797330005.639:294): apparmor="DENIED" operation="getattr" class="file" info="Failed name lookup - disconnected path" error=-13 profile="unprivileged_userns" name="" pid=4990 comm="systemd-detect-" requested_mask="r" denied_mask="r" fsuid=1002 ouid=0
+2026-12-15T13:20:06.513105+03:00 elanskaya ubuntu-insights[4947]: 2026/12/15 13:20:06 WARN failed to collect screen info error="failed to run xrandr: exit status 1"
+2026-12-15T13:20:09.299428+03:00 elanskaya systemd[3766]: xdg-document-portal.service: Failed to kill control group /user.slice/user-1001.slice/user@1001.service/session.slice/xdg-document-portal.service, ignoring: Operation not permitted
+2026-12-15T13:20:09.340443+03:00 elanskaya kernel: audit: type=1400 audit(1797330009.339:301): apparmor="DENIED" operation="mount" class="mount" info="failed mntpnt match" error=-13 profile="fusermount3" name="/" pid=5394 comm="fusermount3" flags="rw, rprivate"
+2026-12-15T13:20:09.355599+03:00 elanskaya systemd[3766]: snap.snapd-desktop-integration.snapd-desktop-integration.service: Failed with result 'exit-code'.
+2026-12-15T13:20:16.426235+03:00 elanskaya systemd[5433]: /usr/lib/systemd/user/spice-vdagent.service:23: Unknown key 'StandardError' in section [Install], ignoring.
+2026-12-15T13:20:16.715400+03:00 elanskaya kernel: audit: type=1400 audit(1797330016.713:304): apparmor="DENIED" operation="getattr" class="file" info="Failed name lookup - disconnected path" error=-13 profile="unprivileged_userns" name="" pid=5514 comm="systemd-detect-" requested_mask="r" denied_mask="r" fsuid=1001 ouid=0
+2026-12-15T13:20:17.409309+03:00 elanskaya ubuntu-insights[5462]: 2026/12/15 13:20:17 WARN failed to collect screen info error="failed to run xrandr: exit status 1"
+2026-12-15T13:20:21.786266+03:00 elanskaya systemd[4919]: xdg-document-portal.service: Failed to kill control group /user.slice/user-1002.slice/user@1002.service/session.slice/xdg-document-portal.service, ignoring: Operation not permitted
+2026-12-15T13:20:21.804407+03:00 elanskaya systemd[4919]: snap.snapd-desktop-integration.snapd-desktop-integration.service: Failed with result 'exit-code'.
+2026-12-15T13:20:21.833587+03:00 elanskaya kernel: audit: type=1400 audit(1797330021.831:311): apparmor="DENIED" operation="mount" class="mount" info="failed mntpnt match" error=-13 profile="fusermount3" name="/" pid=5732 comm="fusermount3" flags="rw, rprivate"
+2026-12-15T13:20:26.038852+03:00 elanskaya systemd[5757]: /usr/lib/systemd/user/spice-vdagent.service:23: Unknown key 'StandardError' in section [Install], ignoring.
+2026-12-15T13:20:26.328414+03:00 elanskaya kernel: audit: type=1400 audit(1797330026.326:314): apparmor="DENIED" operation="getattr" class="file" info="Failed name lookup - disconnected path" error=-13 profile="unprivileged_userns" name="" pid=5839 comm="systemd-detect-" requested_mask="r" denied_mask="r" fsuid=1002 ouid=0
+2026-12-15T13:20:26.990162+03:00 elanskaya ubuntu-insights[5785]: 2026/12/15 13:20:26 WARN failed to collect screen info error="failed to run xrandr: exit status 1"
+2026-12-15T13:20:31.034908+03:00 elanskaya systemd[5433]: xdg-document-portal.service: Failed to kill control group /user.slice/user-1001.slice/user@1001.service/session.slice/xdg-document-portal.service, ignoring: Operation not permitted
+2026-12-15T13:20:31.058944+03:00 elanskaya systemd[5433]: snap.snapd-desktop-integration.snapd-desktop-integration.service: Failed with result 'exit-code'.
+2026-12-15T13:20:31.091487+03:00 elanskaya kernel: audit: type=1400 audit(1797330031.089:321): apparmor="DENIED" operation="mount" class="mount" info="failed mntpnt match" error=-13 profile="fusermount3" name="/" pid=6051 comm="fusermount3" flags="rw, rprivate"
+2026-12-15T13:20:56.536067+03:00 elanskaya systemd[5757]: xdg-document-portal.service: Failed to kill control group /user.slice/user-1002.slice/user@1002.service/session.slice/xdg-document-portal.service, ignoring: Operation not permitted
+2026-12-15T13:20:56.568245+03:00 elanskaya systemd[5757]: snap.snapd-desktop-integration.snapd-desktop-integration.service: Failed with result 'exit-code'.
+2026-12-15T13:20:56.601517+03:00 elanskaya systemd[5757]: xdg-document-portal.service: Failed to kill control group /user.slice/user-1002.slice/user@1002.service/session.slice/xdg-document-portal.service, ignoring: Operation not permitted
+2026-12-15T13:20:56.601722+03:00 elanskaya systemd[5757]: xdg-document-portal.service: Failed to kill control group /user.slice/user-1002.slice/user@1002.service/session.slice/xdg-document-portal.service, ignoring: Operation not permitted
+2026-12-15T13:20:56.602688+03:00 elanskaya kernel: audit: type=1400 audit(1797330056.601:329): apparmor="DENIED" operation="mount" class="mount" info="failed mntpnt match" error=-13 profile="fusermount3" name="/" pid=6117 comm="fusermount3" flags="rw, rprivate"
+2026-12-15T13:28:19.120221+03:00 elanskaya localsearch-3[2801]: Could not ask extractor to update: GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: Object does not exist at path “/org/freedesktop/Tracker3/Extract”
+2026-12-15T13:43:54.923391+03:00 elanskaya org.gnome.Loupe[13519]: #033[2m2026-12-15T10:43:54.922344Z#033[0m #033[31mERROR#033[0m #033[2mloupe::file_model#033[0m#033[2m:#033[0m#033[2m321#033[0m#033[2m:#033[0m URI not in model: file:///home/elanskaya/Pictures/Screenshots/Screenshot%20From%202026-12-15%2013-39-51.tmp.png
+2026-12-15T13:46:35.098780+03:00 elanskaya localsearch-3[2801]: Could not ask extractor to update: GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: Object does not exist at path “/org/freedesktop/Tracker3/Extract”
+elanskaya@elanskaya:~$ find /etc -maxdepth 1 -type f \( -name "*.conf" -o -name "*network*" \) -exec ls -l {} \;
+-rw-r--r-- 1 root root 1523 Dec  1  2025 /etc/usb_modeswitch.conf
+-rw-r--r-- 1 root root 91 Apr 20  2026 /etc/networks
+-rw-r--r-- 1 root root 685 Feb 13  2026 /etc/e2scrub.conf
+-rw-r--r-- 1 root root 9804 Mar 13  2026 /etc/sudo_logsrvd.conf
+-rw-r--r-- 1 root root 681 Feb 15  2026 /etc/xattr.conf
+-rw-r--r-- 1 root root 92 Apr 20  2026 /etc/host.conf
+-rw-r--r-- 1 root root 552 Jul  3  2025 /etc/pam.conf
+-rw-r--r-- 1 root root 6430 Nov  7 16:27 /etc/ca-certificates.conf
+-rw-r--r-- 1 root root 2584 Jan 23  2026 /etc/gai.conf
+-rw-r--r-- 1 root root 27 Jun 12  2024 /etc/libao.conf
+-rw-r--r-- 1 root root 20 Feb 20  2025 /etc/fprintd.conf
+-rw-r--r-- 1 root root 5513 Sep 13  2025 /etc/rygel.conf
+-rw-r--r-- 1 root root 4027 Nov  4  2025 /etc/adduser.conf
+-rw-r--r-- 1 root root 4448 Apr 16  2024 /etc/hdparm.conf
+-rw-r--r-- 1 root root 1289 Jan  7  2026 /etc/dhcpcd.conf
+-rw-r--r-- 1 root root 345 Nov 30 13:11 /etc/mdadm.conf
+-rw-r--r-- 1 root root 10749 Feb  2  2026 /etc/sensors3.conf
+-rw-r--r-- 1 root root 117 Apr 13  2026 /etc/dracut.conf
+-rw-r--r-- 1 root root 17 Nov  7 16:29 /etc/locale.conf
+-rw-r--r-- 1 root root 4354 Mar 13  2026 /etc/sudo.conf
+-rw-r--r-- 1 root root 594 Aug 26 08:30 /etc/nsswitch.conf
+-rw-r--r-- 1 root root 2967 Feb 16  2026 /etc/debconf.conf
+-rw-r--r-- 1 root root 7649 Aug 26 08:31 /etc/pnm2ppa.conf
+-rw-r--r-- 1 root root 1259 Feb 26  2026 /etc/ucf.conf
+-rw-r--r-- 1 root root 775 Feb 13  2026 /etc/mke2fs.conf
+-rw-r--r-- 1 root root 191 Mar 20  2026 /etc/libaudit.conf
+-rw-r--r-- 1 root root 586 Dec  6  2025 /etc/logrotate.conf
+-rw-r--r-- 1 root root 1213 Aug 21  2025 /etc/rsyslog.conf
+-rw-r--r-- 1 root root 1706 Nov  4  2025 /etc/deluser.conf
+-rwxr-xr-x 1 root root 243 Jun 10  2025 /etc/nftables.conf
+-rw-r--r-- 1 root root 30761 Mar 20  2026 /etc/brltty.conf
+-rw-r--r-- 1 root root 725 Mar 21  2026 /etc/fuse.conf
+-rw-r--r-- 1 root root 34 Mar 10  2026 /etc/ld.so.conf
+elanskaya@elanskaya:~$ grep -m1 "model name" /proc/cpuinfo
+model name	: 12th Gen Intel(R) Core(TM) i7-12650H
+elanskaya@elanskaya:~$ grep -c "^processor" /proc/cpuinfo
+2
+elanskaya@elanskaya:~$ grep -E "MemTotal|MemFree|MemAvailable" /proc/meminfo
+MemTotal:        7553564 kB
+MemFree:         1400172 kB
+MemAvailable:    5252688 kB
+elanskaya@elanskaya:~$ comm -12 <(ls /bin | sort) <(ls /usr/bin | sort)
+comm: file 1 is not in sorted order
+comm: file 2 is not in sorted order
+[
+3cpio
+aa-enabled
+aa-exec
+aa-features-abi
+aconnect
+acpidbg
+add-apt-repository
+addr2line
+airscan-discover
+alsabat
+alsaloop
+alsamixer
+alsatplg
+alsaucm
+amidi
+amixer
+aplay
+aplaymidi
+aplaymidi2
+apport-bug
+apport-cli
+apport-collect
+apport-unpack
+appres
+appstreamcli
+apropos
+apt
+apt-add-repository
+apt-cache
+apt-cdrom
+apt-config
+aptdcon
+apt-get
+apt-mark
+ar
+arch
+arecord
+arecordmidi
+arecordmidi2
+arm2hpdl
+as
+aseqdump
+aseqnet
+aseqsend
+aspell
+aspell-import
+atop
+atopcat
+atopconvert
+atophide
+atopsar
+awk
+axfer
+b2sum
+baobab
+base32
+base64
+basename
+basenc
+bash
+bashbug
+bc
+bdftopcf
+bdftruncate
+bluemoon
+bluetoothctl
+bluetooth-sendto
+boltctl
+bpftrace
+bpftrace-aotrt
+brltty
+brltty-atb
+brltty-clip
+brltty-ctb
+brltty-hid
+brltty-ktb
+brltty-lscmds
+brltty-morse
+brltty-trtxt
+brltty-ttb
+brltty-tune
+broadwayd
+browse
+btattach
+btmgmt
+btmon
+bunzip2
+busctl
+busybox
+bwrap
+bzcat
+bzcmp
+bzdiff
+bzegrep
+bzexe
+bzfgrep
+bzgrep
+bzip2
+bzip2recover
+bzless
+bzmore
+c++filt
+c89
+c89-gcc
+c99
+c99-gcc
+calibrate_ppa
+canberra-gtk-play
+cancel
+captoinfo
+cat
+catman
+cautious-launcher
+cc
+cd-create-profile
+cd-fix-profile
+cd-iccdump
+cd-it8
+chacl
+chage
+chardet
+chardetect
+chattr
+chcon
+check-language-support
+chfn
+chgrp
+chmod
+choom
+chown
+chronyc
+chroot
+chrt
+chsh
+chvt
+cifsiostat
+ciptool
+ckbcomp
+cksum
+clear
+clear_console
+cloud-id
+cloud-init
+cloud-init-per
+cmp
+codepage
+col
+colcrt
+colormgr
+colrm
+column
+comm
+compose
+corelist
+coreutils
+cp
+cpan
+cpan5.40-x86_64-linux-gnu
+cpio
+cpp
+cpp-15
+cpupower
+crash
+c_rehash
+crontab
+csplit
+ctstat
+cupstestppd
+cut
+cvtsudoers.ws
+dash
+date
+dbus-cleanup-sockets
+dbus-daemon
+dbus-monitor
+dbus-run-session
+dbus-send
+dbus-update-activation-environment
+dbus-uuidgen
+dbxtool
+dc
+dconf
+dd
+ddstdecode
+deallocvt
+debconf
+debconf-apt-progress
+debconf-communicate
+debconf-copydb
+debconf-escape
+debconf-set-selections
+debconf-show
+debian-distro-info
+deb-systemd-helper
+deb-systemd-invoke
+delv
+desktop-file-edit
+desktop-file-install
+desktop-file-validate
+df
+dh_bash-completion
+dh_installxmlcatalogs
+dh_perl_openssl
+diff
+diff3
+dig
+dir
+dircolors
+dirmngr
+dirmngr-client
+dirname
+distro-info
+dmesg
+dnsdomainname
+domainname
+do-release-upgrade
+dpkg
+dpkg-deb
+dpkg-divert
+dpkg-maintscript-helper
+dpkg-query
+dpkg-realpath
+dpkg-split
+dpkg-statoverride
+dpkg-trigger
+dracut
+dracut-catimages
+driverless
+driverless-fax
+du
+dumpkeys
+dvipdf
+eatmydata
+ec2metadata
+echo
+ed
+edit
+editor
+editres
+egrep
+eject
+elfedit
+enc2xs
+encguess
+enchant-2
+enchant-lsmod-2
+env
+envsubst
+eps2eps
+eqn
+esc-m
+eutp
+ex
+expand
+expiry
+expr
+factor
+fallocate
+false
+fc-cache
+fc-cat
+fc-conflist
+fc-list
+fc-match
+fc-pattern
+fc-query
+fc-scan
+fc-validate
+fgconsole
+fgrep
+file
+file2brl
+finalrd
+find
+findmnt
+firefox
+flock
+fmt
+fold
+fonttosfnt
+foo2ddst
+foo2ddst-wrapper
+foo2hbpl2
+foo2hbpl2-wrapper
+foo2hiperc
+foo2hiperc-wrapper
+foo2hp
+foo2hp2600-wrapper
+foo2lava
+foo2lava-wrapper
+foo2oak
+foo2oak-wrapper
+foo2qpdl
+foo2qpdl-wrapper
+foo2slx
+foo2slx-wrapper
+foo2xqx
+foo2xqx-wrapper
+foo2zjs
+foo2zjs-icc2ps
+foo2zjs-pstops
+foo2zjs-wrapper
+foomatic-rip
+fprintd-delete
+fprintd-enroll
+fprintd-list
+fprintd-verify
+free
+ftp
+funzip
+fuser
+fusermount
+fusermount3
+fwupdmgr
+fwupdtool
+gamemoded
+gamma4scanimage
+gapplication
+gatttool
+gcalccmd
+gcc
+gcc-15
+gcc-ar
+gcc-ar-15
+gcc-nm
+gcc-nm-15
+gcc-ranlib
+gcc-ranlib-15
+gcore
+gcov
+gcov-15
+gcov-dump
+gcov-dump-15
+gcov-tool
+gcov-tool-15
+gcr-viewer
+gcr-viewer-gtk4
+gdb
+gdb-add-index
+gdbtui
+gdbus
+gdctl
+gdk-pixbuf-csource
+gdk-pixbuf-pixdata
+gdm-config
+gencat
+geqn
+GET
+getconf
+getent
+getfacl
+getkeycodes
+getopt
+gettext
+gettext.sh
+ghostscript
+ginstall-info
+gio
+gio-querymodules
+gipddecode
+gjs
+gjs-console
+glib-compile-schemas
+glycin-thumbnailer
+gnome-calculator
+gnome-characters
+gnome-clocks
+gnome-control-center
+gnome-disk-image-mounter
+gnome-disks
+gnome-extensions
+gnome-font-viewer
+gnome-help
+gnome-keyring
+gnome-keyring-3
+gnome-keyring-daemon
+gnome-language-selector
+gnome-logs
+gnome-service-client
+gnome-session
+gnome-session-inhibit
+gnome-session-quit
+gnome-shell
+gnome-shell-extension-tool
+gnome-shell-test-tool
+gnome-text-editor
+gnome-thumbnail-font
+gnome-www-browser
+gnu[
+gnuarch
+gnub2sum
+gnubase32
+gnubase64
+gnubasename
+gnubasenc
+gnucat
+gnuchcon
+gnuchgrp
+gnuchmod
+gnuchown
+gnucksum
+gnucomm
+gnucp
+gnucsplit
+gnucut
+gnudate
+gnudd
+gnudf
+gnudir
+gnudircolors
+gnudirname
+gnudu
+gnuecho
+gnuenv
+gnuexpand
+gnuexpr
+gnufactor
+gnufalse
+gnufmt
+gnufold
+gnugroups
+gnuhead
+gnuhostid
+gnuid
+gnuinstall
+gnujoin
+gnulink
+gnuln
+gnulogname
+gnuls
+gnumd5sum
+gnumkdir
+gnumkfifo
+gnumknod
+gnumktemp
+gnumv
+gnunice
+gnunl
+gnunohup
+gnunproc
+gnunumfmt
+gnuod
+gnupaste
+gnupathchk
+gnupinky
+gnupr
+gnuprintenv
+gnuprintf
+gnuptx
+gnupwd
+gnureadlink
+gnurealpath
+gnurm
+gnurmdir
+gnuruncon
+gnuseq
+gnusha1sum
+gnusha224sum
+gnusha256sum
+gnusha384sum
+gnusha512sum
+gnushred
+gnushuf
+gnusleep
+gnusort
+gnusplit
+gnustat
+gnustdbuf
+gnustty
+gnusum
+gnusync
+gnutac
+gnutail
+gnutee
+gnutest
+gnutimeout
+gnutouch
+gnutr
+gnutrue
+gnutruncate
+gnutsort
+gnutty
+gnuuname
+gnuunexpand
+gnuuniq
+gnuunlink
+gnuusers
+gnuvdir
+gnuwc
+gnuwho
+gnuwhoami
+gnuyes
+gp-archive
+gpasswd
+gp-collect-app
+gp-display-html
+gp-display-src
+gp-display-text
+gpg
+gpg-agent
+gpgconf
+gpg-connect-agent
+gpg-mail-tube
+gpgparsemail
+gpgsm
+gpgsplit
+gpgtar
+gpgv
+gpg-wks-client
+gpic
+gprof
+gprofng
+gprofng-archive
+gprofng-collect-app
+gprofng-display-html
+gprofng-display-src
+gprofng-display-text
+gprofng-gmon
+gpu-manager
+grdctl
+grep
+gresource
+groff
+grog
+grops
+grotty
+groups
+growpart
+grub-editenv
+grub-file
+grub-fstest
+grub-glue-efi
+grub-kbdcomp
+grub-menulst2cfg
+grub-mkfont
+grub-mkimage
+grub-mklayout
+grub-mknetdir
+grub-mkpasswd-pbkdf2
+grub-mkrelpath
+grub-mkrescue
+grub-mkstandalone
+grub-mount
+grub-ntldr-img
+grub-render-label
+grub-script-check
+grub-syslinux2cfg
+gs
+gsbj
+gsdj
+gsdj500
+gsettings
+gslj
+gslp
+gsnd
+gstack
+gst-audio-thumbnailer
+gst-device-monitor-1.0
+gst-discoverer-1.0
+gst-inspect-1.0
+gst-launch-1.0
+gst-play-1.0
+gstreamer-codec-install
+gst-stats-1.0
+gst-tester-1.0
+gst-typefind-1.0
+gst-video-thumbnailer
+gtbl
+gted
+gtk4-broadwayd
+gtk4-builder-tool
+gtk4-encode-symbolic-svg
+gtk4-image-tool
+gtk4-launch
+gtk4-path-tool
+gtk4-query-settings
+gtk4-rendernode-tool
+gtk4-update-icon-cache
+gtk-builder-tool
+gtk-encode-symbolic-svg
+gtk-launch
+gtk-query-settings
+gtk-update-icon-cache
+gunzip
+gzexe
+gzip
+h2ph
+h2xs
+hardlink
+hashsum
+hbpldecode
+hciattach
+hciconfig
+hcitool
+hd
+head
+HEAD
+heif-thumbnailer
+helpztags
+hex2hcd
+hexdump
+hipercdecode
+host
+hostid
+hostname
+hostnamectl
+hp-align
+hp-check
+hp-clean
+hp-colorcal
+hp-config_usb_printer
+hp-doctor
+hp-firmware
+hp-info
+hp-levels
+hp-logcapture
+hp-makeuri
+hp-plugin
+hp-plugin-ubuntu
+hp-probe
+hp-query
+hp-scan
+hp-setup
+hp-testpage
+hp-timedate
+hwctl
+hwe-support-status
+i386
+ibus
+ibus-daemon
+ibus-setup
+ibus-table-createdb
+iceauth
+iconv
+id
+iecset
+ijs_pxljr
+im-config
+im-launch
+inetutils-telnet
+info
+infobrowser
+infocmp
+infotocap
+inputattach
+install
+install-info
+instmodsh
+ionice
+iostat
+ip
+ipcmk
+ipcrm
+ipcs
+ippfind
+ipptool
+iptables-xml
+ischroot
+ispell-wrapper
+join
+journalctl
+jpgicc
+jq
+jsondiff
+jsonpatch
+json-patch-jsondiff
+jsonpointer
+json_pp
+jsonschema
+kbdinfo
+kbd_mode
+kbxutil
+kernel-install
+kill
+killall
+kmod
+kmodsign
+l2ping
+l2test
+laptop-detect
+lavadecode
+ld
+ldapadd
+ldapcompare
+ldapdelete
+ldapexop
+ldapmodify
+ldapmodrdn
+ldappasswd
+ldapsearch
+ldapurl
+ldapwhoami
+ld.bfd
+ldd
+ld.so
+less
+lessecho
+lessfile
+lesskey
+lesspipe
+lexgrog
+libnetcfg
+link
+linkicc
+linux32
+linux64
+linux-boot-prober
+linux-check-removal
+linux-run-hooks
+linux-update-symlinks
+linux-version
+listres
+ln
+lnstat
+loadkeys
+loadunimap
+locale
+locale-check
+localectl
+localedef
+localsearch
+logger
+login
+loginctl
+logname
+look
+loupe
+lowntfs-3g
+lp
+lpoptions
+lpq
+lpr
+lprm
+lpstat
+ls
+lsattr
+lsblk
+lsb_release
+lscpu
+lshw
+lsinitramfs
+lsinitrd
+lsipc
+lslocks
+lsmod
+lsns
+lsof
+lspci
+lspgpot
+lspower
+lsusb
+lto-dump
+lto-dump-15
+luit
+lwp-download
+lwp-dump
+lwp-mirror
+lwp-request
+lzcat
+lzcmp
+lzdiff
+lzegrep
+lzfgrep
+lzgrep
+lzless
+lzma
+lzmainfo
+lzmore
+m17n-db
+m2300w
+m2300w-wrapper
+m2400w
+makedumpfile
+makedumpfile-R.pl
+man
+mandb
+manpath
+man-recode
+mapscrn
+markdown-it
+mawk
+mbimcli
+mbim-network
+mc
+mcdiff
+mcedit
+mcookie
+mcview
+md5sum
+mdig
+memhog
+mesa-overlay-control.py
+mesa-screenshot-control.py
+migratepages
+migrate-pubring-from-classic-gpg
+migspeed
+mimeopen
+mimetype
+min12xxw
+mkdir
+mkfifo
+mkfontdir
+mkfontscale
+mk_modmap
+mknod
+mksquashfs
+mktemp
+mmcli
+mokutil
+monitor-sensor
+more
+mount
+mountpoint
+mpris-proxy
+mpstat
+mscompress
+msexpand
+mt
+mt-gnu
+mtr
+mtr-packet
+mv
+namei
+nano
+nautilus
+nautilus-autorun-software
+nautilus-sendto
+nawk
+nc
+nc.openbsd
+neqn
+netaddr
+netcat
+netshaper
+networkctl
+networkd-dispatcher
+ngettext
+nhlt-dmic-info
+nice
+nisdomainname
+nl
+nm
+nmcli
+nm-connection-editor
+nm-online
+nmtui
+nmtui-connect
+nmtui-edit
+nmtui-hostname
+nohup
+notify-send
+nproc
+nroff
+nsenter
+nslookup
+nstat
+nsupdate
+ntfs-3g
+ntfs-3g.probe
+ntfscat
+ntfscluster
+ntfscmp
+ntfsdecrypt
+ntfsfallocate
+ntfsfix
+ntfsinfo
+ntfsls
+ntfsmove
+ntfsrecover
+ntfssecaudit
+ntfstruncate
+ntfsusermap
+ntfswipe
+numactl
+numastat
+numfmt
+oakdecode
+obexctl
+objcopy
+objdump
+od
+oem-getlogs
+on_ac_power
+oomctl
+open
+openssl
+openvt
+opldecode
+orca
+orca-dm-wrapper
+os-prober
+p11-kit
+pager
+paper
+paperconf
+papers
+papers-previewer
+papers-thumbnailer
+partx
+passwd
+paste
+patch
+pathchk
+pcilmr
+pdb3
+pdb3.14
+pdf2dsc
+pdf2ps
+pdfattach
+pdfdetach
+pdffonts
+pdfimages
+pdfinfo
+pdfseparate
+pdfsig
+pdftocairo
+pdftohtml
+pdftoppm
+pdftops
+pdftotext
+pdfunite
+peekfd
+perf
+perl
+perl5.40.1
+perl5.40-x86_64-linux-gnu
+perlbug
+perldoc
+perli11ndoc
+perlivp
+perlthanks
+pf2afm
+pfbtopfa
+pgrep
+pic
+pico
+piconv
+pidof
+pidstat
+pidwait
+pinentry
+pinentry-curses
+pinentry-gnome3
+pinentry-x11
+ping
+ping4
+ping6
+pinky
+pipewire
+pipewire-aes67
+pipewire-avb
+pipewire-pulse
+pkaction
+pkcheck
+pkexec
+pkgcli
+pkill
+pkttyagent
+pl2pm
+pldd
+plog
+plymouth
+pmap
+pnm2ppa
+pod2html
+pod2man
+pod2text
+pod2usage
+podchecker
+poff
+pon
+POST
+powerprofilesctl
+ppdc
+ppdhtml
+ppdi
+ppdmerge
+ppdpo
+pphs
+pr
+precat
+preconv
+preunzip
+prezip
+prezip-bin
+print
+printafm
+printenv
+printer-profile
+printf
+prlimit
+pro
+prove
+prtstat
+ps
+ps2ascii
+ps2epsi
+ps2pdf
+ps2pdf12
+ps2pdf13
+ps2pdf14
+ps2pdfwr
+ps2ps
+ps2ps2
+ps2txt
+psfaddtable
+psfgettable
+psfstriptable
+psfxtable
+psicc
+pslog
+pstree
+pstree.x11
+ptar
+ptardiff
+ptargrep
+ptx
+ptyxis
+pw-cat
+pw-cli
+pw-config
+pw-container
+pwd
+pw-dot
+pw-dsdplay
+pw-dump
+pwdx
+pw-encplay
+pw-link
+pw-loopback
+pw-metadata
+pw-midi2play
+pw-midi2record
+pw-mididump
+pw-midiplay
+pw-midirecord
+pw-mon
+pw-play
+pw-profiler
+pw-record
+pw-reserve
+pw-sysex
+pw-top
+py3clean
+py3compile
+py3versions
+pybabel
+pybabel-python3
+pydoc3
+pydoc3.14
+pygettext3
+pygettext3.14
+pygmentize
+pyserial-miniterm
+pyserial-ports
+python3
+python3.14
+pzstd
+qmicli
+qmi-firmware-update
+qmi-network
+qpdldecode
+quirks-handler
+ranlib
+rbash
+rctest
+rdma
+readelf
+readlink
+realpath
+red
+renice
+reset
+resizecons
+resolvectl
+resources
+rev
+rfcomm
+rgrep
+rm
+rmdir
+rnano
+routel
+rpcgen
+rrsync
+rsync
+rsync-ssl
+rtla
+rtstat
+run0
+runcon
+run-mailcap
+run-parts
+run-with-aspell
+rview
+rygel
+sadf
+sane-find-scanner
+sar
+sar.sysstat
+savelog
+sbattach
+sbkeysync
+sbsiglist
+sbsign
+sbvarsign
+sbverify
+scanimage
+scp
+scp-dbus-service
+screen
+screendump
+script
+scriptlive
+scriptreplay
+sdiff
+sdptool
+seahorse
+sed
+see
+select-default-iwrap
+select-editor
+sensible-browser
+sensible-editor
+sensible-pager
+sensible-terminal
+seq
+sessreg
+setarch
+setfacl
+setfont
+setkeycodes
+setleds
+setlogcons
+setmetamode
+setpci
+setpriv
+setsid
+setterm
+setupcon
+setxkbmap
+sftp
+sh
+sha1sum
+sha224sum
+sha256sum
+sha3-224sum
+sha3-256sum
+sha3-384sum
+sha3-512sum
+sha384sum
+sha3sum
+sha512sum
+shake128sum
+shake256sum
+shasum
+shellcheck
+showconsolefont
+showkey
+showrgb
+shred
+shuf
+size
+skill
+slabtop
+sleep
+slxdecode
+snap
+snapctl
+snapfuse
+snice
+soelim
+sort
+spa-acp-tool
+spa-inspect
+spa-json-dump
+spa-monitor
+spa-resample
+spd-conf
+spd-say
+spdsend
+speaker-test
+speech-dispatcher
+spice-vdagent
+splain
+split
+splitfont
+sqfscat
+sqfstar
+ss
+ssh
+ssh-add
+ssh-agent
+ssh-argv0
+ssh-copy-id
+ssh-keygen
+ssh-keyscan
+sss_ssh_authorizedkeys
+sss_ssh_knownhosts
+sss_ssh_knownhostsproxy
+stat
+static-sh
+stdbuf
+strace
+strace-log-merge
+streamzip
+strings
+strip
+stty
+su
+sudo
+sudoedit
+sudoedit-rs
+sudoreplay.ws
+sudo-rs
+sudo.ws
+sum
+su-rs
+switcherooctl
+sync
+sysprof
+sysprof-agent
+sysprof-cat
+sysprof-cli
+systemctl
+systemd-ac-power
+systemd-analyze
+systemd-ask-password
+systemd-cat
+systemd-cgls
+systemd-cgtop
+systemd-confext
+systemd-creds
+systemd-cryptenroll
+systemd-cryptsetup
+systemd-delta
+systemd-detect-virt
+systemd-escape
+systemd-firstboot
+systemd-hwdb
+systemd-id128
+systemd-inhibit
+systemd-machine-id-setup
+systemd-mount
+systemd-mute-console
+systemd-notify
+systemd-path
+systemd-pty-forward
+systemd-run
+systemd-socket-activate
+systemd-stdio-bridge
+systemd-sysext
+systemd-sysusers
+systemd-tmpfiles
+systemd-tty-ask-password-agent
+systemd-umount
+systemd-vpick
+tabs
+tac
+tail
+tapestat
+tar
+taskset
+tbl
+tclsh
+tclsh8.6
+tcpdump
+tecla
+tee
+telnet
+tempfile
+test
+tic
+tificc
+time
+timedatectl
+timeout
+tinysparql
+tload
+tnftp
+toe
+top
+touch
+tput
+tr
+trace-cmd
+tracepath
+transicc
+tree
+troff
+true
+truncate
+trust
+tset
+tsort
+tty
+turbostat
+tzselect
+ua
+ubuntu-advantage
+ubuntu-bug
+ubuntu-distro-info
+ubuntu-drivers
+ubuntu-insights
+ubuntu-report
+ubuntu-security-status
+ucf
+ucfq
+ucfr
+uclampset
+ucs2any
+udevadm
+udisksctl
+ul
+umax_pp
+umount
+uname
+unattended-upgrade
+unattended-upgrades
+uncompress
+unexpand
+unicode_start
+unicode_stop
+uniq
+unity-scope-loader
+unlink
+unlzma
+unmkinitramfs
+unshare
+unsquashfs
+unxz
+unzip
+unzipsfx
+unzstd
+update-alternatives
+update-desktop-database
+update-manager
+update-mime-database
+update-notifier
+upower
+uptime
+usb-devices
+usbhid-dump
+usbip
+usbipd
+usb_printerid
+usbreset
+users
+user-session-migration
+uuidgen
+uuidparse
+varlinkctl
+vcs-run
+vdir
+VGAuthService
+vi
+view
+viewres
+vim.tiny
+visudo-rs
+vmhgfs-fuse
+vmstat
+vm-support
+vmtoolsd
+vmware-alias-import
+vmware-checkvm
+vmware-hgfsclient
+vmware-namespace-cmd
+vmware-rpctool
+vmware-toolbox-cmd
+vmware-user
+vmware-user-suid-wrapper
+vmware-vgauth-cmd
+vmware-vmblock-fuse
+vmware-xferlogs
+vmwgfxctrl
+vstp
+w
+wall
+watch
+watchgnupg
+wc
+wget
+whatis
+whereis
+which
+which.debianutils
+whiptail
+who
+whoami
+whoopsie
+whoopsie-preferences
+wireplumber
+word-list-compress
+wpa_passphrase
+wpctl
+wpexec
+wsdd
+X11
+x86_64
+x86_64-linux-gnu-addr2line
+x86_64-linux-gnu-ar
+x86_64-linux-gnu-as
+x86_64-linux-gnu-c++filt
+x86_64-linux-gnu-cpp
+x86_64-linux-gnu-cpp-15
+x86_64-linux-gnu-elfedit
+x86_64-linux-gnu-gcc
+x86_64-linux-gnu-gcc-15
+x86_64-linux-gnu-gcc-ar
+x86_64-linux-gnu-gcc-ar-15
+x86_64-linux-gnu-gcc-nm
+x86_64-linux-gnu-gcc-nm-15
+x86_64-linux-gnu-gcc-ranlib
+x86_64-linux-gnu-gcc-ranlib-15
+x86_64-linux-gnu-gcov
+x86_64-linux-gnu-gcov-15
+x86_64-linux-gnu-gcov-dump
+x86_64-linux-gnu-gcov-dump-15
+x86_64-linux-gnu-gcov-tool
+x86_64-linux-gnu-gcov-tool-15
+x86_64-linux-gnu-gprof
+x86_64-linux-gnu-ld
+x86_64-linux-gnu-ld.bfd
+x86_64-linux-gnu-lto-dump
+x86_64-linux-gnu-lto-dump-15
+x86_64-linux-gnu-nm
+x86_64-linux-gnu-objcopy
+x86_64-linux-gnu-objdump
+x86_64-linux-gnu-ranlib
+x86_64-linux-gnu-readelf
+x86_64-linux-gnu-size
+x86_64-linux-gnu-strings
+x86_64-linux-gnu-strip
+x86_energy_perf_policy
+xargs
+xauth
+xbrlapi
+xcmsdb
+xdg-dbus-proxy
+xdg-desktop-icon
+xdg-desktop-menu
+xdg-email
+xdg-icon-resource
+xdg-mime
+xdg-open
+xdg-screensaver
+xdg-settings
+xdg-terminal-exec
+xdg-user-dir
+xdg-user-dirs-gtk-update
+xdg-user-dirs-update
+xdpyinfo
+xdriinfo
+xev
+xfd
+xfontsel
+xgamma
+xhost
+xkbbell
+xkbcomp
+xkbevd
+xkbprint
+xkbvleds
+xkbwatch
+xkeystone
+xkill
+xlsatoms
+xlsclients
+xlsfonts
+xmessage
+xmodmap
+xprop
+xqxdecode
+xrandr
+xrdb
+xrefresh
+x-session-manager
+xset
+xsetmode
+xsetpointer
+xsetroot
+xstdcmap
+xsubpp
+x-terminal-emulator
+xvidtune
+xvinfo
+Xwayland
+xwininfo
+x-www-browser
+xxd
+xz
+xzcat
+xzcmp
+xzdiff
+xzegrep
+xzfgrep
+xzgrep
+xzless
+xzmore
+yelp
+yes
+ypdomainname
+zcat
+zcmp
+zdiff
+zdump
+zegrep
+zenity
+zfgrep
+zforce
+zgrep
+zip
+zipcloak
+zipdetails
+zipgrep
+zipinfo
+zipnote
+zipsplit
+zjsdecode
+zless
+zmore
+znew
+zstd
+zstdcat
+zstdgrep
+zstdless
+zstdmt
+comm: input is not in sorted order
+elanskaya@elanskaya:~$ head -n 40
+comm: file 1 is not in sorted order
+comm: file 2 is not in sorted order
+comm: input is not in sorted order
+lrwxrwxrwx 1 root root 28 Mar 30  2026 /bin/[ -> ../lib/cargo/bin/coreutils/[
+lrwxrwxrwx 1 root root 28 Mar 30  2026 /usr/bin/[ -> ../lib/cargo/bin/coreutils/[
+-rwxr-xr-x 1 root root 709512 Feb  5  2026 /bin/3cpio
+-rwxr-xr-x 1 root root 709512 Feb  5  2026 /usr/bin/3cpio
+-rwxr-xr-x 1 root root 14720 Jul 13 20:43 /bin/aa-enabled
+-rwxr-xr-x 1 root root 14720 Jul 13 20:43 /usr/bin/aa-enabled
+-rwxr-xr-x 1 root root 14720 Jul 13 20:43 /bin/aa-exec
+-rwxr-xr-x 1 root root 14720 Jul 13 20:43 /usr/bin/aa-exec
+-rwxr-xr-x 1 root root 14720 Jul 13 20:43 /bin/aa-features-abi
+-rwxr-xr-x 1 root root 14720 Jul 13 20:43 /usr/bin/aa-features-abi
+-rwxr-xr-x 1 root root 22992 Feb 18  2026 /bin/aconnect
+-rwxr-xr-x 1 root root 22992 Feb 18  2026 /usr/bin/aconnect
+-rwxr-xr-x 1 root root 1622 Nov  6 04:23 /bin/acpidbg
+-rwxr-xr-x 1 root root 1622 Nov  6 04:23 /usr/bin/acpidbg
+-rwxr-xr-x 1 root root 25004 Sep 22 11:06 /bin/add-apt-repository
+-rwxr-xr-x 1 root root 25004 Sep 22 11:06 /usr/bin/add-apt-repository
+lrwxrwxrwx 1 root root 26 Mar 15  2026 /bin/addr2line -> x86_64-linux-gnu-addr2line
+lrwxrwxrwx 1 root root 26 Mar 15  2026 /usr/bin/addr2line -> x86_64-linux-gnu-addr2line
+-rwxr-xr-x 1 root root 158624 Mar  3  2026 /bin/airscan-discover
+-rwxr-xr-x 1 root root 158624 Mar  3  2026 /usr/bin/airscan-discover
+-rwxr-xr-x 1 root root 51728 Feb 18  2026 /bin/alsabat
+-rwxr-xr-x 1 root root 51728 Feb 18  2026 /usr/bin/alsabat
+-rwxr-xr-x 1 root root 84432 Feb 18  2026 /bin/alsaloop
+-rwxr-xr-x 1 root root 84432 Feb 18  2026 /usr/bin/alsaloop
+-rwxr-xr-x 1 root root 90488 Feb 18  2026 /bin/alsamixer
+-rwxr-xr-x 1 root root 90488 Feb 18  2026 /usr/bin/alsamixer
+-rwxr-xr-x 1 root root 84432 Feb 18  2026 /bin/alsatplg
+-rwxr-xr-x 1 root root 84432 Feb 18  2026 /usr/bin/alsatplg
+-rwxr-xr-x 1 root root 31656 Feb 18  2026 /bin/alsaucm
+-rwxr-xr-x 1 root root 31656 Feb 18  2026 /usr/bin/alsaucm
+-rwxr-xr-x 1 root root 31192 Feb 18  2026 /bin/amidi
+-rwxr-xr-x 1 root root 31192 Feb 18  2026 /usr/bin/amidi
+-rwxr-xr-x 1 root root 64032 Feb 18  2026 /bin/amixer
+-rwxr-xr-x 1 root root 64032 Feb 18  2026 /usr/bin/amixer
+-rwxr-xr-x 1 root root 84480 Feb 18  2026 /bin/aplay
+-rwxr-xr-x 1 root root 84480 Feb 18  2026 /usr/bin/aplay
+-rwxr-xr-x 1 root root 27096 Feb 18  2026 /bin/aplaymidi
+-rwxr-xr-x 1 root root 27096 Feb 18  2026 /usr/bin/aplaymidi
+-rwxr-xr-x 1 root root 23008 Feb 18  2026 /bin/aplaymidi2
+-rwxr-xr-x 1 root root 23008 Feb 18  2026 /usr/bin/aplaymidi2
+elanskaya@elanskaya:~$ ls -l /bin/ls /usr/bin/ls
+lrwxrwxrwx 1 root root 29 Mar 30  2026 /bin/ls -> ../lib/cargo/bin/coreutils/ls
+lrwxrwxrwx 1 root root 29 Mar 30  2026 /usr/bin/ls -> ../lib/cargo/bin/coreutils/ls
+elanskaya@elanskaya:~$ find /bin /usr/bin -maxdepth 1 -type l -ls
+       13      0 lrwxrwxrwx   1 root     root            7 Apr 20  2026 /bin -> usr/bin
+  2490622      0 lrwxrwxrwx   1 root     root           10 Mar  7  2026 /usr/bin/sqfstar -> mksquashfs
+  2503140      0 lrwxrwxrwx   1 root     root           26 Feb 23  2026 /usr/bin/x86_64-linux-gnu-gcc-ar -> x86_64-linux-gnu-gcc-ar-15
+  2490398      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/basenc -> ../lib/cargo/bin/coreutils/basenc
+  2492003      0 lrwxrwxrwx   1 root     root            7 Aug 19 17:23 /usr/bin/x86_64 -> setarch
+  2503101      0 lrwxrwxrwx   1 root     root           11 Jul  2 21:56 /usr/bin/print -> run-mailcap
+  2490520      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/md5sum -> ../lib/cargo/bin/coreutils/md5sum
+  2490417      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/date -> ../lib/cargo/bin/coreutils/date
+  2490561      0 lrwxrwxrwx   1 root     root           35 Mar 30  2026 /usr/bin/printenv -> ../lib/cargo/bin/coreutils/printenv
+  2490547      0 lrwxrwxrwx   1 root     root           34 Mar 30  2026 /usr/bin/pathchk -> ../lib/cargo/bin/coreutils/pathchk
+  2490390      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/arch -> ../lib/cargo/bin/coreutils/arch
+  2490626      0 lrwxrwxrwx   1 root     root           24 Mar 15  2026 /usr/bin/strings -> x86_64-linux-gnu-strings
+  2490405      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/chgrp -> ../lib/cargo/bin/coreutils/chgrp
+  2490461      0 lrwxrwxrwx   1 root     root           22 Mar 15  2026 /usr/bin/gprof -> x86_64-linux-gnu-gprof
+  2490411      0 lrwxrwxrwx   1 root     root            5 Mar 30  2026 /usr/bin/cp -> gnucp
+  2490552      0 lrwxrwxrwx   1 root     root           30 Oct 31  2025 /usr/bin/pinentry-x11 -> /etc/alternatives/pinentry-x11
+  2503139      0 lrwxrwxrwx   1 root     root           23 Feb 23  2026 /usr/bin/x86_64-linux-gnu-gcc -> x86_64-linux-gnu-gcc-15
+  2502870      0 lrwxrwxrwx   1 root     root            8 Jul 17 14:09 /usr/bin/pipewire-aes67 -> pipewire
+  2490579      0 lrwxrwxrwx   1 root     root           30 Mar 30  2026 /usr/bin/pwd -> ../lib/cargo/bin/coreutils/pwd
+  2492908      0 lrwxrwxrwx   1 root     root           25 Nov 16 19:21 /usr/bin/hp-makeuri -> ../share/hplip/makeuri.py
+  2502872      0 lrwxrwxrwx   1 root     root            8 Jul 17 14:09 /usr/bin/pipewire-avb -> pipewire
+  2492896      0 lrwxrwxrwx   1 root     root           36 Nov 16 19:21 /usr/bin/hp-config_usb_printer -> ../share/hplip/config_usb_printer.py
+  2490471      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/hostid -> ../lib/cargo/bin/coreutils/hostid
+  2490408      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/chroot -> ../lib/cargo/bin/coreutils/chroot
+  2492904      0 lrwxrwxrwx   1 root     root           24 Nov 16 19:21 /usr/bin/hp-levels -> ../share/hplip/levels.py
+  2490652      0 lrwxrwxrwx   1 root     root           10 Jul  3 14:16 /usr/bin/ubuntu-bug -> apport-bug
+  2490381      0 lrwxrwxrwx   1 root     root           11 May 22  2026 /usr/bin/HEAD -> lwp-request
+  2502876      0 lrwxrwxrwx   1 root     root            6 Jul 17 14:09 /usr/bin/pw-encplay -> pw-cat
+  2501896      0 lrwxrwxrwx   1 root     root           13 Sep 16 17:55 /usr/bin/systemd-umount -> systemd-mount
+  2490591      0 lrwxrwxrwx   1 root     root            5 Mar 30  2026 /usr/bin/rm -> gnurm
+  2520471      0 lrwxrwxrwx   1 root     root           20 Sep  4 12:49 /usr/bin/snapctl -> ../lib/snapd/snapctl
+  2490393      0 lrwxrwxrwx   1 root     root           21 Feb  3  2026 /usr/bin/awk -> /etc/alternatives/awk
+  2490647      0 lrwxrwxrwx   1 root     root            7 Mar 30  2026 /usr/bin/true -> gnutrue
+  2490661      0 lrwxrwxrwx   1 root     root            4 Jan  5  2026 /usr/bin/unzstd -> zstd
+  2501894      0 lrwxrwxrwx   1 root     root           14 Sep 16 17:55 /usr/bin/systemd-confext -> systemd-sysext
+  2490528      0 lrwxrwxrwx   1 root     root           20 Oct 23  2025 /usr/bin/nc -> /etc/alternatives/nc
+  2490658      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/unlink -> ../lib/cargo/bin/coreutils/unlink
+  2491661      0 lrwxrwxrwx   1 root     root            2 Oct  9 18:54 /usr/bin/unxz -> xz
+  2502119      0 lrwxrwxrwx   1 root     root           16 Sep  8 23:45 /usr/bin/ua -> ubuntu-advantage
+  2490635      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/sync -> ../lib/cargo/bin/coreutils/sync
+  2503134      0 lrwxrwxrwx   1 root     root           30 Mar 22  2026 /usr/bin/gcc-ranlib-15 -> x86_64-linux-gnu-gcc-ranlib-15
+  2490504      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/link -> ../lib/cargo/bin/coreutils/link
+  2490646      0 lrwxrwxrwx   1 root     root           29 Mar 30  2026 /usr/bin/tr -> ../lib/cargo/bin/coreutils/tr
+  2490438      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/false -> ../lib/cargo/bin/coreutils/false
+  2490683      0 lrwxrwxrwx   1 root     root            4 Jan  5  2026 /usr/bin/zstdcat -> zstd
+  2490452      0 lrwxrwxrwx   1 root     root            4 Jul 22 18:52 /usr/bin/gnome-help -> yelp
+  2490553      0 lrwxrwxrwx   1 root     root            4 Oct 31  2025 /usr/bin/ping4 -> ping
+  2490439      0 lrwxrwxrwx   1 root     root           30 Mar 30  2026 /usr/bin/fmt -> ../lib/cargo/bin/coreutils/fmt
+  2502880      0 lrwxrwxrwx   1 root     root            6 Jul 17 14:09 /usr/bin/pw-midi2record -> pw-cat
+  2503099      0 lrwxrwxrwx   1 root     root           11 Jul  2 21:56 /usr/bin/compose -> run-mailcap
+  2490496      0 lrwxrwxrwx   1 root     root           28 Feb  2  2026 /usr/bin/iptables-xml -> ../sbin/xtables-legacy-multi
+  2490509      0 lrwxrwxrwx   1 root     root           29 Mar 30  2026 /usr/bin/ls -> ../lib/cargo/bin/coreutils/ls
+  2490608      0 lrwxrwxrwx   1 root     root           36 Mar 30  2026 /usr/bin/sha384sum -> ../lib/cargo/bin/coreutils/sha384sum
+  2503105      0 lrwxrwxrwx   1 root     root            2 Feb 12  2026 /usr/bin/mcedit -> mc
+  2490613      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/shred -> ../lib/cargo/bin/coreutils/shred
+  2490532      0 lrwxrwxrwx   1 root     root           29 Mar 30  2026 /usr/bin/nl -> ../lib/cargo/bin/coreutils/nl
+  2490662      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/users -> ../lib/cargo/bin/coreutils/users
+  2492392      0 lrwxrwxrwx   1 root     root           24 Sep  8 16:31 /usr/bin/vmware-user -> vmware-user-suid-wrapper
+  2490640      0 lrwxrwxrwx   1 root     root            8 Feb  2  2026 /usr/bin/tclsh -> tclsh8.6
+  2510639      0 lrwxrwxrwx   1 root     root            6 Oct  9 18:54 /usr/bin/xzegrep -> xzgrep
+  2490394      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/b2sum -> ../lib/cargo/bin/coreutils/b2sum
+  2490397      0 lrwxrwxrwx   1 root     root           35 Mar 30  2026 /usr/bin/basename -> ../lib/cargo/bin/coreutils/basename
+  2490581      0 lrwxrwxrwx   1 root     root           25 Dec  3  2025 /usr/bin/pybabel -> /etc/alternatives/pybabel
+  2490522      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/mkfifo -> ../lib/cargo/bin/coreutils/mkfifo
+  2490545      0 lrwxrwxrwx   1 root     root           23 Mar 13  2026 /usr/bin/pager -> /etc/alternatives/pager
+  2490650      0 lrwxrwxrwx   1 root     root           30 Mar 30  2026 /usr/bin/tty -> ../lib/cargo/bin/coreutils/tty
+  2491008      0 lrwxrwxrwx   1 root     root           18 Oct 14 17:06 /usr/bin/distro-info -> ubuntu-distro-info
+  2502890      0 lrwxrwxrwx   1 root     root            6 Jul 17 14:09 /usr/bin/pw-sysex -> pw-cat
+  2492912      0 lrwxrwxrwx   1 root     root           24 Nov 16 19:21 /usr/bin/hp-plugin -> ../share/hplip/plugin.py
+  2490426      0 lrwxrwxrwx   1 root     root            8 Dec  6  2025 /usr/bin/domainname -> hostname
+  2490529      0 lrwxrwxrwx   1 root     root           24 Oct 23  2025 /usr/bin/netcat -> /etc/alternatives/netcat
+  2490512      0 lrwxrwxrwx   1 root     root           23 Apr  1  2026 /usr/bin/lzcmp -> /etc/alternatives/lzcmp
+  2490682      0 lrwxrwxrwx   1 root     root            8 Dec  6  2025 /usr/bin/ypdomainname -> hostname
+  2490550      0 lrwxrwxrwx   1 root     root           16 Oct 31  2025 /usr/bin/pidof -> ../sbin/killall5
+  2490444      0 lrwxrwxrwx   1 root     root           11 Mar 21  2026 /usr/bin/fusermount -> fusermount3
+  2503137      0 lrwxrwxrwx   1 root     root           29 Mar 22  2026 /usr/bin/gcov-tool-15 -> x86_64-linux-gnu-gcov-tool-15
+  2490502      0 lrwxrwxrwx   1 root     root           10 Nov 24  2025 /usr/bin/ldapadd -> ldapmodify
+  2490588      0 lrwxrwxrwx   1 root     root           35 Mar 30  2026 /usr/bin/readlink -> ../lib/cargo/bin/coreutils/readlink
+  2490386      0 lrwxrwxrwx   1 root     root           10 Jul  3 14:16 /usr/bin/apport-collect -> apport-bug
+  2494650      0 lrwxrwxrwx   1 root     root            8 Oct 20 19:40 /usr/bin/ps2txt -> ps2ascii
+  2490555      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/pinky -> ../lib/cargo/bin/coreutils/pinky
+  2492894      0 lrwxrwxrwx   1 root     root           26 Nov 16 19:21 /usr/bin/hp-colorcal -> ../share/hplip/colorcal.py
+  2490667      0 lrwxrwxrwx   1 root     root           29 Mar 30  2026 /usr/bin/wc -> ../lib/cargo/bin/coreutils/wc
+  2492888      0 lrwxrwxrwx   1 root     root           23 Nov 16 19:21 /usr/bin/hp-align -> ../share/hplip/align.py
+  2490409      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/cksum -> ../lib/cargo/bin/coreutils/cksum
+  2490568      0 lrwxrwxrwx   1 root     root            6 Feb  2  2026 /usr/bin/pstree.x11 -> pstree
+  2492902      0 lrwxrwxrwx   1 root     root           22 Nov 16 19:21 /usr/bin/hp-info -> ../share/hplip/info.py
+  2490503      0 lrwxrwxrwx   1 root     root            8 Feb  2  2026 /usr/bin/lessfile -> lesspipe
+  2490513      0 lrwxrwxrwx   1 root     root           24 Apr  1  2026 /usr/bin/lzdiff -> /etc/alternatives/lzdiff
+  2490644      0 lrwxrwxrwx   1 root     root           34 Mar 30  2026 /usr/bin/timeout -> ../lib/cargo/bin/coreutils/timeout
+  2490384      0 lrwxrwxrwx   1 root     root           28 Mar 30  2026 /usr/bin/[ -> ../lib/cargo/bin/coreutils/[
+  2490423      0 lrwxrwxrwx   1 root     root           34 Mar 30  2026 /usr/bin/dirname -> ../lib/cargo/bin/coreutils/dirname
+  2490521      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/mkdir -> ../lib/cargo/bin/coreutils/mkdir
+  2490418      0 lrwxrwxrwx   1 root     root           29 Mar 30  2026 /usr/bin/dd -> ../lib/cargo/bin/coreutils/dd
+  2491999      0 lrwxrwxrwx   1 root     root            7 Aug 19 17:23 /usr/bin/linux32 -> setarch
+  2490508      0 lrwxrwxrwx   1 root     root           34 Mar 30  2026 /usr/bin/logname -> ../lib/cargo/bin/coreutils/logname
+  2490463      0 lrwxrwxrwx   1 root     root           34 Jul  1 12:30 /usr/bin/grub-ntldr-img -> ../lib/grub/i386-pc/grub-ntldr-img
+  2503091      0 lrwxrwxrwx   1 root     root            6 Aug 27 07:04 /usr/bin/bzfgrep -> bzgrep
+  2490493      0 lrwxrwxrwx   1 root     root           29 Mar 25  2026 /usr/bin/infobrowser -> /etc/alternatives/infobrowser
+  2490619      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/sort -> ../lib/cargo/bin/coreutils/sort
+  2490566      0 lrwxrwxrwx   1 root     root            9 Dec  1  2025 /usr/bin/psfgettable -> psfxtable
+  2490628      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/stty -> ../lib/cargo/bin/coreutils/stty
+  2503153      0 lrwxrwxrwx   1 root     root            7 Feb 23  2026 /usr/bin/gcov -> gcov-15
+  2503159      0 lrwxrwxrwx   1 root     root           21 Feb 23  2026 /usr/bin/c99 -> /etc/alternatives/c99
+  2502884      0 lrwxrwxrwx   1 root     root            6 Jul 17 14:09 /usr/bin/pw-midirecord -> pw-cat
+  2490654      0 lrwxrwxrwx   1 root     root           18 Mar 27  2026 /usr/bin/unattended-upgrades -> unattended-upgrade
+  2490672      0 lrwxrwxrwx   1 root     root           37 Apr 15  2026 /usr/bin/x-terminal-emulator -> /etc/alternatives/x-terminal-emulator
+  2503155      0 lrwxrwxrwx   1 root     root           12 Feb 23  2026 /usr/bin/gcov-tool -> gcov-tool-15
+  2503158      0 lrwxrwxrwx   1 root     root           21 Feb 23  2026 /usr/bin/c89 -> /etc/alternatives/c89
+  2490554      0 lrwxrwxrwx   1 root     root            4 Oct 31  2025 /usr/bin/ping6 -> ping
+  2510091      0 lrwxrwxrwx   1 root     root           23 Aug 27 11:15 /usr/bin/visudo-rs -> ../lib/cargo/bin/visudo
+  2490584      0 lrwxrwxrwx   1 root     root           10 Mar 21  2026 /usr/bin/python3 -> python3.14
+  2490551      0 lrwxrwxrwx   1 root     root           26 Oct 31  2025 /usr/bin/pinentry -> /etc/alternatives/pinentry
+  2490400      0 lrwxrwxrwx   1 root     root           24 Mar 15  2026 /usr/bin/c++filt -> x86_64-linux-gnu-c++filt
+  2490523      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/mknod -> ../lib/cargo/bin/coreutils/mknod
+  2494691      0 lrwxrwxrwx   1 root     root            5 Sep 21 13:27 /usr/bin/nmtui-hostname -> nmtui
+  2490460      0 lrwxrwxrwx   1 root     root            3 Dec  2  2025 /usr/bin/gpic -> pic
+  2490516      0 lrwxrwxrwx   1 root     root           24 Apr  1  2026 /usr/bin/lzgrep -> /etc/alternatives/lzgrep
+  2490653      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/uname -> ../lib/cargo/bin/coreutils/uname
+  2502117      0 lrwxrwxrwx   1 root     root           16 Sep  8 23:45 /usr/bin/pro -> ubuntu-advantage
+  2503088      0 lrwxrwxrwx   1 root     root            5 Aug 27 07:04 /usr/bin/bzcat -> bzip2
+  2494689      0 lrwxrwxrwx   1 root     root            5 Sep 21 13:27 /usr/bin/nmtui-edit -> nmtui
+  2503132      0 lrwxrwxrwx   1 root     root           26 Mar 22  2026 /usr/bin/gcc-ar-15 -> x86_64-linux-gnu-gcc-ar-15
+  2490511      0 lrwxrwxrwx   1 root     root           23 Apr  1  2026 /usr/bin/lzcat -> /etc/alternatives/lzcat
+  2490449      0 lrwxrwxrwx   1 root     root           11 Mar 19  2026 /usr/bin/gjs -> gjs-console
+  2490625      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/stdbuf -> ../lib/cargo/bin/coreutils/stdbuf
+  2494687      0 lrwxrwxrwx   1 root     root            5 Sep 21 13:27 /usr/bin/nmtui-connect -> nmtui
+  2490410      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/comm -> ../lib/cargo/bin/coreutils/comm
+  2490618      0 lrwxrwxrwx   1 root     root            5 Dec  1  2025 /usr/bin/snice -> skill
+  2490499      0 lrwxrwxrwx   1 root     root           19 Mar 15  2026 /usr/bin/ld -> x86_64-linux-gnu-ld
+  2490425      0 lrwxrwxrwx   1 root     root            8 Dec  6  2025 /usr/bin/dnsdomainname -> hostname
+  2490531      0 lrwxrwxrwx   1 root     root            8 Dec  6  2025 /usr/bin/nisdomainname -> hostname
+  2490641      0 lrwxrwxrwx   1 root     root           30 Mar 30  2026 /usr/bin/tee -> ../lib/cargo/bin/coreutils/tee
+  2490441      0 lrwxrwxrwx   1 root     root            5 Dec  4  2025 /usr/bin/foo2zjs-icc2ps -> psicc
+  2490594      0 lrwxrwxrwx   1 root     root            6 Apr  9  2026 /usr/bin/rtstat -> lnstat
+  2503157      0 lrwxrwxrwx   1 root     root           20 Feb 23  2026 /usr/bin/cc -> /etc/alternatives/cc
+  2490589      0 lrwxrwxrwx   1 root     root           35 Mar 30  2026 /usr/bin/realpath -> ../lib/cargo/bin/coreutils/realpath
+  2503145      0 lrwxrwxrwx   1 root     root           29 Feb 23  2026 /usr/bin/x86_64-linux-gnu-gcov-tool -> x86_64-linux-gnu-gcov-tool-15
+  2492892      0 lrwxrwxrwx   1 root     root           23 Nov 16 19:21 /usr/bin/hp-clean -> ../share/hplip/clean.py
+  2503136      0 lrwxrwxrwx   1 root     root           29 Mar 22  2026 /usr/bin/gcov-dump-15 -> x86_64-linux-gnu-gcov-dump-15
+  2490387      0 lrwxrwxrwx   1 root     root            6 Feb  2  2026 /usr/bin/apropos -> whatis
+  2490541      0 lrwxrwxrwx   1 root     root           24 Mar 15  2026 /usr/bin/objdump -> x86_64-linux-gnu-objdump
+  2490669      0 lrwxrwxrwx   1 root     root           30 Mar 30  2026 /usr/bin/who -> ../lib/cargo/bin/coreutils/who
+  2490440      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/fold -> ../lib/cargo/bin/coreutils/fold
+  2490443      0 lrwxrwxrwx   1 root     root           21 Feb 11  2026 /usr/bin/ftp -> /etc/alternatives/ftp
+  2503131      0 lrwxrwxrwx   1 root     root           23 Mar 22  2026 /usr/bin/gcc-15 -> x86_64-linux-gnu-gcc-15
+  2490515      0 lrwxrwxrwx   1 root     root           25 Apr  1  2026 /usr/bin/lzfgrep -> /etc/alternatives/lzfgrep
+  2490676      0 lrwxrwxrwx   1 root     root           23 Mar 15  2026 /usr/bin/x86_64-linux-gnu-ld -> x86_64-linux-gnu-ld.bfd
+  2490569      0 lrwxrwxrwx   1 root     root           30 Mar 30  2026 /usr/bin/ptx -> ../lib/cargo/bin/coreutils/ptx
+  2503106      0 lrwxrwxrwx   1 root     root            2 Feb 12  2026 /usr/bin/mcview -> mc
+  2490590      0 lrwxrwxrwx   1 root     root            4 Jan  3  2026 /usr/bin/reset -> tset
+  2490530      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/nice -> ../lib/cargo/bin/coreutils/nice
+  2503141      0 lrwxrwxrwx   1 root     root           26 Feb 23  2026 /usr/bin/x86_64-linux-gnu-gcc-nm -> x86_64-linux-gnu-gcc-nm-15
+  2503152      0 lrwxrwxrwx   1 root     root           13 Feb 23  2026 /usr/bin/gcc-ranlib -> gcc-ranlib-15
+  2490668      0 lrwxrwxrwx   1 root     root           23 Feb  2  2026 /usr/bin/which -> /etc/alternatives/which
+  2502888      0 lrwxrwxrwx   1 root     root            6 Jul 17 14:09 /usr/bin/pw-record -> pw-cat
+  2503102      0 lrwxrwxrwx   1 root     root           11 Jul  2 21:56 /usr/bin/see -> run-mailcap
+  2490540      0 lrwxrwxrwx   1 root     root           24 Mar 15  2026 /usr/bin/objcopy -> x86_64-linux-gnu-objcopy
+  2511352      0 lrwxrwxrwx   1 root     root           26 Nov  7 16:27 /usr/bin/sudoedit -> /etc/alternatives/sudoedit
+  2490664      0 lrwxrwxrwx   1 root     root           20 Apr 14  2026 /usr/bin/vi -> /etc/alternatives/vi
+  2490645      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/touch -> ../lib/cargo/bin/coreutils/touch
+  2520469      0 lrwxrwxrwx   1 root     root           18 Sep  4 12:49 /usr/bin/snap -> ../lib/snapd/snapd
+  2490609      0 lrwxrwxrwx   1 root     root           34 Mar 30  2026 /usr/bin/sha3sum -> ../lib/cargo/bin/coreutils/sha3sum
+  2490659      0 lrwxrwxrwx   1 root     root           24 Apr  1  2026 /usr/bin/unlzma -> /etc/alternatives/unlzma
+  2490510      0 lrwxrwxrwx   1 root     root            4 Feb  2  2026 /usr/bin/lsmod -> kmod
+  2490495      0 lrwxrwxrwx   1 root     root           34 Mar 30  2026 /usr/bin/install -> ../lib/cargo/bin/coreutils/install
+  2490587      0 lrwxrwxrwx   1 root     root           24 Mar 15  2026 /usr/bin/readelf -> x86_64-linux-gnu-readelf
+  2490649      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/tsort -> ../lib/cargo/bin/coreutils/tsort
+  2490603      0 lrwxrwxrwx   1 root     root           36 Mar 30  2026 /usr/bin/sha256sum -> ../lib/cargo/bin/coreutils/sha256sum
+  2490468      0 lrwxrwxrwx   1 root     root           34 Mar 30  2026 /usr/bin/hashsum -> ../lib/cargo/bin/coreutils/hashsum
+  2490621      0 lrwxrwxrwx   1 root     root           10 Mar  7  2026 /usr/bin/sqfscat -> unsquashfs
+  2490670      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/whoami -> ../lib/cargo/bin/coreutils/whoami
+  2490436      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/expr -> ../lib/cargo/bin/coreutils/expr
+  2490656      0 lrwxrwxrwx   1 root     root           35 Mar 30  2026 /usr/bin/unexpand -> ../lib/cargo/bin/coreutils/unexpand
+  2492920      0 lrwxrwxrwx   1 root     root           23 Nov 16 19:21 /usr/bin/hp-query -> ../share/hplip/query.py
+  2490612      0 lrwxrwxrwx   1 root     root           38 Mar 30  2026 /usr/bin/shake256sum -> ../lib/cargo/bin/coreutils/shake256sum
+  2490396      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/base64 -> ../lib/cargo/bin/coreutils/base64
+  2490404      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/chcon -> ../lib/cargo/bin/coreutils/chcon
+  2490655      0 lrwxrwxrwx   1 root     root            6 Jul  3 14:51 /usr/bin/uncompress -> gunzip
+  2490518      0 lrwxrwxrwx   1 root     root           22 Apr  1  2026 /usr/bin/lzma -> /etc/alternatives/lzma
+  2490451      0 lrwxrwxrwx   1 root     root           50 Mar 20  2026 /usr/bin/gnome-characters -> ../share/org.gnome.Characters/org.gnome.Characters
+  2490454      0 lrwxrwxrwx   1 root     root           35 Jun 11  2024 /usr/bin/gnome-www-browser -> /etc/alternatives/gnome-www-browser
+  2503080      0 lrwxrwxrwx   1 root     root            4 Sep 24  2025 /usr/bin/atopsar -> atop
+  2494540      0 lrwxrwxrwx   1 root     root           26 Nov 16 19:21 /usr/bin/hp-testpage -> ../share/hplip/testpage.py
+  2490634      0 lrwxrwxrwx   1 root     root           30 Mar 30  2026 /usr/bin/sum -> ../lib/cargo/bin/coreutils/sum
+  2503150      0 lrwxrwxrwx   1 root     root            9 Feb 23  2026 /usr/bin/gcc-ar -> gcc-ar-15
+  2490592      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/rmdir -> ../lib/cargo/bin/coreutils/rmdir
+  2490597      0 lrwxrwxrwx   1 root     root           23 Apr 14  2026 /usr/bin/rview -> /etc/alternatives/rview
+  2490539      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/numfmt -> ../lib/cargo/bin/coreutils/numfmt
+  2490467      0 lrwxrwxrwx   1 root     root           22 May 26  2026 /usr/bin/gtk-update-icon-cache -> gtk4-update-icon-cache
+  2490624      0 lrwxrwxrwx   1 root     root            7 Jan 14  2026 /usr/bin/static-sh -> busybox
+  2490610      0 lrwxrwxrwx   1 root     root           36 Mar 30  2026 /usr/bin/sha512sum -> ../lib/cargo/bin/coreutils/sha512sum
+  2503143      0 lrwxrwxrwx   1 root     root           24 Feb 23  2026 /usr/bin/x86_64-linux-gnu-gcov -> x86_64-linux-gnu-gcov-15
+  2490643      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/test -> ../lib/cargo/bin/coreutils/test
+  2490455      0 lrwxrwxrwx   1 root     root           15 Mar 15  2026 /usr/bin/gp-archive -> gprofng-archive
+  2490458      0 lrwxrwxrwx   1 root     root           19 Mar 15  2026 /usr/bin/gp-display-src -> gprofng-display-src
+  2490638      0 lrwxrwxrwx   1 root     root           30 Mar 30  2026 /usr/bin/tac -> ../lib/cargo/bin/coreutils/tac
+  2490435      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/expand -> ../lib/cargo/bin/coreutils/expand
+  2490602      0 lrwxrwxrwx   1 root     root           36 Mar 30  2026 /usr/bin/sha224sum -> ../lib/cargo/bin/coreutils/sha224sum
+  2490596      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/runcon -> ../lib/cargo/bin/coreutils/runcon
+  2490414      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/csplit -> ../lib/cargo/bin/coreutils/csplit
+  2511002      0 lrwxrwxrwx   1 root     root           18 Sep 22 11:06 /usr/bin/apt-add-repository -> add-apt-repository
+  2490627      0 lrwxrwxrwx   1 root     root           22 Mar 15  2026 /usr/bin/strip -> x86_64-linux-gnu-strip
+  2490420      0 lrwxrwxrwx   1 root     root            5 Mar 30  2026 /usr/bin/df -> gnudf
+  2490537      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/nohup -> ../lib/cargo/bin/coreutils/nohup
+  2490431      0 lrwxrwxrwx   1 root     root           24 Apr 14  2026 /usr/bin/editor -> /etc/alternatives/editor
+  2490600      0 lrwxrwxrwx   1 root     root            4 Feb  2  2026 /usr/bin/sh -> dash
+  2501892      0 lrwxrwxrwx   1 root     root           11 Sep 16 17:55 /usr/bin/run0 -> systemd-run
+  2503156      0 lrwxrwxrwx   1 root     root           11 Feb 23  2026 /usr/bin/lto-dump -> lto-dump-15
+  2503151      0 lrwxrwxrwx   1 root     root            9 Feb 23  2026 /usr/bin/gcc-nm -> gcc-nm-15
+  2492429      0 lrwxrwxrwx   1 root     root           29 Nov  5 20:18 /usr/bin/ld.so -> ../lib64/ld-linux-x86-64.so.2
+  2490623      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/stat -> ../lib/cargo/bin/coreutils/stat
+  2490630      0 lrwxrwxrwx   1 root     root           22 Mar 13  2026 /usr/bin/sudo -> /etc/alternatives/sudo
+  2490519      0 lrwxrwxrwx   1 root     root           24 Apr  1  2026 /usr/bin/lzmore -> /etc/alternatives/lzmore
+  2503087      0 lrwxrwxrwx   1 root     root            5 Aug 27 07:04 /usr/bin/bunzip2 -> bzip2
+  2490565      0 lrwxrwxrwx   1 root     root            9 Dec  1  2025 /usr/bin/psfaddtable -> psfxtable
+  2490583      0 lrwxrwxrwx   1 root     root           13 Mar 21  2026 /usr/bin/pygettext3 -> pygettext3.14
+  2490437      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/factor -> ../lib/cargo/bin/coreutils/factor
+  2492900      0 lrwxrwxrwx   1 root     root           26 Nov 16 19:21 /usr/bin/hp-firmware -> ../share/hplip/firmware.py
+  2490559      0 lrwxrwxrwx   1 root     root            5 Dec  1  2025 /usr/bin/pkill -> pgrep
+  2490599      0 lrwxrwxrwx   1 root     root           30 Mar 30  2026 /usr/bin/seq -> ../lib/cargo/bin/coreutils/seq
+  2490416      0 lrwxrwxrwx   1 root     root           30 Mar 30  2026 /usr/bin/cut -> ../lib/cargo/bin/coreutils/cut
+  2490433      0 lrwxrwxrwx   1 root     root           30 Mar 30  2026 /usr/bin/env -> ../lib/cargo/bin/coreutils/env
+  2490494      0 lrwxrwxrwx   1 root     root            3 Jan  3  2026 /usr/bin/infotocap -> tic
+  2492916      0 lrwxrwxrwx   1 root     root           23 Nov 16 19:21 /usr/bin/hp-probe -> ../share/hplip/probe.py
+  2503144      0 lrwxrwxrwx   1 root     root           29 Feb 23  2026 /usr/bin/x86_64-linux-gnu-gcov-dump -> x86_64-linux-gnu-gcov-dump-15
+  2490648      0 lrwxrwxrwx   1 root     root           35 Mar 30  2026 /usr/bin/truncate -> ../lib/cargo/bin/coreutils/truncate
+  2490415      0 lrwxrwxrwx   1 root     root            6 Apr  9  2026 /usr/bin/ctstat -> lnstat
+  2490430      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/echo -> ../lib/cargo/bin/coreutils/echo
+  2490382      0 lrwxrwxrwx   1 root     root           11 May 22  2026 /usr/bin/POST -> lwp-request
+  2490604      0 lrwxrwxrwx   1 root     root           38 Mar 30  2026 /usr/bin/sha3-224sum -> ../lib/cargo/bin/coreutils/sha3-224sum
+  2490380      0 lrwxrwxrwx   1 root     root           11 May 22  2026 /usr/bin/GET -> lwp-request
+  2490445      0 lrwxrwxrwx   1 root     root            3 Dec  2  2025 /usr/bin/geqn -> eqn
+  2490464      0 lrwxrwxrwx   1 root     root           41 Jul 20 14:28 /usr/bin/gstreamer-codec-install -> /etc/alternatives/gstreamer-codec-install
+  2490447      0 lrwxrwxrwx   1 root     root           12 Mar 25  2026 /usr/bin/ginstall-info -> install-info
+  2490585      0 lrwxrwxrwx   1 root     root           23 Mar 15  2026 /usr/bin/ranlib -> x86_64-linux-gnu-ranlib
+  2490412      0 lrwxrwxrwx   1 root     root            6 Feb 23  2026 /usr/bin/cpp -> cpp-15
+  2490598      0 lrwxrwxrwx   1 root     root           21 Jan 12  2026 /usr/bin/sar -> /etc/alternatives/sar
+  2490434      0 lrwxrwxrwx   1 root     root           20 Apr 14  2026 /usr/bin/ex -> /etc/alternatives/ex
+  2502552      0 lrwxrwxrwx   1 root     root           53 Sep  8 20:07 /usr/bin/glib-compile-schemas -> ../lib/x86_64-linux-gnu/glib-2.0/glib-compile-schemas
+  2490543      0 lrwxrwxrwx   1 root     root           17 Feb  2  2026 /usr/bin/on_ac_power -> /sbin/on_ac_power
+  2490549      0 lrwxrwxrwx   1 root     root           22 Jun  4  2026 /usr/bin/pico -> /etc/alternatives/pico
+  2490580      0 lrwxrwxrwx   1 root     root           31 Mar 21  2026 /usr/bin/py3versions -> ../share/python3/py3versions.py
+  2490421      0 lrwxrwxrwx   1 root     root           30 Mar 30  2026 /usr/bin/dir -> ../lib/cargo/bin/coreutils/dir
+  2503104      0 lrwxrwxrwx   1 root     root            2 Feb 12  2026 /usr/bin/mcdiff -> mc
+  2490385      0 lrwxrwxrwx   1 root     root           26 Mar 15  2026 /usr/bin/addr2line -> x86_64-linux-gnu-addr2line
+  2490429      0 lrwxrwxrwx   1 root     root           29 Mar 30  2026 /usr/bin/du -> ../lib/cargo/bin/coreutils/du
+  2490389      0 lrwxrwxrwx   1 root     root           19 Mar 15  2026 /usr/bin/ar -> x86_64-linux-gnu-ar
+  2490406      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/chmod -> ../lib/cargo/bin/coreutils/chmod
+  2490403      0 lrwxrwxrwx   1 root     root           10 Dec  6  2025 /usr/bin/chardet -> chardetect
+  2490500      0 lrwxrwxrwx   1 root     root           23 Mar 15  2026 /usr/bin/ld.bfd -> x86_64-linux-gnu-ld.bfd
+  2503142      0 lrwxrwxrwx   1 root     root           30 Feb 23  2026 /usr/bin/x86_64-linux-gnu-gcc-ranlib -> x86_64-linux-gnu-gcc-ranlib-15
+  2490615      0 lrwxrwxrwx   1 root     root           21 Mar 15  2026 /usr/bin/size -> x86_64-linux-gnu-size
+  2503146      0 lrwxrwxrwx   1 root     root           28 Feb 23  2026 /usr/bin/x86_64-linux-gnu-lto-dump -> x86_64-linux-gnu-lto-dump-15
+  2490442      0 lrwxrwxrwx   1 root     root           31 Jun 10  2026 /usr/bin/foomatic-rip -> ../lib/cups/filter/foomatic-rip
+  2510637      0 lrwxrwxrwx   1 root     root            6 Oct  9 18:54 /usr/bin/xzcmp -> xzdiff
+  2503090      0 lrwxrwxrwx   1 root     root            6 Aug 27 07:04 /usr/bin/bzegrep -> bzgrep
+  2502878      0 lrwxrwxrwx   1 root     root            6 Jul 17 14:09 /usr/bin/pw-midi2play -> pw-cat
+  2491997      0 lrwxrwxrwx   1 root     root            7 Aug 19 17:23 /usr/bin/i386 -> setarch
+  2490497      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/join -> ../lib/cargo/bin/coreutils/join
+  2490498      0 lrwxrwxrwx   1 root     root           26 Feb 12  2026 /usr/bin/jsondiff -> /etc/alternatives/jsondiff
+  2490413      0 lrwxrwxrwx   1 root     root           23 Mar 22  2026 /usr/bin/cpp-15 -> x86_64-linux-gnu-cpp-15
+  2490601      0 lrwxrwxrwx   1 root     root           34 Mar 30  2026 /usr/bin/sha1sum -> ../lib/cargo/bin/coreutils/sha1sum
+  2490419      0 lrwxrwxrwx   1 root     root           20 Dec  6  2025 /usr/bin/desktop-file-edit -> desktop-file-install
+  2490567      0 lrwxrwxrwx   1 root     root            9 Dec  1  2025 /usr/bin/psfstriptable -> psfxtable
+  2490548      0 lrwxrwxrwx   1 root     root            7 Mar 21  2026 /usr/bin/pdb3 -> pdb3.14
+  2490428      0 lrwxrwxrwx   1 root     root           33 Jun 10  2026 /usr/bin/driverless-fax -> ../lib/cups/driver/driverless-fax
+  2490392      0 lrwxrwxrwx   1 root     root           19 Mar 15  2026 /usr/bin/as -> x86_64-linux-gnu-as
+  2490407      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/chown -> ../lib/cargo/bin/coreutils/chown
+  2490514      0 lrwxrwxrwx   1 root     root           25 Apr  1  2026 /usr/bin/lzegrep -> /etc/alternatives/lzegrep
+  2490507      0 lrwxrwxrwx   1 root     root           29 Mar 30  2026 /usr/bin/ln -> ../lib/cargo/bin/coreutils/ln
+  2490533      0 lrwxrwxrwx   1 root     root           19 Mar 15  2026 /usr/bin/nm -> x86_64-linux-gnu-nm
+  2490546      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/paste -> ../lib/cargo/bin/coreutils/paste
+  2502874      0 lrwxrwxrwx   1 root     root            6 Jul 17 14:09 /usr/bin/pw-dsdplay -> pw-cat
+  2503133      0 lrwxrwxrwx   1 root     root           26 Mar 22  2026 /usr/bin/gcc-nm-15 -> x86_64-linux-gnu-gcc-nm-15
+  2490611      0 lrwxrwxrwx   1 root     root           38 Mar 30  2026 /usr/bin/shake128sum -> ../lib/cargo/bin/coreutils/shake128sum
+  2490582      0 lrwxrwxrwx   1 root     root            9 Mar 21  2026 /usr/bin/pydoc3 -> pydoc3.14
+  2492898      0 lrwxrwxrwx   1 root     root           24 Nov 16 19:21 /usr/bin/hp-doctor -> ../share/hplip/doctor.py
+  2490544      0 lrwxrwxrwx   1 root     root           22 Dec  6  2025 /usr/bin/open -> /etc/alternatives/open
+  2490459      0 lrwxrwxrwx   1 root     root           20 Mar 15  2026 /usr/bin/gp-display-text -> gprofng-display-text
+  2490684      0 lrwxrwxrwx   1 root     root            4 Jan  5  2026 /usr/bin/zstdmt -> zstd
+  2502599      0 lrwxrwxrwx   1 root     root           19 Aug 27 11:15 /usr/bin/su-rs -> ../lib/cargo/bin/su
+  2490663      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/vdir -> ../lib/cargo/bin/coreutils/vdir
+  2490517      0 lrwxrwxrwx   1 root     root           24 Apr  1  2026 /usr/bin/lzless -> /etc/alternatives/lzless
+  2490560      0 lrwxrwxrwx   1 root     root           29 Mar 30  2026 /usr/bin/pr -> ../lib/cargo/bin/coreutils/pr
+  2490586      0 lrwxrwxrwx   1 root     root            4 Feb 13  2026 /usr/bin/rbash -> bash
+  2490526      0 lrwxrwxrwx   1 root     root            5 Mar 30  2026 /usr/bin/mv -> gnumv
+  2490527      0 lrwxrwxrwx   1 root     root           22 Feb  3  2026 /usr/bin/nawk -> /etc/alternatives/nawk
+  2490432      0 lrwxrwxrwx   1 root     root           24 Mar 15  2026 /usr/bin/elfedit -> x86_64-linux-gnu-elfedit
+  2510612      0 lrwxrwxrwx   1 root     root            2 Oct  9 18:54 /usr/bin/xzcat -> xz
+  2502886      0 lrwxrwxrwx   1 root     root            6 Jul 17 14:09 /usr/bin/pw-play -> pw-cat
+  2494500      0 lrwxrwxrwx   1 root     root           22 Nov 16 19:21 /usr/bin/hp-scan -> ../share/hplip/scan.py
+  2494542      0 lrwxrwxrwx   1 root     root           26 Nov 16 19:21 /usr/bin/hp-timedate -> ../share/hplip/timedate.py
+  2494519      0 lrwxrwxrwx   1 root     root           23 Nov 16 19:21 /usr/bin/hp-setup -> ../share/hplip/setup.py
+  2490383      0 lrwxrwxrwx   1 root     root            1 Feb 27  2026 /usr/bin/X11 -> .
+  2490402      0 lrwxrwxrwx   1 root     root           30 Mar 30  2026 /usr/bin/cat -> ../lib/cargo/bin/coreutils/cat
+  2490401      0 lrwxrwxrwx   1 root     root            3 Jan  3  2026 /usr/bin/captoinfo -> tic
+  2490427      0 lrwxrwxrwx   1 root     root           29 Jun 10  2026 /usr/bin/driverless -> ../lib/cups/driver/driverless
+  2490642      0 lrwxrwxrwx   1 root     root           24 Jun  4  2026 /usr/bin/telnet -> /etc/alternatives/telnet
+  2492906      0 lrwxrwxrwx   1 root     root           28 Nov 16 19:21 /usr/bin/hp-logcapture -> ../share/hplip/logcapture.py
+  2490671      0 lrwxrwxrwx   1 root     root           35 Jun 23 12:32 /usr/bin/x-session-manager -> /etc/alternatives/x-session-manager
+  2490606      0 lrwxrwxrwx   1 root     root           38 Mar 30  2026 /usr/bin/sha3-384sum -> ../lib/cargo/bin/coreutils/sha3-384sum
+  2502882      0 lrwxrwxrwx   1 root     root            6 Jul 17 14:09 /usr/bin/pw-midiplay -> pw-cat
+  2491935      0 lrwxrwxrwx   1 root     root            7 Aug 19 17:23 /usr/bin/hd -> hexdump
+  2490395      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/base32 -> ../lib/cargo/bin/coreutils/base32
+  2490665      0 lrwxrwxrwx   1 root     root           22 Apr 14  2026 /usr/bin/view -> /etc/alternatives/view
+  2490492      0 lrwxrwxrwx   1 root     root           29 Mar 30  2026 /usr/bin/id -> ../lib/cargo/bin/coreutils/id
+  2490657      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/uniq -> ../lib/cargo/bin/coreutils/uniq
+  2490675      0 lrwxrwxrwx   1 root     root           23 Feb 23  2026 /usr/bin/x86_64-linux-gnu-cpp -> x86_64-linux-gnu-cpp-15
+  2490607      0 lrwxrwxrwx   1 root     root           38 Mar 30  2026 /usr/bin/sha3-512sum -> ../lib/cargo/bin/coreutils/sha3-512sum
+  2503154      0 lrwxrwxrwx   1 root     root           12 Feb 23  2026 /usr/bin/gcov-dump -> gcov-dump-15
+  2503138      0 lrwxrwxrwx   1 root     root           28 Mar 22  2026 /usr/bin/lto-dump-15 -> x86_64-linux-gnu-lto-dump-15
+  2490542      0 lrwxrwxrwx   1 root     root           29 Mar 30  2026 /usr/bin/od -> ../lib/cargo/bin/coreutils/od
+  2490639      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/tail -> ../lib/cargo/bin/coreutils/tail
+  2492001      0 lrwxrwxrwx   1 root     root            7 Aug 19 17:23 /usr/bin/linux64 -> setarch
+  2492890      0 lrwxrwxrwx   1 root     root           23 Nov 16 19:21 /usr/bin/hp-check -> ../share/hplip/check.py
+  2494648      0 lrwxrwxrwx   1 root     root            2 Oct 20 19:40 /usr/bin/ghostscript -> gs
+  2510641      0 lrwxrwxrwx   1 root     root            6 Oct  9 18:54 /usr/bin/xzfgrep -> xzgrep
+  2490673      0 lrwxrwxrwx   1 root     root           31 Jun 11  2024 /usr/bin/x-www-browser -> /etc/alternatives/x-www-browser
+  2490457      0 lrwxrwxrwx   1 root     root           20 Mar 15  2026 /usr/bin/gp-display-html -> gprofng-display-html
+  2490681      0 lrwxrwxrwx   1 root     root           30 Mar 30  2026 /usr/bin/yes -> ../lib/cargo/bin/coreutils/yes
+  2490453      0 lrwxrwxrwx   1 root     root           15 Mar 17  2026 /usr/bin/gnome-keyring -> gnome-keyring-3
+  2490470      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/head -> ../lib/cargo/bin/coreutils/head
+  2509773      0 lrwxrwxrwx   1 root     root           21 Aug 27 11:15 /usr/bin/sudo-rs -> ../lib/cargo/bin/sudo
+  2490525      0 lrwxrwxrwx   1 root     root           20 Dec 21  2025 /usr/bin/mt -> /etc/alternatives/mt
+  2490422      0 lrwxrwxrwx   1 root     root           36 Mar 30  2026 /usr/bin/dircolors -> ../lib/cargo/bin/coreutils/dircolors
+  2490466      0 lrwxrwxrwx   1 root     root           17 Jun 22 18:25 /usr/bin/gted -> gnome-text-editor
+  2490538      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/nproc -> ../lib/cargo/bin/coreutils/nproc
+  2503100      0 lrwxrwxrwx   1 root     root           11 Jul  2 21:56 /usr/bin/edit -> run-mailcap
+  2490616      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/sleep -> ../lib/cargo/bin/coreutils/sleep
+  2490465      0 lrwxrwxrwx   1 root     root            3 Dec  2  2025 /usr/bin/gtbl -> tbl
+  2490456      0 lrwxrwxrwx   1 root     root           19 Mar 15  2026 /usr/bin/gp-collect-app -> gprofng-collect-app
+  2490593      0 lrwxrwxrwx   1 root     root            4 Jun  4  2026 /usr/bin/rnano -> nano
+  2494485      0 lrwxrwxrwx   1 root     root            8 Jul 17 14:09 /usr/bin/pipewire-pulse -> pipewire
+  2503149      0 lrwxrwxrwx   1 root     root            6 Feb 23  2026 /usr/bin/gcc -> gcc-15
+  2490562      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/printf -> ../lib/cargo/bin/coreutils/printf
+  2490605      0 lrwxrwxrwx   1 root     root           38 Mar 30  2026 /usr/bin/sha3-256sum -> ../lib/cargo/bin/coreutils/sha3-256sum
+  2490524      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/mktemp -> ../lib/cargo/bin/coreutils/mktemp
+  2490620      0 lrwxrwxrwx   1 root     root           32 Mar 30  2026 /usr/bin/split -> ../lib/cargo/bin/coreutils/split
+  2503135      0 lrwxrwxrwx   1 root     root           24 Mar 22  2026 /usr/bin/gcov-15 -> x86_64-linux-gnu-gcov-15
+  2490614      0 lrwxrwxrwx   1 root     root           31 Mar 30  2026 /usr/bin/shuf -> ../lib/cargo/bin/coreutils/shuf
+  2509777      0 lrwxrwxrwx   1 root     root           21 Aug 27 11:15 /usr/bin/sudoedit-rs -> ../lib/cargo/bin/sudo
+  2490399      0 lrwxrwxrwx   1 root     root            8 Dec  6  2025 /usr/bin/browse -> xdg-open
+  2502550      0 lrwxrwxrwx   1 root     root           49 Sep  8 20:07 /usr/bin/gio-querymodules -> ../lib/x86_64-linux-gnu/glib-2.0/gio-querymodules
+  2490391      0 lrwxrwxrwx   1 root     root            5 Feb 18  2026 /usr/bin/arecord -> aplay
+  2503092      0 lrwxrwxrwx   1 root     root            6 Aug 27 07:04 /usr/bin/bzless -> bzmore
+  2503089      0 lrwxrwxrwx   1 root     root            6 Aug 27 07:04 /usr/bin/bzcmp -> bzdiff
+  2490462      0 lrwxrwxrwx   1 root     root           33 Mar 30  2026 /usr/bin/groups -> ../lib/cargo/bin/coreutils/groups
+elanskaya@elanskaya:~$ comm -12 <(ls /lib | sort) <(ls /usr/lib | sort)
+elanskaya@elanskaya:~$ head -n 30
+comm: file 1 is not in sorted order
+comm: file 2 is not in sorted order
+comm: input is not in sorted orderapparmor
+apt
+aspell
+bfd-plugins
+binfmt.d
+brltty
+cargo
+cloud-init
+cnf-update-db
+command-not-found
+compat-ld
+console-setup
+cpp
+crash
+cups
+dbus-1.0
+debug
+depmod.d
+dhcpcd
+dpkg
+dracut
+emacsen-common
+environment.d
+evolution-data-server
+file
+finalrd
+firewalld
+firmware
+gcc
+gnome-settings-daemon-3.0
+
+elanskaya@elanskaya:~$ ls /lib
+elanskaya@elanskaya:~$ wc -l
+102
+elanskaya@elanskaya:~$ ls /usr/lib
+elanskaya@elanskaya:~$ wc -l
+102
+elanskaya@elanskaya:~$ file /lib/*
+elanskaya@elanskaya:~$ head
+/lib/apparmor:                             directory
+/lib/apt:                                  directory
+/lib/aspell:                               directory
+/lib/bfd-plugins:                          directory
+/lib/binfmt.d:                             directory
+/lib/brltty:                               directory
+/lib/cargo:                                directory
+/lib/cloud-init:                           directory
+/lib/cnf-update-db:                        Python script, ASCII text executable
+/lib/command-not-found:                    Python script, ASCII text executable
