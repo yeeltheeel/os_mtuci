@@ -42,8 +42,8 @@
 
 % listings
 
-\lstdefinestyle{python}{
-	language=Python,
+\lstdefinestyle{cstyle}{
+	language=C,
 	basicstyle=\ttfamily\footnotesize,
 	keywordstyle=\color{blue},
 	stringstyle=\color{red},
@@ -60,8 +60,30 @@
 }
 
 \lstset{
-	style=python,
-	inputpath=dir/
+	style=cstyle,
+	inputpath=assets/
+}
+
+\lstdefinestyle{makefile}{
+	language=Makefile,
+	basicstyle=\ttfamily\footnotesize,
+	keywordstyle=\color{blue},
+	stringstyle=\color{red},
+	commentstyle=\color{gray},
+	numbers=left,
+	numberstyle=\tiny,
+	stepnumber=1,
+	numbersep=5pt,
+	frame=single,
+	tabsize=4,
+	captionpos=b,
+	breaklines=true,
+	breakatwhitespace=true
+}
+
+\lstset{
+	style=makefile,
+	inputpath=assets/
 }
 
 % graphics 

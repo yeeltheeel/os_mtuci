@@ -14,11 +14,11 @@
 \begin{figure}[!htbp]
 	\centering
 	%\includegraphics[width=0.6\linewidth]{""}
-	\caption{}
+	\caption{Вызов strace для команды whoami}
 \end{figure}
 \FloatBarrier
 
-%\lstinputlisting[style=python, caption={}]{}
+%\lstinputlisting[style=cstyle, caption={}]{}
 
 \begin{table}[!htbp]
 	\small
@@ -27,17 +27,50 @@
 	\begin{tabularx}{\textwidth}{|c|X|X|X|X|X|}
 		\hline
 		\textbf{№} & \textbf{Системный вызов} & \textbf{Описание вызова} & \textbf{Входные параметры} & \textbf{Время выполнения, мкс} & \textbf{Возвращаемое значение} \\\hline
-		1 &&&&&\\\hline
-		2 &&&&&\\\hline
-		3 &&&&&\\\hline
-		4 &&&&&\\\hline
-		5 &&&&&\\\hline
+		1 &  &  &  &  &  \\\hline
+		2 &  &  &  &  &  \\\hline
+		3 &  &  &  &  &  \\\hline
+		4 &  &  &  &  &  \\\hline
+		5 &  &  &  &  &  \\\hline
 	\end{tabularx}
 \end{table}
 
 \ssection{Задание 2. Сборка и загрузка модуля в ядро Linux}
 
+\lstinputlisting[style=cstyle, caption={Файл модуля}]{hello.c}
+
+\lstinputlisting[style=makefile, caption={Makefile}]{Makefile}
+
+\begin{figure}[!htbp]
+	\centering
+	%\includegraphics[width=0.6\linewidth]{""}
+	\caption{Установка модуля и результаты dmesg и lsmod}
+\end{figure}
+\FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
+	%\includegraphics[width=0.6\linewidth]{""}
+	\caption{Выгрузка модуля}
+\end{figure}
+\FloatBarrier
+
 \ssection{Дополнительное задание}
+
+\begin{table}[!htbp]
+	\small
+	\caption{Результаты анализа}
+	\label{tab}
+	\begin{tabularx}{\textwidth}{|c|X|X|X|X|X|}
+		\hline
+		\textbf{№} & \textbf{Системный вызов} & \textbf{Описание вызова} & \textbf{Входные параметры} & \textbf{Время выполнения, мкс} & \textbf{Возвращаемое значение} \\\hline
+		1 &  &  &  &  &  \\\hline
+		2 &  &  &  &  &  \\\hline
+		3 &  &  &  &  &  \\\hline
+		4 &  &  &  &  &  \\\hline
+		5 &  &  &  &  &  \\\hline
+	\end{tabularx}
+\end{table}
 
 \ssr{Вывод}
 
