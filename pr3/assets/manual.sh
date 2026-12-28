@@ -1,14 +1,13 @@
 # vm1
 
-export VM1_IP=192.168.56.11 VM2_IP=192.168.56.12
+# ip -br a -> ens33
+export VM1_IP=192.168.153.131 VM2_IP=192.168.153.132
 sudo -E bash vm1-setup.sh
 
 # generate trafic 
 ab -n 2000 -c 10 http://localhost/  
 ab -n 500  -c 5  http://localhost:8080/ 
-for i in $(seq 1 50); do
-  curl -s "http://localhost/server-$((RANDOM % 3 + 1))" >/dev/null
-done
+for i in $(seq 1 50); do curl -s "http://localhost/server-$((RANDOM % 3 + 1))" >/dev/null; done
 # apache balancer 
 for i in $(seq 1 9); do curl -s http://localhost/; echo; done
 # apache direct
@@ -34,7 +33,7 @@ docker ps --filter name=nginx-lb
 
 # vm2
 
-export VM1_IP=192.168.56.11 VM2_IP=192.168.56.12
+export VM1_IP=192.168.153.131 VM2_IP=192.168.153.132
 sudo -E bash vm2-setup.sh
 
 # prometheus 
@@ -123,3 +122,7 @@ curl -s -X POST http://localhost:5601/api/saved_objects/search/nginx-top-uri \
 # VM2: curl http://192.168.56.11:9100/metrics -I
 # VM1: sudo ss -ltnp | grep ':9100 '
 #      sudo systemctl restart prometheus-node-exporter
+
+sudo apt install util-linux-extra
+sudo usermod -aG docker $USER
+newgrp docker

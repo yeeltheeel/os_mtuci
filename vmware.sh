@@ -11,5 +11,3 @@ sudo mount -a
 ls -la /mnt/hgfs
 
 ln -s /mnt/hgfs/my_ubuntu ~/Desktop
-
-

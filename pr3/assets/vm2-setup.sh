@@ -1,9 +1,9 @@
-#!/usr/bin/env bash
+#!/bin/bash
 
 set -euo pipefail
 
-VM1_IP="${VM1_IP:-192.168.56.11}"
-VM2_IP="${VM2_IP:-192.168.56.12}"
+VM1_IP="${VM1_IP:-192.168.153.131}"
+VM2_IP="${VM2_IP:-192.168.153.132}"
 
 ES_VERSION="8.15.0"
 ES_HEAP="512m"

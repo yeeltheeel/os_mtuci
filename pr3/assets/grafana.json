@@ -1,0 +1,580 @@
+{
+  "apiVersion": "dashboard.grafana.app/v2",
+  "kind": "Dashboard",
+  "metadata": {
+    "name": ""
+  },
+  "spec": {
+    "annotations": [
+      {
+        "kind": "AnnotationQuery",
+        "spec": {
+          "builtIn": true,
+          "enable": true,
+          "hide": true,
+          "iconColor": "rgba(0, 211, 255, 1)",
+          "name": "Annotations & Alerts",
+          "query": {
+            "datasource": {
+              "name": "-- Grafana --"
+            },
+            "group": "grafana",
+            "kind": "DataQuery",
+            "spec": {},
+            "version": "v0"
+          }
+        }
+      }
+    ],
+    "cursorSync": "Off",
+    "editable": true,
+    "elements": {
+    "panel-node-up": {
+      "kind": "Panel",
+      "spec": {
+        "id": 1,
+        "title": "Node Exporter (VM1)",
+        "links": [],
+        "data": {
+          "kind": "QueryGroup",
+          "spec": {
+            "queries": [
+              {
+                "kind": "PanelQuery",
+                "spec": {
+                  "refId": "A",
+                  "hidden": false,
+                  "query": {
+                    "kind": "DataQuery",
+                    "group": "prometheus",
+                    "version": "v0",
+                    "datasource": { "name": "eg7ffwyrxze9sb" },
+                    "spec": {
+                      "expr": "up{job=\"node\"}",
+                      "instant": true
+                    }
+                  }
+                }
+              }
+            ],
+            "queryOptions": {},
+            "transformations": []
+          }
+        },
+        "vizConfig": {
+          "kind": "VizConfig",
+          "group": "stat",
+          "version": "13.0.0",
+          "spec": {
+            "options": {
+              "reduceOptions": { "calcs": ["lastNotNull"], "fields": "", "values": false },
+              "colorMode": "background",
+              "graphMode": "none",
+              "textMode": "value_and_name"
+            },
+            "fieldConfig": {
+              "defaults": {
+                "mappings": [
+                  { "type": "value", "options": { "0": { "text": "DOWN", "color": "red" }, "1": { "text": "UP", "color": "green" } } }
+                ],
+                "thresholds": {
+                  "mode": "absolute",
+                  "steps": [
+                    { "color": "red", "value": null },
+                    { "color": "green", "value": 1 }
+                  ]
+                },
+                "unit": "none"
+              },
+              "overrides": []
+            }
+          }
+        }
+      }
+    },
+    "panel-nginx-up": {
+      "kind": "Panel",
+      "spec": {
+        "id": 2,
+        "title": "Nginx Exporter",
+        "links": [],
+        "data": {
+          "kind": "QueryGroup",
+          "spec": {
+            "queries": [
+              {
+                "kind": "PanelQuery",
+                "spec": {
+                  "refId": "A",
+                  "hidden": false,
+                  "query": {
+                    "kind": "DataQuery",
+                    "group": "prometheus",
+                    "version": "v0",
+                    "datasource": { "name": "eg7ffwyrxze9sb" },
+                    "spec": { "expr": "up{job=\"nginx\"}", "instant": true }
+                  }
+                }
+              }
+            ],
+            "queryOptions": {},
+            "transformations": []
+          }
+        },
+        "vizConfig": {
+          "kind": "VizConfig",
+          "group": "stat",
+          "version": "13.0.0",
+          "spec": {
+            "options": {
+              "reduceOptions": { "calcs": ["lastNotNull"], "fields": "", "values": false },
+              "colorMode": "background",
+              "graphMode": "none",
+              "textMode": "value_and_name"
+            },
+            "fieldConfig": {
+              "defaults": {
+                "mappings": [
+                  { "type": "value", "options": { "0": { "text": "DOWN", "color": "red" }, "1": { "text": "UP", "color": "green" } } }
+                ],
+                "thresholds": {
+                  "mode": "absolute",
+                  "steps": [
+                    { "color": "red", "value": null },
+                    { "color": "green", "value": 1 }
+                  ]
+                },
+                "unit": "none"
+              },
+              "overrides": []
+            }
+          }
+        }
+      }
+    },
+    "panel-apache-up": {
+      "kind": "Panel",
+      "spec": {
+        "id": 3,
+        "title": "Apache Exporter",
+        "links": [],
+        "data": {
+          "kind": "QueryGroup",
+          "spec": {
+            "queries": [
+              {
+                "kind": "PanelQuery",
+                "spec": {
+                  "refId": "A",
+                  "hidden": false,
+                  "query": {
+                    "kind": "DataQuery",
+                    "group": "prometheus",
+                    "version": "v0",
+                    "datasource": { "name": "eg7ffwyrxze9sb" },
+                    "spec": { "expr": "up{job=\"apache\"}", "instant": true }
+                  }
+                }
+              }
+            ],
+            "queryOptions": {},
+            "transformations": []
+          }
+        },
+        "vizConfig": {
+          "kind": "VizConfig",
+          "group": "stat",
+          "version": "13.0.0",
+          "spec": {
+            "options": {
+              "reduceOptions": { "calcs": ["lastNotNull"], "fields": "", "values": false },
+              "colorMode": "background",
+              "graphMode": "none",
+              "textMode": "value_and_name"
+            },
+            "fieldConfig": {
+              "defaults": {
+                "mappings": [
+                  { "type": "value", "options": { "0": { "text": "DOWN", "color": "red" }, "1": { "text": "UP", "color": "green" } } }
+                ],
+                "thresholds": {
+                  "mode": "absolute",
+                  "steps": [
+                    { "color": "red", "value": null },
+                    { "color": "green", "value": 1 }
+                  ]
+                },
+                "unit": "none"
+              },
+              "overrides": []
+            }
+          }
+        }
+      }
+    },
+    "panel-cpu": {
+      "kind": "Panel",
+      "spec": {
+        "id": 5,
+        "title": "CPU Usage %",
+        "links": [],
+        "data": {
+          "kind": "QueryGroup",
+          "spec": {
+            "queries": [
+              {
+                "kind": "PanelQuery",
+                "spec": {
+                  "refId": "A",
+                  "hidden": false,
+                  "query": {
+                    "kind": "DataQuery",
+                    "group": "prometheus",
+                    "version": "v0",
+                    "datasource": { "name": "eg7ffwyrxze9sb" },
+                    "spec": {
+                      "expr": "100 - (avg by(instance) (rate(node_cpu_seconds_total{mode=\"idle\"}[5m])) * 100)",
+                      "legendFormat": "{{instance}}"
+                    }
+                  }
+                }
+              }
+            ],
+            "queryOptions": {},
+            "transformations": []
+          }
+        },
+        "vizConfig": {
+          "kind": "VizConfig",
+          "group": "timeseries",
+          "version": "13.0.0",
+          "spec": {
+            "options": {},
+            "fieldConfig": {
+              "defaults": {
+                "unit": "percent",
+                "min": 0,
+                "max": 100,
+                "custom": { "lineWidth": 2, "fillOpacity": 10 }
+              },
+              "overrides": []
+            }
+          }
+        }
+      }
+    },
+    "panel-memory": {
+      "kind": "Panel",
+      "spec": {
+        "id": 6,
+        "title": "Memory Usage %",
+        "links": [],
+        "data": {
+          "kind": "QueryGroup",
+          "spec": {
+            "queries": [
+              {
+                "kind": "PanelQuery",
+                "spec": {
+                  "refId": "A",
+                  "hidden": false,
+                  "query": {
+                    "kind": "DataQuery",
+                    "group": "prometheus",
+                    "version": "v0",
+                    "datasource": { "name": "eg7ffwyrxze9sb" },
+                    "spec": {
+                      "expr": "(1 - node_memory_MemAvailable_bytes / node_memory_MemTotal_bytes) * 100",
+                      "legendFormat": "{{instance}}"
+                    }
+                  }
+                }
+              }
+            ],
+            "queryOptions": {},
+            "transformations": []
+          }
+        },
+        "vizConfig": {
+          "kind": "VizConfig",
+          "group": "timeseries",
+          "version": "13.0.0",
+          "spec": {
+            "options": {},
+            "fieldConfig": {
+              "defaults": {
+                "unit": "percent",
+                "min": 0,
+                "max": 100,
+                "custom": { "lineWidth": 2, "fillOpacity": 10 }
+              },
+              "overrides": []
+            }
+          }
+        }
+      }
+    },
+    "panel-disk": {
+      "kind": "Panel",
+      "spec": {
+        "id": 7,
+        "title": "Disk Usage % (root)",
+        "links": [],
+        "data": {
+          "kind": "QueryGroup",
+          "spec": {
+            "queries": [
+              {
+                "kind": "PanelQuery",
+                "spec": {
+                  "refId": "A",
+                  "hidden": false,
+                  "query": {
+                    "kind": "DataQuery",
+                    "group": "prometheus",
+                    "version": "v0",
+                    "datasource": { "name": "eg7ffwyrxze9sb" },
+                    "spec": {
+                      "expr": "100 - (node_filesystem_avail_bytes{mountpoint=\"/\"} / node_filesystem_size_bytes{mountpoint=\"/\"} * 100)",
+                      "legendFormat": "{{instance}}"
+                    }
+                  }
+                }
+              }
+            ],
+            "queryOptions": {},
+            "transformations": []
+          }
+        },
+        "vizConfig": {
+          "kind": "VizConfig",
+          "group": "gauge",
+          "version": "13.0.0",
+          "spec": {
+            "options": {
+              "reduceOptions": { "calcs": ["lastNotNull"], "fields": "", "values": false },
+              "showThresholdLabels": false,
+              "showThresholdMarkers": true
+            },
+            "fieldConfig": {
+              "defaults": {
+                "unit": "percent",
+                "min": 0,
+                "max": 100,
+                "thresholds": {
+                  "mode": "absolute",
+                  "steps": [
+                    { "color": "green", "value": null },
+                    { "color": "yellow", "value": 70 },
+                    { "color": "red", "value": 90 }
+                  ]
+                }
+              },
+              "overrides": []
+            }
+          }
+        }
+      }
+    },
+    "panel-nginx-conn": {
+      "kind": "Panel",
+      "spec": {
+        "id": 8,
+        "title": "Nginx Active Connections",
+        "links": [],
+        "data": {
+          "kind": "QueryGroup",
+          "spec": {
+            "queries": [
+              {
+                "kind": "PanelQuery",
+                "spec": {
+                  "refId": "A",
+                  "hidden": false,
+                  "query": {
+                    "kind": "DataQuery",
+                    "group": "prometheus",
+                    "version": "v0",
+                    "datasource": { "name": "eg7ffwyrxze9sb" },
+                    "spec": { "expr": "nginx_connections_active", "instant": true }
+                  }
+                }
+              }
+            ],
+            "queryOptions": {},
+            "transformations": []
+          }
+        },
+        "vizConfig": {
+          "kind": "VizConfig",
+          "group": "stat",
+          "version": "13.0.0",
+          "spec": {
+            "options": {
+              "reduceOptions": { "calcs": ["lastNotNull"], "fields": "", "values": false },
+              "colorMode": "value",
+              "graphMode": "area",
+              "textMode": "value_and_name"
+            },
+            "fieldConfig": {
+              "defaults": { "unit": "none", "decimals": 0 },
+              "overrides": []
+            }
+          }
+        }
+      }
+    },
+    "panel-nginx-req": {
+      "kind": "Panel",
+      "spec": {
+        "id": 9,
+        "title": "Nginx Request Rate (req/s)",
+        "links": [],
+        "data": {
+          "kind": "QueryGroup",
+          "spec": {
+            "queries": [
+              {
+                "kind": "PanelQuery",
+                "spec": {
+                  "refId": "A",
+                  "hidden": false,
+                  "query": {
+                    "kind": "DataQuery",
+                    "group": "prometheus",
+                    "version": "v0",
+                    "datasource": { "name": "eg7ffwyrxze9sb" },
+                    "spec": {
+                      "expr": "sum(rate(nginx_http_requests_total[5m])) or vector(0)",
+                      "legendFormat": "requests/s"
+                    }
+                  }
+                }
+              }
+            ],
+            "queryOptions": {},
+            "transformations": []
+          }
+        },
+        "vizConfig": {
+          "kind": "VizConfig",
+          "group": "timeseries",
+          "version": "13.0.0",
+          "spec": {
+            "options": {},
+            "fieldConfig": {
+              "defaults": {
+                "unit": "reqps",
+                "custom": { "lineWidth": 2, "fillOpacity": 10 }
+              },
+              "overrides": []
+            }
+          }
+        }
+      }
+    },
+    "panel-apache-rate": {
+      "kind": "Panel",
+      "spec": {
+        "id": 11,
+        "title": "Apache Access Rate",
+        "links": [],
+        "data": {
+          "kind": "QueryGroup",
+          "spec": {
+            "queries": [
+              {
+                "kind": "PanelQuery",
+                "spec": {
+                  "refId": "A",
+                  "hidden": false,
+                  "query": {
+                    "kind": "DataQuery",
+                    "group": "prometheus",
+                    "version": "v0",
+                    "datasource": { "name": "eg7ffwyrxze9sb" },
+                    "spec": {
+                      "expr": "rate(apache_accesses_total[5m]) or vector(0)",
+                      "legendFormat": "accesses/s"
+                    }
+                  }
+                }
+              }
+            ],
+            "queryOptions": {},
+            "transformations": []
+          }
+        },
+        "vizConfig": {
+          "kind": "VizConfig",
+          "group": "timeseries",
+          "version": "13.0.0",
+          "spec": {
+            "options": {},
+            "fieldConfig": {
+              "defaults": {
+                "unit": "ops",
+                "custom": { "lineWidth": 2, "fillOpacity": 10 }
+              },
+              "overrides": []
+            }
+          }
+        }
+      }
+    }
+    },
+    "layout": {
+    "kind": "GridLayout",
+    "spec": {
+      "items": [
+        { "kind": "GridLayoutItem", "spec": { "x": 0, "y": 0, "width": 6, "height": 5, "element": { "kind": "ElementReference", "name": "panel-node-up" } } },
+        { "kind": "GridLayoutItem", "spec": { "x": 6, "y": 0, "width": 6, "height": 5, "element": { "kind": "ElementReference", "name": "panel-nginx-up" } } },
+        { "kind": "GridLayoutItem", "spec": { "x": 12, "y": 0, "width": 6, "height": 5, "element": { "kind": "ElementReference", "name": "panel-apache-up" } } },
+        { "kind": "GridLayoutItem", "spec": { "x": 0, "y": 5, "width": 8, "height": 8, "element": { "kind": "ElementReference", "name": "panel-cpu" } } },
+        { "kind": "GridLayoutItem", "spec": { "x": 8, "y": 5, "width": 8, "height": 8, "element": { "kind": "ElementReference", "name": "panel-memory" } } },
+        { "kind": "GridLayoutItem", "spec": { "x": 16, "y": 5, "width": 8, "height": 8, "element": { "kind": "ElementReference", "name": "panel-disk" } } },
+        { "kind": "GridLayoutItem", "spec": { "x": 0, "y": 13, "width": 6, "height": 6, "element": { "kind": "ElementReference", "name": "panel-nginx-conn" } } },
+        { "kind": "GridLayoutItem", "spec": { "x": 6, "y": 13, "width": 9, "height": 6, "element": { "kind": "ElementReference", "name": "panel-nginx-req" } } },
+        { "kind": "GridLayoutItem", "spec": { "x": 15, "y": 13, "width": 9, "height": 6, "element": { "kind": "ElementReference", "name": "panel-apache-rate" } } }
+      ]
+    }
+  },
+    "links": [],
+    "liveNow": false,
+    "preferences": {
+      "layout": {
+        "kind": "AutoGridLayout",
+        "spec": {
+          "columnWidthMode": "standard",
+          "items": [],
+          "maxColumnCount": 3,
+          "rowHeightMode": "standard"
+        }
+      }
+    },
+    "preload": false,
+    "tags": [],
+    "timeSettings": {
+      "autoRefresh": "",
+      "autoRefreshIntervals": [
+        "5s",
+        "10s",
+        "30s",
+        "1m",
+        "5m",
+        "15m",
+        "30m",
+        "1h",
+        "2h",
+        "1d"
+      ],
+      "fiscalYearStartMonth": 0,
+      "from": "now-6h",
+      "hideTimepicker": false,
+      "timezone": "browser",
+      "to": "now"
+    },
+    "title": "New dashboard",
+    "variables": []
+  }
+}
