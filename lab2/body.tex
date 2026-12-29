@@ -11,6 +11,8 @@
 
 \ssection{Задание 1. Изучение структуры файловой системы}
 
+Текущая директория -- /home/elanskaya/Documents/lab2.
+
 \begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-15 13-39-51.png"}
@@ -18,13 +20,34 @@
 \end{figure}
 \FloatBarrier
 
+Каталоги /bin, /sbin, /lib, /lib64 являются символическими ссылками на соответствующие подкаталоги /usr. 
+Каталог /proc -- виртуальная файловая система, /dev содержит файлы устройств, /etc -- конфигурационные файлы, /home -- домашние каталоги пользователей, /var -- изменяемые данные, /tmp -- временные файлы.
+
+\begin{figure}[!htbp]
+	\centering
+	%\includegraphics[width=0.6\linewidth]{""}
+	\caption{Определение PID текущего shell и работа с его каталогом}
+\end{figure}
+\FloatBarrier
+
 \ssection{Задание 2. Работа с файлами и каталогами}
 
-\clearpage
 \begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-15 13-49-49.png"}
+	\caption{Создание структуры каталогов (начало)}
+\end{figure}
+\FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
 	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-15 14-10-14.png"}
+	\caption{Создание структуры каталогов (продолжение)}
+\end{figure}
+\FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
 	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-15 13-50-30.png"}
 	\caption{Создание структуры каталогов и файлов}
 \end{figure}
@@ -32,7 +55,6 @@
 
 \begin{figure}[!htbp]
 	\centering
-	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-15 13-50-30.png"}
 	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-15 13-51-36.png"}
 	\caption{Контроль создания}
 \end{figure}
@@ -58,13 +80,17 @@
 
 \ssection{Дополнительное задание 3. Сравнение содержимого системных каталогов}
 
-\clearpage
-
 \begin{figure}[!htbp]
 	\centering
 	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-15 13-53-08.png"}
+	\caption{Вывод содержимого (часть 1)}
+\end{figure}
+\FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
 	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-15 13-54-00.png"}
-	\caption{Вывод содержимого}
+	\caption{Вывод содержимого (часть 2)}
 \end{figure}
 \FloatBarrier
 
