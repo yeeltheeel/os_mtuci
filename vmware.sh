@@ -7,6 +7,8 @@ sudo subl /etc/fstab # sudo nano /etc/fstab
 # .host:/ /mnt/hgfs fuse.vmhgfs-fuse auto,allow_other 0 0
 # ctrl+o, enter, ctrl+x
 
+systemctl daemon-reload
+
 sudo mount -a
 ls -la /mnt/hgfs
 

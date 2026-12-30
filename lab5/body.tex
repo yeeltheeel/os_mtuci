@@ -13,64 +13,112 @@
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	%\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 13-25-54.png"}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 13-24-32.png"}
 	\caption{Вызов strace для команды whoami}
 \end{figure}
 \FloatBarrier
 
-%\lstinputlisting[style=cstyle, caption={}]{}
-
+\clearpage
 \begin{table}[!htbp]
 	\small
 	\caption{Результаты анализа}
 	\label{tab}
-	\begin{tabularx}{\textwidth}{|c|X|X|X|X|X|}
+	\begin{tabularx}{\textwidth}{|c|p{2.8cm}|p{3.5cm}|X|X|p{2.7cm}|}
 		\hline
 		\textbf{№} & \textbf{Системный вызов} & \textbf{Описание вызова} & \textbf{Входные параметры} & \textbf{Время выполнения, мкс} & \textbf{Возвращаемое значение} \\\hline
-		1 &  &  &  &  &  \\\hline
-		2 &  &  &  &  &  \\\hline
-		3 &  &  &  &  &  \\\hline
-		4 &  &  &  &  &  \\\hline
-		5 &  &  &  &  &  \\\hline
+		1 & mmap & Отображает файл или устройство в память, создавая новое отображение в виртуальном адресном пространстве вызывающего процесса & addr, length, prot, flags, fd, offset & 0.3 & Успех -- начальный адрес отображения; ошибка -- MAP\_FAILED \\\hline
+		2 & read & Читает данные из файлового дескриптора в буфер & fd, buf, count & 0.135 & Успех -- число прочитанных байт (0 == конец файла); ошибка -- -1 \\\hline
+		3 & close & Закрывает файловый дескриптор, после чего он больше не ссылается на файл и может быть переиспользован & fd & 0.066 & Успех -- 0; ошибка -- -1 \\\hline
+		4 & fcntl & Выполняет различные операции над файловым дескриптором & fd, op [, arg] & 0.011 & Успех зависит от операции; ошибка -- -1 \\\hline
+		5 & sched\_getaffinity & Получает маску привязки к процессорам (CPU affinity) потока/процесса -- множество CPU, на которых он может выполняться & pid, cpusetsize, mask & 0.039 & Успех -- 0; ошибка -- -1 \\\hline
 	\end{tabularx}
 \end{table}
+\FloatBarrier
+
+%\clearpage
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 14-37-45.png"}
+	\caption{Вызов strace для процесса с PID=10322}
+\end{figure}
+\FloatBarrier
 
 \ssection{Задание 2. Сборка и загрузка модуля в ядро Linux}
 
-\lstinputlisting[style=cstyle, caption={Файл модуля}]{hello.c}
+\lstinputlisting[style=cstyle, caption={Файл модуля}]{mhello.c}
 
 \lstinputlisting[style=makefile, caption={Makefile}]{Makefile}
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
-	\caption{Установка модуля и результаты dmesg и lsmod}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 13-39-48.png"}
+	\caption{Сборка модуля}
 \end{figure}
 \FloatBarrier
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
-	\caption{Выгрузка модуля}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 13-40-23.png"}
+	\caption{Установка модуля и результаты lsmod}
 \end{figure}
 \FloatBarrier
 
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 13-41-32.png"}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 13-46-45.png"}
+	\caption{Результаты dmesg (после установки)}
+\end{figure}
+\FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 13-47-26.png"}
+	\caption{Выгрузка модуля и результаты lsmod}
+\end{figure}
+\FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 13-41-32.png"}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 13-44-32.png"}
+	\caption{Результаты dmesg (после выгрузки)}
+\end{figure}
+\FloatBarrier
+
+\clearpage
+
 \ssection{Дополнительное задание}
 
+\lstinputlisting[style=cstyle, caption={Код программы}]{extra.c}
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 13-57-27.png"}
+	\caption{Вызов strace для собственной программы}
+\end{figure}
+\FloatBarrier
+
+\clearpage
 \begin{table}[!htbp]
 	\small
 	\caption{Результаты анализа}
-	\label{tab}
-	\begin{tabularx}{\textwidth}{|c|X|X|X|X|X|}
+	\label{tab1}
+	\begin{tabularx}{\textwidth}{|c|p{2.8cm}|p{3.5cm}|X|X|p{2.7cm}|}
 		\hline
 		\textbf{№} & \textbf{Системный вызов} & \textbf{Описание вызова} & \textbf{Входные параметры} & \textbf{Время выполнения, мкс} & \textbf{Возвращаемое значение} \\\hline
-		1 &  &  &  &  &  \\\hline
-		2 &  &  &  &  &  \\\hline
-		3 &  &  &  &  &  \\\hline
-		4 &  &  &  &  &  \\\hline
-		5 &  &  &  &  &  \\\hline
+		1 & clock\_nanosleep & Приостанавливает выполнение вызывающего потока на заданный интервал с наносекундной точностью & clockid, flags, request, remain & 0.494 & Успех -- 0; ошибка или прерывание сигналом -- положительное число \\\hline
+		2 & write & Записывает данные из буфера в файл, указанный файловым дескриптором & fd, buf, count & 0.199 & Успех -- число записанных байт; ошибка -- -1 \\\hline
+		3 & mmap  & Отображает файл или устройство в память, создавая новое отображение в виртуальном адресном пространстве вызывающего процесса & addr, length, prot, flags, fd, offset & 0.189 &  Успех -- начальный адрес отображения; ошибка -- MAP\_FAILED \\\hline
+		4 & close  & Закрывает файловый дескриптор, после чего он больше не ссылается на файл и может быть переиспользован & fd & 0.017 &  Успех -- 0; ошибка -- -1 \\\hline
+		5 & getpid & Возвращает идентификатор (PID) вызывающего процесса & void & 0.016 & Всегда успешно -- PID вызывающего процесса \\\hline
 	\end{tabularx}
 \end{table}
+
+% какой процент от времени выполнения всей программы составляет время выполнения системных вызовов
+Время выполнения системных вызовов составляет 0.001183c от общего времени работы программы 60.005с, то есть 0.002\% от времени выполнения всей программы.
+% time ./extra
 
 \ssr{Вывод}
 
@@ -85,23 +133,27 @@
 
 \begin{enumerate}
 	\item \textit{Дайте определение ядру ОС.}\newline 
-	
+	Программа, которая управляет аппаратными ресурсами компьютера, распределяет их между процессами и обеспечивает взаимодействие программ с оборудованием.
 	\item \textit{В чем разница между монолитной и микроядерной архитектурой ОС?}\newline 
-	
+	Монолитное ядро содержит все службы (драйверы, файловые системы, сеть) в одном адресном пространстве.
+	Микроядро оставляет в ядре только базовые функции (управление памятью, планирование, IPC), а остальные службы выносит в пользовательское пространство.
 	\item \textit{Что такое системные вызовы? Приведите пример системного вызова, исполняющего программу, путь до которой принимает в качестве аргумента.}\newline 
-	
+	Интерфейс между приложением и ядром Linux для запроса ресурсов или служб. 
+	Пример: вызов execve исполняет программу, путь к которой передан в аргументе path.
 	\item \textit{В чем разница между работой программы в пользовательском и привилегированном режиме? В каком пространстве работают пользовательские программы? В каком – ядро ОС семейства Linux?}\newline 
-	
+	В пользовательском режиме доступна лишь часть инструкций и ограниченный доступ к памяти; в привилегированном режиме (режим ядра) доступны все инструкции и все ресурсы. 
+	Пользовательские программы работают в пользовательском пространстве, ядро Linux -- в пространстве ядра.
 	\item \textit{Что выводит команда strace –T du -V?}\newline 
-	
+	Системные вызовы, выполняемые утилитой du при выводе версии, и для каждого вызова покажет время, затраченное на его выполнение (опция -T).
 	\item \textit{Что выведет в терминал команда strace clear? Поясните результат}\newline 
-	
+	Системные вызовы, которые выполняет утилита clear. 
+	В результате clear не очищает терминал напрямую через какой-то специальный вызов, а записывает в стандартный вывод управляющие последовательности с помощью write, которые терминал интерпретирует как очистку экрана.
 	\item \textit{Как с помощью strace можно отследить, с какими файлами работает процесс?}\newline 
-	
+	strace -e trace=\%file <command>
 	\item \textit{Как можно вывести список модулей ядра?}\newline 
-	
+	lsmod
 	\item \textit{В чем опасность использования команды insmod?}\newline 
-	
+	Она загружает модуль напрямую, без проверки зависимостей; если модуль зависит от других модулей или несовместим с ядром, это может привести к сбою ядра или панике системы.
 	\item \textit{Что содержится в директории /etc/modules?}\newline 
-	
+	Список имен модулей ядра, которые должны автоматически загружаться при старте системы.
 \end{enumerate}
