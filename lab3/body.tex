@@ -12,26 +12,104 @@
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
-	\caption{Содержимое файлов /etc/passwd, /etc/shadow, /etc/group}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 19-04-39.png"}
+	\caption{Содержимое файла /etc/passwd}
 \end{figure}
 \FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 19-04-49.png"}
+	\caption{Содержимое файла /etc/shadow}
+\end{figure}
+\FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 19-05-05.png"}
+	\caption{Содержимое файла /etc/group}
+\end{figure}
+\FloatBarrier
+
+Файл /etc/passwd содержит список учетных записей. Если в поле пароля присутствует x, значит реальный хеш лежит в /etc/shadow.
+
+Файл /etc/shadow хранит хеши паролей, доступен только root. Формат: имя:хеш:дата\_смены:min:max:warn:inactive:expire.
+
+Файл /etc/group содержит группы и их участников. Формат: \newline имя:пароль:GID:список.
+
+По результатам вывода видно, что в системе есть только один пользователь (elanskaya -- UID 1000, GID 1000). Учетная запись состоит в группах adm, cdrom, sudo, dip, plugdev, users, lpadmin и lxd. Пароль от этой учетной записи последний раз менялся 30 декабря 2026 года.
 
 \ssection{Задание 2. Создание пользователей и работа с терминалами}
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
-	\caption{Создание пользователей и проверка прав}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 19-31-16.png"}
+	\caption{Создание пользователей}
 \end{figure}
 \FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 19-31-34.png"}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 19-32-09.png"}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 19-31-53.png"}
+	\caption{Проверка прав}
+\end{figure}
+\FloatBarrier
+
+Пользователь elanskaya1 не может войти в /root, потому что он по умолчанию имеет права drwx------ (700), и только владелец root имеет право на выполнение (x, execute), а для входа в этот каталог необходимо иметь право на выполнение для этого каталога.
+
+\begin{figure}[!htbp]
+	\centering
+	%\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 19-33-21.png"}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 19-33-39.png"}
+	\caption{Разбор списка основных каталогов}
+\end{figure}
+\FloatBarrier
+
+Для пользователя elanskaya1 недоступны для входа только /root и /lost+found (не хватает права x). 
+В остальные каталоги войти можно, но запись разрешена только в /tmp (и в свой домашний каталог /home/elanskaya1, который в листинге не показан).
 
 \ssection{Задание 3. Установка прав на каталоги и файлы}
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 19-42-01.png"}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 19-41-37.png"}
 	\caption{Создание каталогов}
+\end{figure}
+\FloatBarrier
+
+% какие из этих прав лишены смысла и почему
+Права лишены смысла у:
+\begin{itemize}
+	\item qu2 (404 = r--r--r--) -- нет права на выполнение ни у кого, включая владельца. В каталог нельзя войти (cd), нельзя создать/удалить файл;
+	\item qu3 (1333 = -wx-wx-wt) -- нет права на чтение ни у кого: нельзя посмотреть список файлов (ls), но можно войти (x) и создавать файлы (w), sticky bit (t) ограничивает удаление чужих файлов;	 % комбинация рабочая (каталог-почтовый ящик)
+	% \item qu4 (505 = r-x---r-x) — read-only каталог для владельца
+	% \item qu1 (777) — все могут все
+\end{itemize}
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 19-45-25.png"}
+	\caption{Создание файлов в каталогах}
+\end{figure}
+\FloatBarrier
+
+% какие права будут присваиваться новым файлам и каталогам
+Команда umask 022 означает, что из полных прав вычитаются 022 (запрет записи для группы и остальных):
+\begin{itemize}
+	\item у нового файла -- 666 - 022 = 644 (-rw-r--r--);
+	\item у нового каталога -- 777 - 022 = 755 (drwxr-xr-x).
+\end{itemize}
+
+% В каких каталогах создание файлов не удалось? Почему?
+В каталогах qu2 и qu4 создание файлов не удалось, так как в qu2 нет права на выполнение даже у владельца, а в qu4 у владельца нет права на запись.
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 19-46-17.png"}
+	\caption{Создание файлов в каталогах (с изменением прав на 755)}
 \end{figure}
 \FloatBarrier
 
@@ -39,37 +117,105 @@
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 19-50-21.png"}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-30 19-50-47.png"}
 	\caption{Установка запрета на редактирование}
 \end{figure}
 \FloatBarrier
+
+Добавить finish в конец feb не удалось, так как флаг immutable запрещает любые изменения файла даже владельцу и даже при наличии прав rw.
+Добавить finish в конец mar удалось, так как флаг append-only разрешает только добавление данных в конец файла, но запрещает перезапись и удаление.
 
 \ssection{Дополнительное задание 1. SGID (Set Group ID) для каталогов}
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 12-34-36.png"}
 	\caption{Создание home/shared\_dir}
 \end{figure}
 \FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 12-34-55.png"}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 12-35-00.png"}
+	\caption{Создание файлов пользователями и проверка группы}
+\end{figure}
+\FloatBarrier
+
+% чему оба файла имеют одну группу-владельца
+Группа-владелец одна, потому что SGID-бит на /home/shared\_dir заставляет новые файлы наследовать группу каталога, а не основную группу создателя. 
+% Поэтому оба файла доступны на чтение/запись всем участникам группы.
 
 \ssection{Дополнительное задание 2. Sticky Bit}
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 12-42-08.png"}
 	\caption{Установка sticky bit на /home/temp1}
 \end{figure}
 \FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 12-45-30.png"}
+	\caption{Попытка удаления чужого файла}
+\end{figure}
+\FloatBarrier
+
+% Объясните результат
+Sticky bit на каталоге разрешает удалять или переименовывать файл только его владельцу, владельцу каталога или root. 
+Несмотря на то что у пользователя elanskaya2 есть право на запись на каталог, чужой файл он удалить не может -- ядро проверяет владельца файла. 
+% Свой файл elanskaya2 удалить сможет.
 
 \ssection{Дополнительное задание 3. Файлы в системе с SUID/SGID}
 
 \begin{figure}[!htbp]
 	\centering
-	%\includegraphics[width=0.6\linewidth]{""}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 12-47-47.png"}
+	\caption{Вывод всех файлов с SUID/SGID}
+\end{figure}
+\FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 12-56-50.png"}
 	\caption{Файл /usr/bin/passwd}
 \end{figure}
 \FloatBarrier
+
+% зачем нужны эти биты
+Бит SUID (s в поле владельца) означает, что при запуске программа выполняется с правами владельца файла (root), а не запустившего пользователя. 
+passwd нужен, чтобы обычный пользователь мог изменить свой пароль, а для записи в /etc/shadow нужны права root. 
+SUID дает ровно эти права только на время выполнения программы.
+
+% Почему SUID-бит на /bin/bash — это угроза безопасности?
+SUID-бит на /bin/bash -- угроза, так как в этой ситуации любой пользователь, запустив bash, получает оболочку с правами root -- что является критической уязвимостью.
+
+% Как администратор может найти и обезвредить опасные SUID-файлы
+Алгоритм того, как найти и обезвредить опасные SUID-файлы, представлен в листинге~\ref{alg}.
+\begin{lstlisting}[
+	label={alg},
+	caption={Алгоритм поиска и обезвреживания},
+	basicstyle=\ttfamily\footnotesize,
+	keywordstyle=\color{black},
+	stringstyle=\color{red},
+	commentstyle=\color{gray},
+	numbers=left,
+	numberstyle=\tiny,
+	stepnumber=1,
+	numbersep=5pt,
+	frame=single,
+	tabsize=4,
+	captionpos=b,
+	breaklines=true,
+	breakatwhitespace=true
+	]
+find / -type f -perm /6000 2>/dev/null                   # find all
+find / -type f -perm /6000 -exec ls -l {} \; 2>/dev/null # check owner and rights
+sudo chmod u-s /path/to/file                             # SUID off
+sudo chmod g-s /path/to/file                             # SGID off
+\end{lstlisting}
 
 \ssr{Вывод}
 

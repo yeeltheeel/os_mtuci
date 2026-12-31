@@ -1,4 +1,4 @@
-\chap{Введение}
+\ssr{Введение}
 
 Цели данной практической работы:
 \begin{enumerate}
@@ -8,90 +8,207 @@
 	\item получение опыта создания собственного .deb-пакета, настройки локального репозитория и установки пакетов из него.
 \end{enumerate}
 
-\chap{Выполнение}
+\ssr{Выполнение}
 
-\sect{Задание 1. Идентификация типов пакетов}
+\ssection{Задание 1. Идентификация типов пакетов}
 
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 13-13-13.png"}
+	\caption{Исследование пакетов}
+\end{figure}
+\FloatBarrier
+
+\clearpage
 \begin{table}[!htbp]
 	\caption{Типы пакетов}
 	\begin{tabularx}{\linewidth}{|X|X|X|X|X|}
 		\hline
-		\textbf{Пакет} & \textbf{Тип} & \textbf{Размер} & \textbf{Зависимости} & С\textbf{одержит файлы} \\\hline
-		nano           &  &  &  &  \\\hline
-		ubuntu-minimal &  &  &  &  \\\hline
-		firefox        &  &  &  &  \\\hline
-		core22         &  &  &  &  \\\hline
-		chromium       &  &  &  &  \\\hline
+		\textbf{Пакет} & \textbf{Тип} & \textbf{Размер} & \textbf{Зависимости} & \textbf{Содержит файлы} \\\hline
+		nano           & Обычный     & 893 kB & libc6, libncursesw6, libtinfo6 & Да \\\hline
+		ubuntu-minimal & Метапакет   & 14.3 kB & adduser, apt, bsdutils, chrony | time-daemon, console-setup, debconf, debconf-i18n, dhcpcd-base, e2fsprogs, eject, init, iproute2, iputils-... & Только документация \\\hline
+		firefox        & Переходный  & 116 kB & debconf, snapd & Только служебные файлы документации \\\hline
+		core22         & Snap-пакет  & Нет & Нет & Нет \\\hline
+		chromium       & Виртуальный & Нет & Нет & Только документация \\\hline
 	\end{tabularx}
 \end{table}
+\FloatBarrier
 
 Вопросы по заданию:
 \begin{enumerate}
-	\item \textit{Какие типы пакетов вы обнаружили? Перечислите их.}
-
-	\item \textit{Чем отличается вывод apt show для обычного пакета и метапакета?}
-
-	\item \textit{Почему для firefox команда dpkg -L показывает мало файлов, но браузер работает?}
-
-	\item \textit{Что такое виртуальный пакет? Приведите пример из задания.}
-
-	\item \textit{Как определить, что пакет является snap-пакетом, используя данные команды?}
-
+	\item \textit{Какие типы пакетов вы обнаружили? Перечислите их.}\newline
+	Обычный .deb, метапакет, переходный на snap, snap-пакет и виртуальный.
+	\item \textit{Чем отличается вывод apt show для обычного пакета и метапакета?}\newline
+	У обычного выводит больший размер и короткий список зависимотей, у метапакета -- наоборот. 
+	\item \textit{Почему для firefox команда dpkg -L показывает мало файлов, но браузер работает?}\newline
+	Потому что firefox переходный пакет: в нем только обертка /usr/bin/firefox, документация и иконки. 
+	Реальный браузер устанавливается как snap, то есть сполняемый бинарник находится в snap-окружении, поэтому dpkg -L его не показывает, но браузер работает.
+	\item \textit{Что такое виртуальный пакет? Приведите пример из задания.}\newline
+	Это имя, не соответствующее реальному .deb, а предоставляемое другими пакетами через поле Provides.
+	Пример: chromium -- он чисто виртуальный (ни apt, ни snap его не предоставляют).
+	\item \textit{Как определить, что пакет является snap-пакетом, используя данные команды?}\newline
+	apt show завершается Unable to locate package / No packages found; 
+	dpkg -L ничего не возвращает; 
+	snap list <package> содержит запись с версией, ревизией и каналом.
 \end{enumerate}
 
-\sect{Задание 2. Анализ метапакетов в системе}
+\ssection{Задание 2. Анализ метапакетов в системе}
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 13-30-10.png"}
+	\caption{Поиск метапакетов}
+\end{figure}
+\FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 13-32-29.png"}
+	\caption{Анализ метапакета ubuntu-standard}
+\end{figure}
+\FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 13-35-32.png"}
+	\caption{Анализ метапакета ubuntu-standard (продолжение)}
+\end{figure}
+\FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 13-38-45.png"}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 13-39-01.png"}
+	\caption{Работа с рекомендованным пакетом}
+\end{figure}
+\FloatBarrier
 
 Вопросы по заданию:
 \begin{enumerate}
-	\item \textit{Какие метапакеты вы обнаружили в системе?}
-
-	\item \textit{Какие три типа зависимостей (Depends/Recommends/Suggests) присутствуют у ubuntu-standard? Приведите по одному примеру каждого типа.}
-
-	\item \textit{Сколько файлов содержит метапакет ubuntu-standard? Почему их так мало?}
-
-	\item \textit{Был ли `ubuntu-standard` уже установлен в системе? Если да, что это говорит о вашей системе?}
-
-	\item \textit{Какой пакет вы установили дополнительно? Какие у него были зависимости?}
-
-	\item \textit{Что произошло при удалении дополнительного пакета? Удалились ли его зависимости?}
-
-	\item \textit{Какие практические преимущества дает использование метапакетов при развертывании одинаковых систем на нескольких компьютерах?}
-
+	\item \textit{Какие метапакеты вы обнаружили в системе?}\newline
+	init, ubuntu-desktop-minimal, ubuntu-kernel-accessories, ubuntu-minimal, ubuntu-restricted-addons, ubuntu-standard, ubuntu-wallpapers.
+	\item \textit{Какие три типа зависимостей (Depends/Recommends/Suggests) присутствуют у ubuntu-standard? Приведите по одному примеру каждого типа.}\newline
+	Depends присутствует, 28 пакетов: cron.
+	Recommends присутствует, 23 пакета: apparmor.
+	Suggests отсутствует.
+	\item \textit{Сколько файлов содержит метапакет ubuntu-standard? Почему их так мало?}\newline
+	2 файла: /usr/share/doc/ubuntu-standard/changelog.gz и /usr/share/doc/ubuntu-standard/copyright. 
+	Мало потому, что метапакет не несет собственных программ -- он только группирует зависимости.
+	\item \textit{Был ли `ubuntu-standard` уже установлен в системе? Если да, что это говорит о вашей системе?}\newline
+	Да, так как dpkg -l показывает статус ii.
+	Это говорит о том, что система -- стандартная установка Ubuntu с набором <<comfortable command-line Unix-like environment>>.
+	\item \textit{Какой пакет вы установили дополнительно? Какие у него были зависимости?}\newline
+	Был выбран apparmor (из Recommends у ubuntu-standard). 
+	Он уже был установлен (already the newest version 5.0.2-0ubuntu1~26.04.1), команда лишь пометила его как manually installed. 
+	Его зависимости (apt-cache depends apparmor): debconf, libapparmor1, libc6, libgcc-s1, libstdc++6, libzstd1; Breaks: apparmor-profiles-extra, fcitx-data, snapd; Suggests: apparmor-profiles-extra, apparmor-utils.
+	\item \textit{Что произошло при удалении дополнительного пакета? Удалились ли его зависимости?}\newline
+	sudo apt remove apparmor удалил три пакета: apparmor, firefox, snapd. 
+	Зависимости apparmor (libapparmor1, libc6 и др.) не удалились -- они нужны другим пакетам системы. 
+	Каскадно ушли firefox и snapd, так как firefox имеет Pre-Depends: snapd, а apparmor -- Breaks: snapd. 
+	apt autoremove --dry-run показал Removing: 0 -- осиротевших зависимостей нет.
+	\item \textit{Какие практические преимущества дает использование метапакетов при развертывании одинаковых систем на нескольких компьютерах?}\newline
+	Одна команда устанавливает согласованный набор из обязательных и рекомендуемых пакетов на все машины; состав фиксируется в метапакете и централизованно обновляется. 
+	Это упрощает автоматизацию, гарантирует одинаковый набор ПО, снижает расхождения между системами и упрощает обновления.
 \end{enumerate}
 
-\sect{Задание 3. Создание простейшего .deb пакета}
+\ssection{Задание 3. Создание простейшего .deb пакета}
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 14-17-43.png"}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 14-18-07.png"}
+	\caption{Создание .deb пакета}
+\end{figure}
+\FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 14-18-59.png"}
+	\caption{Сборка и установка .deb пакета}
+\end{figure}
+\FloatBarrier
 
 Вопросы по заданию:
 \begin{enumerate}
-	\item \textit{Какие файлы обязательно должны быть в .deb пакете?}
-
-	\item \textit{Почему важно указывать архитектуру (Architecture) в control-файле?}
-
-	\item \textit{Как удалить созданный пакет из системы?}
-
+	\item \textit{Какие файлы обязательно должны быть в .deb пакете?}\newline
+	Три компонента архива ar: debian-binary (версия формата, обычно 2.0), control.tar.* (с файлом control внутри -- имя, версия, архитектура, maintainer, description) и data.tar.* (файлы пакета). Файл control -- минимально необходимый элемент метаданных.
+	\item \textit{Почему важно указывать архитектуру (Architecture) в control-файле?}\newline
+	Потому что пакет с бинарниками, собранными под одну архитектуру, не должен устанавливаться на другую. 
+	% Поле Architecture: all означает, что пакет архитектурно-независим. 
+	Без корректной архитектуры dpkg/APT могут установить несовместимый пакет или отказаться от установки.
+	\item \textit{Как удалить созданный пакет из системы?}\newline
+	apt remove или apt purge.
 \end{enumerate}
 
-\sect{Задание 4. Настройка локального репозитория}
+\ssection{Задание 4. Настройка локального репозитория}
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 14-22-14.png"}
+	\caption{Создание локального репозитория}
+\end{figure}
+\FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 14-23-07.png"}
+	\caption{Установка пакета из локального репозитория}
+\end{figure}
+\FloatBarrier
 
 Вопросы по заданию:
 \begin{enumerate}
-	\item \textit{Для чего нужна утилита dpkg-scanpackages и что она создаёт?}
-
-	\item \textit{Что представляет собой файл Packages.gz и какую роль он играет в работе APT?}
-
-	\item \textit{Почему в строке репозитория необходимо указывать параметр [trusted=yes]? Что произойдёт без него?}
-
-	\item \textit{Как проверить, что локальный репозиторий успешно добавлен и пакет в нём доступен для установки?}
-
-	\item \textit{Какие преимущества даёт использование локального репозитория по сравнению с установкой пакета напрямую через dpkg -i?}
-
-	\item \textit{В каких ситуациях системному администратору может потребоваться создавать локальный репозиторий?}
-
-	\item \textit{Как удалить локальный репозиторий из системы, чтобы он больше не использовался?}
-
+	\item \textit{Для чего нужна утилита dpkg-scanpackages и что она создаёт?}\newline
+	Она сканирует каталог с .deb-файлами и формирует индексный файл Packages -- текстовое описание всех пакетов репозитория: имя, версия, архитектура, зависимости, контрольные суммы, путь к файлу. 
+	Этот индекс APT читает при apt update.
+	\item \textit{Что представляет собой файл Packages.gz и какую роль он играет в работе APT?}\newline
+	Это gzip-сжатый индекс репозитория со stanza-описаниями всех пакетов. 
+	APT загружает его при apt update, кеширует в /var/lib/apt/lists/ и использует для поиска пакетов, разрешения зависимостей и определения версий. 
+	\item \textit{Почему в строке репозитория необходимо указывать параметр [trusted=yes]? Что произойдёт без него?}\newline
+	Если локальный репозиторий не подписан GPG-ключом, без [trusted=yes] APT откажется работать с ним, выдавая ошибку, и установка из него будет невозможна.
+	 [trusted=yes] отключает проверку подписи для данного источника.
+	\item \textit{Как проверить, что локальный репозиторий успешно добавлен и пакет в нём доступен для установки?}\newline
+	\texttt{
+	sudo apt update \newline
+	apt policy <package> \newline
+	apt-cache search <package>
+	}
+	\item \textit{Какие преимущества даёт использование локального репозитория по сравнению с установкой пакета напрямую через dpkg -i?}\newline
+	Автоматическое разрешение зависимостей (APT подтянет недостающие пакеты из других репозиториев), eдиный механизм обновления (apt upgrade) и отслеживание версий, dозможность раздавать пакеты нескольким машинам по сети (HTTP/FTP) и централизованно управлять версиями.
+	\item \textit{В каких ситуациях системному администратору может потребоваться создавать локальный репозиторий?}\newline
+	Изолированные сети без доступа в интернет (офлайн-обновления), развертывание собственного ПО и внутренних сборок, фиксация версий пакетов (pinning) для воспроизводимости, централизованное распространение обновлений в организации и тестирование собственных пакетов перед публикацией.
+	\item \textit{Как удалить локальный репозиторий из системы, чтобы он больше не использовался?}\newline
+	\texttt{
+	sudo rm /etc/apt/sources.list.d/local-repo.list \newline
+	sudo apt update
+	}
 \end{enumerate}
 
-\chap{Вывод}
+\ssection{Дополнительное задание}
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 14-36-44.png"}
+	\caption{Создание еще одного .deb пакета}
+\end{figure}
+\FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 14-38-56.png"}
+	\caption{Добавление пакета в локальный репозиторий}
+\end{figure}
+\FloatBarrier
+
+\begin{figure}[!htbp]
+	\centering
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 14-41-13.png"}
+	\includegraphics[width=0.6\linewidth]{"Screenshot From 2026-12-31 14-47-11.png"}
+	\caption{Подпись локального репозитория GPG-ключом}
+\end{figure}
+\FloatBarrier
+
+\ssr{Вывод}
 
 В ходе практической работы мы:
 \begin{itemize}
@@ -100,3 +217,14 @@
 	\item изучили различные типы пакетов;
 	\item получили опыт создания собственного .deb-пакета, настройки локального репозитория и установки пакетов из него.
 \end{itemize}
+
+%\clearpage
+%\begin{figure}[!htbp]
+%	\centering
+%	\includegraphics[width=0.6\linewidth]{"cat.jpg"}
+%\end{figure}
+%\FloatBarrier
+%\begin{center}
+%	\Large
+%	С Новым Годом!
+%\end{center}
